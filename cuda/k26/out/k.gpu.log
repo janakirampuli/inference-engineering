@@ -1,0 +1,1736 @@
+NVIDIA B200, 1000.00 W, 30.41
+== checks
+sum 1536x1536x1536       k26                               8.424 us     860 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.798 us     824 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.424 us     860 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.531 us     629 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.949 us     810 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.935 us     607 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+sum 300x200x520          k26                               5.625 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:ci1                           5.581 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc128                     5.626 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc256                     7.427 us       8 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0:tc128                     5.738 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0                           7.282 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 1000x1000x1000       k26                               9.128 us     219 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:ci1                           9.279 us     216 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc128                     9.300 us     215 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc256                    12.394 us     161 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0:tc128                     9.280 us     216 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0                          11.280 us     177 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1000x1000x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.3e-07
+check after 1000x1000x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.15e-07
+sum 640x64x640           k26                               4.335 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:ci1                           4.334 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc128                     4.333 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc256                     5.627 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0:tc128                     4.758 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0                           6.036 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 1280x128x1152        k26                               4.550 us      83 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:ci1                           4.549 us      83 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc128                     4.550 us      83 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc256                     5.967 us      63 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0:tc128                     5.045 us      75 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0                           6.361 us      59 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1280x128x1152 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+sum 768x1088x896         k26                               6.937 us     216 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:ci1                           7.774 us     193 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc128                     6.964 us     215 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc256                     9.274 us     161 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0:tc128                     8.349 us     179 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0                           9.973 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 768x1088x896 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.1e-07
+check after 768x1088x896 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.42e-07
+check after 768x1088x896 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.5e-07
+sum 1024x4096x1024       k26                              11.093 us     774 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:ci1                          11.123 us     772 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc128                    11.015 us     780 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc256                    15.000 us     573 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0:tc128                    11.765 us     730 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0                          14.125 us     608 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.11e-06
+check after 1024x4096x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.11e-06
+sum 2048x512x2048        k26                               7.907 us     543 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:ci1                           7.906 us     543 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc128                     9.240 us     465 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc256                     7.906 us     543 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0:tc128                    10.619 us     404 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0                           8.372 us     513 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2048x512x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+sum 2560x2560x2560       k26                              32.410 us    1035 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:ci1                          29.867 us    1123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg1:tc128                    29.287 us    1146 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg1:tc256                    30.852 us    1088 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg0:tc128                    26.571 us    1263 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg0                          29.888 us    1123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 128x64x128           k26                               4.283 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x64x128           k26:ci1                           4.339 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+sum 128x64x128           k26:sg1:tc128                     4.284 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x64x128           k26:sg1:tc256                     4.367 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+sum 128x64x128           k26:sg0:tc128                     4.718 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x64x128           k26:sg0                           4.748 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+check after 128x64x128 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+sum 200x192x8            k26                               3.721 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:ci1                           3.700 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc128                     3.721 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc256                     3.721 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0:tc128                     4.035 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0                           4.037 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 200x192x8 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+ALL CHECKS PASSED
+exit 0 (bench nn 1536x1536x1536,300x200x520,1000x1000x1000,640x64x640,1280x128x1152,768x1088x896,1024x4096x1024,2048x512x2048,2560x2560x2560,128x64x128,200x192x8 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 4 s
+sum 128x7168x576         k26                               7.076 us     149 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:ci1                           7.057 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc128                     7.034 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc256                     8.612 us     123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0:tc128                     7.648 us     138 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0                           9.590 us     110 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.18e-07
+check after 128x7168x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 6.37e-07
+check after 128x7168x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 6.15e-07
+check after 128x7168x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.07e-07
+check after 128x7168x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 9.54e-07
+check after 128x7168x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 7.04e-07
+sum 4096x7168x256        k26                              15.473 us     972 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:ci1                          15.515 us     969 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc128                    15.125 us     994 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc256                    18.155 us     828 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0:tc128                    16.879 us     891 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0                          17.431 us     862 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+check after 4096x7168x256 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+sum 257x72x264           k26                               4.969 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:ci1                           4.969 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 257x72x264           k26:sg1:tc128                     4.970 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg1:tc256                     6.555 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 257x72x264           k26:sg0:tc128                     5.205 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg0                           6.598 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+check after 257x72x264 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+sum 2000x520x1000        k26                               7.722 us     269 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:ci1                           7.724 us     269 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc128                     7.722 us     269 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc256                    11.660 us     178 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0:tc128                     7.356 us     283 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0                          11.647 us     179 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2000x520x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+check after 2000x520x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+sum 1536x1536x1536       k26                               8.337 us     869 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.636 us     839 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.334 us     870 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.452 us     633 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.990 us     806 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.720 us     618 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+sum 900x136x1300         k26                               5.592 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:ci1                           5.584 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc128                     5.594 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc256                     7.611 us      42 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0:tc128                     5.736 us      55 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0                           7.437 us      43 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 900x136x1300 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+sum 4096x1792x576        k26                              13.462 us     628 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:ci1                          13.487 us     627 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc128                    15.274 us     554 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc256                    13.466 us     628 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0:tc128                    15.541 us     544 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0                          13.855 us     610 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x1792x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+sum 64x128x260           k26                               4.012 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:ci1                           4.008 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc128                     4.011 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc256                     4.992 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0:tc128                     4.384 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0                           5.373 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 64x128x260 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+ALL CHECKS PASSED
+exit 0 (bench nt 128x7168x576,4096x7168x256,257x72x264,2000x520x1000,1536x1536x1536,900x136x1300,4096x1792x576,64x128x260 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 6 s
+sum 1536x1536x1536       k26                               8.451 us     858 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.693 us     834 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.448 us     858 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.564 us     627 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.950 us     810 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.897 us     609 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+sum 300x200x520          k26                               5.632 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:ci1                           5.636 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc128                     5.632 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc256                     7.472 us       8 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0:tc128                     5.738 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0                           7.284 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 1000x1000x1000       k26                               9.189 us     218 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:ci1                           9.290 us     215 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc128                     9.345 us     214 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc256                    12.506 us     160 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0:tc128                     9.296 us     215 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0                          11.276 us     177 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1000x1000x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.26e-07
+check after 1000x1000x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+sum 640x64x640           k26                               4.378 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:ci1                           4.377 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc128                     4.377 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc256                     5.670 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0:tc128                     4.757 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0                           6.035 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 1280x128x1152        k26                               4.598 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:ci1                           4.600 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc128                     4.600 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc256                     5.989 us      63 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0:tc128                     5.045 us      75 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0                           6.362 us      59 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1280x128x1152 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+sum 768x1088x896         k26                               7.211 us     208 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:ci1                           7.582 us     197 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc128                     7.173 us     209 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc256                     9.229 us     162 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0:tc128                     8.338 us     180 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0                           9.984 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 768x1088x896 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.1e-07
+check after 768x1088x896 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.1e-07
+check after 768x1088x896 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.41e-07
+check after 768x1088x896 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.5e-07
+sum 1024x4096x1024       k26                              11.032 us     779 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:ci1                          11.172 us     769 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc128                    10.965 us     783 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc256                    15.218 us     564 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0:tc128                    11.757 us     731 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0                          14.101 us     609 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.11e-06
+check after 1024x4096x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.11e-06
+sum 2048x512x2048        k26                               7.948 us     540 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:ci1                           7.948 us     540 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc128                     9.220 us     466 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc256                     7.947 us     540 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0:tc128                    10.618 us     404 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0                           8.374 us     513 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2048x512x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+sum 2560x2560x2560       k26                              31.094 us    1079 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1950 MHz
+sum 2560x2560x2560       k26:ci1                          29.886 us    1123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg1:tc128                    28.663 us    1171 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1950 MHz
+sum 2560x2560x2560       k26:sg1:tc256                    30.864 us    1087 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg0:tc128                    26.491 us    1267 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1950 MHz
+sum 2560x2560x2560       k26:sg0                          29.926 us    1121 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 128x64x128           k26                               4.332 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1957 MHz
+sum 128x64x128           k26:ci1                           4.371 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1882 MHz
+sum 128x64x128           k26:sg1:tc128                     4.332 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1957 MHz
+sum 128x64x128           k26:sg1:tc256                     4.440 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1882 MHz
+sum 128x64x128           k26:sg0:tc128                     4.721 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1957 MHz
+sum 128x64x128           k26:sg0                           4.749 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1882 MHz
+check after 128x64x128 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+sum 200x192x8            k26                               3.765 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:ci1                           3.748 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc128                     3.766 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc256                     3.765 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0:tc128                     4.036 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0                           4.036 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 200x192x8 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+ALL CHECKS PASSED
+exit 0 (bench_a2 nn 1536x1536x1536,300x200x520,1000x1000x1000,640x64x640,1280x128x1152,768x1088x896,1024x4096x1024,2048x512x2048,2560x2560x2560,128x64x128,200x192x8 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 9 s
+sum 128x7168x576         k26                               7.255 us     146 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:ci1                           7.191 us     147 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc128                     7.024 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc256                     8.558 us     123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0:tc128                     7.638 us     138 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0                           9.595 us     110 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.59e-07
+check after 128x7168x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 6.17e-07
+check after 128x7168x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 6.33e-07
+check after 128x7168x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.47e-07
+check after 128x7168x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 9.54e-07
+check after 128x7168x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 7.17e-07
+sum 4096x7168x256        k26                              15.436 us     974 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:ci1                          15.442 us     973 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc128                    15.017 us    1001 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc256                    18.094 us     831 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0:tc128                    17.165 us     876 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0                          17.429 us     863 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+check after 4096x7168x256 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.42e-06
+sum 257x72x264           k26                               5.013 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:ci1                           5.041 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1935 MHz
+sum 257x72x264           k26:sg1:tc128                     5.012 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg1:tc256                     6.637 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1935 MHz
+sum 257x72x264           k26:sg0:tc128                     5.204 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg0                           6.598 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1935 MHz
+check after 257x72x264 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+sum 2000x520x1000        k26                               7.767 us     268 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:ci1                           7.769 us     268 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc128                     7.764 us     268 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc256                    11.609 us     179 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0:tc128                     7.357 us     283 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0                          11.695 us     178 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2000x520x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+check after 2000x520x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+sum 1536x1536x1536       k26                               8.379 us     865 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.592 us     844 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.381 us     865 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.493 us     631 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.990 us     806 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.738 us     617 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+sum 900x136x1300         k26                               5.638 us      56 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:ci1                           5.639 us      56 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc128                     5.638 us      56 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc256                     7.649 us      42 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0:tc128                     5.739 us      55 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0                           7.435 us      43 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 900x136x1300 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+sum 4096x1792x576        k26                              13.516 us     626 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:ci1                          13.517 us     626 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc128                    15.144 us     558 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc256                    13.515 us     626 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0:tc128                    15.473 us     546 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0                          13.856 us     610 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x1792x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+sum 64x128x260           k26                               4.050 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:ci1                           4.047 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc128                     4.048 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc256                     5.064 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0:tc128                     4.383 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0                           5.377 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 64x128x260 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+ALL CHECKS PASSED
+exit 0 (bench_a2 nt 128x7168x576,4096x7168x256,257x72x264,2000x520x1000,1536x1536x1536,900x136x1300,4096x1792x576,64x128x260 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 11 s
+sum 1536x1536x1536       k26                               8.497 us     853 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.872 us     817 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.497 us     853 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.444 us     633 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.949 us     810 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.861 us     611 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+sum 300x200x520          k26                               5.587 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:ci1                           5.581 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc128                     5.587 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc256                     7.427 us       8 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0:tc128                     5.739 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0                           7.284 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 1000x1000x1000       k26                               9.074 us     220 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:ci1                           9.130 us     219 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc128                     9.402 us     213 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc256                    11.760 us     170 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0:tc128                     9.300 us     215 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0                          11.280 us     177 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1000x1000x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.57e-07
+check after 1000x1000x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.26e-07
+sum 640x64x640           k26                               4.334 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:ci1                           4.331 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc128                     4.334 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc256                     5.622 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0:tc128                     4.756 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0                           6.034 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 1280x128x1152        k26                               4.555 us      83 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:ci1                           4.553 us      83 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc128                     4.555 us      83 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc256                     5.937 us      64 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0:tc128                     5.044 us      75 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0                           6.359 us      59 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1280x128x1152 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+sum 768x1088x896         k26                               7.919 us     189 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:ci1                           7.976 us     188 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc128                     7.892 us     190 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc256                     9.511 us     157 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0:tc128                     8.337 us     180 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0                           9.988 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 768x1088x896 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.1e-07
+check after 768x1088x896 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.1e-07
+check after 768x1088x896 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.34e-07
+check after 768x1088x896 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.5e-07
+sum 1024x4096x1024       k26                              11.049 us     777 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:ci1                          11.285 us     761 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc128                    11.004 us     781 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc256                    14.847 us     579 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0:tc128                    11.755 us     731 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0                          14.091 us     610 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.09e-06
+check after 1024x4096x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.11e-06
+sum 2048x512x2048        k26                               7.918 us     542 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:ci1                           7.906 us     543 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc128                     9.269 us     463 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc256                     7.916 us     543 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0:tc128                    10.622 us     404 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0                           8.374 us     513 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2048x512x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+sum 2560x2560x2560       k26                              32.378 us    1036 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1957 MHz
+sum 2560x2560x2560       k26:ci1                          29.826 us    1125 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg1:tc128                    29.006 us    1157 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1957 MHz
+sum 2560x2560x2560       k26:sg1:tc256                    30.915 us    1085 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg0:tc128                    26.426 us    1270 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1957 MHz
+sum 2560x2560x2560       k26:sg0                          29.851 us    1124 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 128x64x128           k26                               4.283 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x64x128           k26:ci1                           4.341 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+sum 128x64x128           k26:sg1:tc128                     4.282 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+sum 128x64x128           k26:sg1:tc256                     4.347 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+sum 128x64x128           k26:sg0:tc128                     4.719 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x64x128           k26:sg0                           4.747 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1792 MHz
+check after 128x64x128 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+sum 200x192x8            k26                               3.721 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:ci1                           3.813 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc128                     3.720 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc256                     3.725 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0:tc128                     4.036 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0                           4.036 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 200x192x8 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2 nn 1536x1536x1536,300x200x520,1000x1000x1000,640x64x640,1280x128x1152,768x1088x896,1024x4096x1024,2048x512x2048,2560x2560x2560,128x64x128,200x192x8 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 14 s
+sum 128x7168x576         k26                               6.944 us     152 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:ci1                           6.958 us     152 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc128                     6.926 us     153 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc256                     8.595 us     123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0:tc128                     7.654 us     138 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0                           9.593 us     110 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.3e-07
+check after 128x7168x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 6.18e-07
+check after 128x7168x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 6.18e-07
+check after 128x7168x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6e-07
+check after 128x7168x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 9.35e-07
+check after 128x7168x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 7.42e-07
+sum 4096x7168x256        k26                              15.596 us     964 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:ci1                          15.528 us     968 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc128                    15.427 us     974 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc256                    18.370 us     818 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0:tc128                    17.079 us     880 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0                          17.433 us     862 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.42e-06
+check after 4096x7168x256 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.42e-06
+sum 257x72x264           k26                               4.970 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:ci1                           4.969 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg1:tc128                     4.970 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg1:tc256                     6.585 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg0:tc128                     5.207 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg0                           6.599 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 257x72x264 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+sum 2000x520x1000        k26                               7.714 us     270 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:ci1                           7.714 us     270 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc128                     7.713 us     270 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc256                    11.663 us     178 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0:tc128                     7.354 us     283 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0                          11.657 us     178 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2000x520x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+check after 2000x520x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+sum 1536x1536x1536       k26                               8.442 us     859 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.753 us     828 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.442 us     859 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.440 us     634 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.995 us     806 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.728 us     618 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+sum 900x136x1300         k26                               5.589 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:ci1                           5.585 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc128                     5.588 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc256                     7.618 us      42 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0:tc128                     5.736 us      55 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0                           7.435 us      43 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 900x136x1300 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+sum 4096x1792x576        k26                              13.458 us     628 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:ci1                          13.455 us     628 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc128                    15.356 us     551 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc256                    13.459 us     628 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0:tc128                    15.467 us     547 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0                          13.858 us     610 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x1792x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+sum 64x128x260           k26                               4.007 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:ci1                           4.007 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc128                     4.006 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc256                     4.994 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0:tc128                     4.386 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0                           5.379 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 64x128x260 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2 nt 128x7168x576,4096x7168x256,257x72x264,2000x520x1000,1536x1536x1536,900x136x1300,4096x1792x576,64x128x260 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 17 s
+sum 1536x1536x1536       k26                               8.538 us     849 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.805 us     823 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.537 us     849 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.568 us     627 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.948 us     810 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.869 us     611 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+sum 300x200x520          k26                               5.629 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:ci1                           5.632 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc128                     5.630 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc256                     7.468 us       8 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0:tc128                     5.739 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0                           7.283 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 1000x1000x1000       k26                               9.077 us     220 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:ci1                           9.188 us     218 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc128                     9.419 us     212 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg1:tc256                    11.998 us     167 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0:tc128                     9.291 us     215 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0                          11.279 us     177 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1000x1000x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 1000x1000x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.18e-07
+sum 640x64x640           k26                               4.376 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:ci1                           4.377 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc128                     4.376 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc256                     5.665 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0:tc128                     4.757 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0                           6.034 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 1280x128x1152        k26                               4.599 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:ci1                           4.600 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc128                     4.599 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg1:tc256                     5.990 us      63 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0:tc128                     5.045 us      75 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1280x128x1152        k26:sg0                           6.360 us      59 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1280x128x1152 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+check after 1280x128x1152 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.79e-07
+sum 768x1088x896         k26                               7.898 us     190 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:ci1                           7.859 us     191 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc128                     8.034 us     186 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg1:tc256                     8.971 us     167 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0:tc128                     8.344 us     179 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 768x1088x896         k26:sg0                           9.982 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 768x1088x896 k26: 1 launches, 0 with errors, 0 elements off, max rel error 7.97e-07
+check after 768x1088x896 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 7.97e-07
+check after 768x1088x896 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.1e-07
+check after 768x1088x896 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.41e-07
+check after 768x1088x896 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.45e-07
+check after 768x1088x896 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.5e-07
+sum 1024x4096x1024       k26                              11.203 us     767 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:ci1                          11.197 us     767 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc128                    11.144 us     771 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc256                    14.838 us     579 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0:tc128                    11.758 us     731 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0                          14.106 us     609 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.09e-06
+check after 1024x4096x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.08e-06
+sum 2048x512x2048        k26                               7.957 us     540 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:ci1                           7.953 us     540 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc128                     9.237 us     465 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc256                     7.955 us     540 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0:tc128                    10.627 us     404 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2048x512x2048        k26:sg0                           8.375 us     513 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2048x512x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+sum 2560x2560x2560       k26                              32.279 us    1040 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 2560x2560x2560       k26:ci1                          29.745 us    1128 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg1:tc128                    29.565 us    1135 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 2560x2560x2560       k26:sg1:tc256                    30.717 us    1092 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg0:tc128                    26.426 us    1270 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 2560x2560x2560       k26:sg0                          29.893 us    1122 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 128x64x128           k26                               4.332 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 128x64x128           k26:ci1                           4.569 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1852 MHz
+sum 128x64x128           k26:sg1:tc128                     4.333 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 128x64x128           k26:sg1:tc256                     4.733 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1852 MHz
+sum 128x64x128           k26:sg0:tc128                     4.720 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+sum 128x64x128           k26:sg0                           4.752 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1942 MHz
+check after 128x64x128 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+check after 128x64x128 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.16e-07
+sum 200x192x8            k26                               3.739 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:ci1                           3.766 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc128                     3.739 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg1:tc256                     3.739 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0:tc128                     4.037 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 200x192x8            k26:sg0                           4.037 us       0 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 200x192x8 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+check after 200x192x8 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.07e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2a2 nn 1536x1536x1536,300x200x520,1000x1000x1000,640x64x640,1280x128x1152,768x1088x896,1024x4096x1024,2048x512x2048,2560x2560x2560,128x64x128,200x192x8 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 20 s
+sum 128x7168x576         k26                               7.042 us     150 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:ci1                           7.099 us     149 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc128                     7.021 us     151 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg1:tc256                     8.576 us     123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0:tc128                     7.670 us     138 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x7168x576         k26:sg0                           9.597 us     110 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.29e-07
+check after 128x7168x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 6.53e-07
+check after 128x7168x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 6.35e-07
+check after 128x7168x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.2e-07
+check after 128x7168x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 9.54e-07
+check after 128x7168x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 7.12e-07
+sum 4096x7168x256        k26                              15.474 us     971 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:ci1                          15.419 us     975 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc128                    15.201 us     989 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg1:tc256                    18.310 us     821 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0:tc128                    17.145 us     877 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1920 MHz
+sum 4096x7168x256        k26:sg0                          17.423 us     863 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.42e-06
+check after 4096x7168x256 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+sum 257x72x264           k26                               5.015 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:ci1                           5.012 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1920 MHz
+sum 257x72x264           k26:sg1:tc128                     5.015 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg1:tc256                     6.603 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1920 MHz
+sum 257x72x264           k26:sg0:tc128                     5.205 us       2 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 257x72x264           k26:sg0                           6.598 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 257x72x264 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+sum 2000x520x1000        k26                               7.765 us     268 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:ci1                           7.770 us     268 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc128                     7.758 us     268 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg1:tc256                    11.590 us     179 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0:tc128                     7.354 us     283 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0                          11.646 us     179 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2000x520x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+check after 2000x520x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+sum 1536x1536x1536       k26                               8.406 us     862 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.700 us     833 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc128                     8.410 us     862 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.508 us     630 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.983 us     807 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.762 us     616 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.43e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+sum 900x136x1300         k26                               5.631 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:ci1                           5.635 us      56 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc128                     5.631 us      57 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg1:tc256                     7.647 us      42 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0:tc128                     5.737 us      55 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 900x136x1300         k26:sg0                           7.435 us      43 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 900x136x1300 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+check after 900x136x1300 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.24e-07
+sum 4096x1792x576        k26                              13.510 us     626 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:ci1                          13.517 us     626 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc128                    15.260 us     554 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg1:tc256                    13.514 us     626 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0:tc128                    15.474 us     546 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 4096x1792x576        k26:sg0                          13.855 us     610 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x1792x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+check after 4096x1792x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.91e-06
+sum 64x128x260           k26                               4.047 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:ci1                           4.049 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc128                     4.046 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg1:tc256                     5.062 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0:tc128                     4.385 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 64x128x260           k26:sg0                           5.376 us       1 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 64x128x260 k26: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+check after 64x128x260 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 3.61e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2a2 nt 128x7168x576,4096x7168x256,257x72x264,2000x520x1000,1536x1536x1536,900x136x1300,4096x1792x576,64x128x260 k26,k26:ci1,k26:sg1:tc128,k26:sg1:tc256,k26:sg0:tc128,k26:sg0) at 22 s
+sum 1536x1536x1536       k26                               8.733 us     830 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:ci1                           8.498 us     853 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg1:tc256                    11.820 us     613 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.835 us     612 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+sum 300x200x520          k26                               5.774 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:ci1                           5.772 us      11 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc256                     7.578 us       8 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 300x200x520          k26:sg0                           7.284 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 640x64x640           k26                               4.519 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:ci1                           4.521 us      12 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg1:tc256                     5.776 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 640x64x640           k26:sg0                           6.035 us       9 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 1024x4096x1024       k26                              11.236 us     764 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:ci1                          11.099 us     774 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc256                    13.514 us     636 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0                          13.211 us     650 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 2.09e-06
+check after 1024x4096x1024 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.09e-06
+sum 2560x2560x2560       k26                              29.892 us    1123 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:ci1                          29.614 us    1133 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg1:tc256                    31.193 us    1076 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 2560x2560x2560       k26:sg0                          29.703 us    1130 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:ci1: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg1:tc256: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+ALL CHECKS PASSED
+exit 0 (bench_p0 nn 1536x1536x1536,300x200x520,640x64x640,1024x4096x1024,2560x2560x2560 k26,k26:ci1,k26:sg1:tc256,k26:sg0) at 23 s
+== a few marks outside the loops: the control, then each binary with the early ask
+trace 1536x1536x1536 k26: 8.837 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1159  median    1245  max    1344  (864 values)
+trace stores mark  3: cycles min    1701  median    1873  max    2105  (864 values)
+trace stores mark  2: cycles min    7546  median    7663  max    8012  (864 values)
+trace stores mark  4: cycles min    8131  median    8285  max    8896  (864 values)
+trace stores mark  5: cycles min    8432  median    8630  max    9248  (864 values)
+trace stores mark 20: cycles min    8965  median    9150  max    9755  (864 values)
+trace stores mark  8: cycles min   11041  median   11493  max   12121  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6880 ns
+trace launch 1: runs 7008 ns, starts 1696 ns after the launch before it ended
+trace launch 2: runs 6944 ns, starts 1728 ns after the launch before it ended
+trace starts: 32 32 64 64 64 64 64 32 64 32 64 32 32 32 32 64 32 32 32
+trace ends:   7008 6720 6784 6752 6752 6752 6752 6656 6784 6944 6720 6816 6688 6848 6624 6688 6720 6688 6624
+exit 0 (bench_trace_p0 trace nn 1536x1536x1536 k26) at 24 s
+trace 1536x1536x1536 k26: 8.709 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1226  median    1296  max    1406  (864 values)
+trace stores mark  3: cycles min    1405  median    1538  max    1675  (864 values)
+trace stores mark  2: cycles min    7964  median    8099  max    8231  (864 values)
+trace stores mark  4: cycles min    8643  median    8756  max    8919  (864 values)
+trace stores mark  5: cycles min    8880  median    8995  max    9152  (864 values)
+trace stores mark 20: cycles min    9387  median    9503  max    9661  (864 values)
+trace stores mark  8: cycles min   11359  median   11821  max   12134  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6784 ns
+trace launch 1: runs 6976 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 6944 ns, starts 1664 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 32 0 0 0 0 0 0 0 0
+trace ends:   6816 6816 6848 6816 6816 6816 6752 6784 6816 6880 6784 6688 6688 6720 6720 6784 6784 6784 6720
+exit 0 (bench_trace trace nn 1536x1536x1536 k26) at 25 s
+trace 1536x1536x1536 k26: 8.860 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1344  median    1436  max    1576  (864 values)
+trace stores mark  3: cycles min    1467  median    1598  max    1712  (864 values)
+trace stores mark  2: cycles min    8049  median    8136  max    8280  (864 values)
+trace stores mark  4: cycles min    8737  median    8861  max    9013  (864 values)
+trace stores mark  5: cycles min    8956  median    9074  max    9218  (864 values)
+trace stores mark 20: cycles min    9484  median    9613  max    9779  (864 values)
+trace stores mark  8: cycles min   11473  median   11971  max   12275  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6880 ns
+trace launch 1: runs 7008 ns, starts 1856 ns after the launch before it ended
+trace launch 2: runs 7040 ns, starts 1792 ns after the launch before it ended
+trace starts: 32 0 32 32 32 64 32 32 64 32 32 0 0 0 0 32 0 32 32
+trace ends:   6944 6912 6944 6944 6912 6912 6912 6848 6944 7008 6912 6848 6816 6880 6848 6912 6880 6880 6880
+exit 0 (bench_trace_a2 trace nn 1536x1536x1536 k26) at 26 s
+trace 1536x1536x1536 k26: 8.809 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1013  median    1079  max    1153  (864 values)
+trace stores mark  3: cycles min    1406  median    1537  max    1693  (864 values)
+trace stores mark  2: cycles min    8187  median    8327  max    8451  (864 values)
+trace stores mark  4: cycles min    8784  median    8892  max    9025  (864 values)
+trace stores mark  5: cycles min    9093  median    9201  max    9354  (864 values)
+trace stores mark 20: cycles min    9599  median    9708  max    9859  (864 values)
+trace stores mark  8: cycles min   11584  median   12032  max   12416  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6880 ns
+trace launch 1: runs 7072 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 7008 ns, starts 1696 ns after the launch before it ended
+trace starts: 0 0 0 0 0 32 0 32 32 0 0 0 0 0 0 0 0 0 0
+trace ends:   6912 6912 6912 6944 6944 6880 6848 6848 6976 7104 6880 6816 6752 6784 6816 6880 6912 6880 6848
+exit 0 (bench_trace_p2 trace nn 1536x1536x1536 k26) at 27 s
+trace 1536x1536x1536 k26: 8.961 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1081  median    1157  max    1232  (864 values)
+trace stores mark  3: cycles min    1464  median    1593  max    1721  (864 values)
+trace stores mark  2: cycles min    8280  median    8365  max    8463  (864 values)
+trace stores mark  4: cycles min    8957  median    9058  max    9199  (864 values)
+trace stores mark  5: cycles min    9153  median    9276  max    9411  (864 values)
+trace stores mark 20: cycles min    9678  median    9816  max    9967  (864 values)
+trace stores mark  8: cycles min   11656  median   12172  max   12471  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6976 ns
+trace launch 1: runs 7136 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 7104 ns, starts 1792 ns after the launch before it ended
+trace starts: 32 32 32 32 32 64 32 32 64 32 32 32 32 0 32 32 32 32 32
+trace ends:   7040 7040 7072 7040 7040 7072 6944 7008 7072 7136 7072 7008 6944 6912 6944 7008 7040 7040 7008
+exit 0 (bench_trace_p2a2 trace nn 1536x1536x1536 k26) at 28 s
+trace 1024x1024x1024 k26: 8.112 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1130  median    1212  max    1287  (768 values)
+trace adds   mark  3: cycles min    1677  median    1857  max    2165  (768 values)
+trace adds   mark  2: cycles min    3025  median    3549  max    4277  (768 values)
+trace adds   mark  4: cycles min    4625  median    5450  max    6928  (768 values)
+trace adds   mark  5: cycles min    5586  median    6577  max    8577  (768 values)
+trace adds   mark 20: cycles min    6014  median    7500  max    9792  (768 values)
+trace adds   mark  8: cycles min    7147  median    9029  max   11335  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6048 ns
+trace launch 1: runs 6528 ns, starts 1760 ns after the launch before it ended
+trace launch 2: runs 6112 ns, starts 1760 ns after the launch before it ended
+trace starts: 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+trace ends:   5376 5344 5664 5568 5600 5600 5632 5728 5536 5376 5056 5344 5120 5152 5280 5280 4864
+exit 0 (bench_trace_p0 trace nn 1024x1024x1024 k26) at 28 s
+trace 1024x1024x1024 k26: 7.856 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1226  median    1293  max    1369  (768 values)
+trace adds   mark  3: cycles min    1420  median    1615  max    1778  (768 values)
+trace adds   mark  2: cycles min    2835  median    3150  max    3750  (768 values)
+trace adds   mark  4: cycles min    4528  median    4881  max    6167  (768 values)
+trace adds   mark  5: cycles min    5146  median    5958  max    8364  (768 values)
+trace adds   mark 20: cycles min    5563  median    6688  max   10189  (768 values)
+trace adds   mark  8: cycles min    6572  median    8536  max   11216  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 5888 ns
+trace launch 1: runs 6112 ns, starts 1696 ns after the launch before it ended
+trace launch 2: runs 6432 ns, starts 1696 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 32
+trace ends:   5536 5216 5248 5472 5376 5856 5888 5120 5664 5408 4800 5024 4736 4960 4800 5088 5024
+exit 0 (bench_trace trace nn 1024x1024x1024 k26) at 29 s
+trace 1024x1024x1024 k26: 8.333 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1361  median    1579  max    1891  (768 values)
+trace adds   mark  3: cycles min    1446  median    1652  max    1839  (768 values)
+trace adds   mark  2: cycles min    2896  median    3574  max    3923  (768 values)
+trace adds   mark  4: cycles min    4687  median    5067  max    7005  (768 values)
+trace adds   mark  5: cycles min    5278  median    5880  max    8925  (768 values)
+trace adds   mark 20: cycles min    5706  median    6461  max   10405  (768 values)
+trace adds   mark  8: cycles min    7145  median    8562  max   11529  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6336 ns
+trace launch 1: runs 6592 ns, starts 1792 ns after the launch before it ended
+trace launch 2: runs 6688 ns, starts 1760 ns after the launch before it ended
+trace starts: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+trace ends:   5952 5600 5664 5728 5888 5760 5408 5504 5376 5856 4960 5024 5088 5152 5024 4832 5600
+exit 0 (bench_trace_a2 trace nn 1024x1024x1024 k26) at 29 s
+trace 1024x1024x1024 k26: 8.002 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1007  median    1084  max    1139  (768 values)
+trace adds   mark  3: cycles min    1416  median    1607  max    1779  (768 values)
+trace adds   mark  2: cycles min    3096  median    3450  max    4059  (768 values)
+trace adds   mark  4: cycles min    4606  median    5548  max    7024  (768 values)
+trace adds   mark  5: cycles min    5286  median    6818  max    8908  (768 values)
+trace adds   mark 20: cycles min    5728  median    7751  max   10616  (768 values)
+trace adds   mark  8: cycles min    6784  median    9136  max   11642  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 5824 ns
+trace launch 1: runs 6464 ns, starts 1696 ns after the launch before it ended
+trace launch 2: runs 6368 ns, starts 1696 ns after the launch before it ended
+trace starts: 32 0 32 32 32 32 32 32 32 32 32 32 32 32 32 0 32
+trace ends:   5696 5824 5664 5984 5600 5984 5888 5376 6240 5472 5120 5120 5024 5024 5024 5056 5120
+exit 0 (bench_trace_p2 trace nn 1024x1024x1024 k26) at 30 s
+trace 1024x1024x1024 k26: 8.197 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1327  median    1557  max    1889  (768 values)
+trace adds   mark  3: cycles min    1424  median    1644  max    1812  (768 values)
+trace adds   mark  2: cycles min    3369  median    3564  max    3873  (768 values)
+trace adds   mark  4: cycles min    4993  median    5346  max    6929  (768 values)
+trace adds   mark  5: cycles min    5336  median    5978  max    9767  (768 values)
+trace adds   mark 20: cycles min    5765  median    6630  max   10748  (768 values)
+trace adds   mark  8: cycles min    7209  median    8662  max   11909  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6720 ns
+trace launch 1: runs 6496 ns, starts 1664 ns after the launch before it ended
+trace launch 2: runs 6880 ns, starts 1600 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 32
+trace ends:   5248 5696 6048 6560 5440 5920 5888 5344 5408 5344 4960 5024 4960 4864 4896 4864 4864
+exit 0 (bench_trace_p2a2 trace nn 1024x1024x1024 k26) at 30 s
+trace 1536x256x1536 k26: 5.368 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1157  median    1246  max    1358  (864 values)
+trace stores mark  3: cycles min    1686  median    1879  max    2123  (864 values)
+trace stores mark  2: cycles min    1938  median    2030  max    2141  (864 values)
+trace stores mark  4: cycles min    2646  median    2804  max    3002  (864 values)
+trace stores mark  5: cycles min    2984  median    3157  max    3367  (864 values)
+trace stores mark 20: cycles min    3503  median    3678  max    3892  (864 values)
+trace stores mark  8: cycles min    5516  median    6020  max    6294  (864 values)
+trace stores mark 21: cycles min       4  median       4  max       4  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 3456 ns
+trace launch 1: runs 3520 ns, starts 1760 ns after the launch before it ended
+trace launch 2: runs 3552 ns, starts 1856 ns after the launch before it ended
+trace starts: 32 0 32 32 32 32 32 32 32 32 32 0 0 0 0 32 0 0 32
+trace ends:   3424 3392 3488 3456 3392 3424 3424 3424 3456 3520 3392 3392 3328 3360 3328 3424 3488 3392 3424
+exit 0 (bench_trace_p0 trace nn 1536x256x1536 k26) at 31 s
+trace 1536x256x1536 k26: 5.121 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1236  median    1316  max    1379  (864 values)
+trace stores mark  3: cycles min    1418  median    1565  max    1743  (864 values)
+trace stores mark  2: cycles min    1627  median    1696  max    1771  (864 values)
+trace stores mark  4: cycles min    2416  median    2585  max    2816  (864 values)
+trace stores mark  5: cycles min    2650  median    2817  max    3031  (864 values)
+trace stores mark 20: cycles min    3159  median    3324  max    3550  (864 values)
+trace stores mark  8: cycles min    5193  median    5642  max    5903  (864 values)
+trace stores mark 21: cycles min       4  median       4  max       4  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 3168 ns
+trace launch 1: runs 3264 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 3296 ns, starts 1856 ns after the launch before it ended
+trace starts: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+trace ends:   3232 3136 3264 3232 3168 3232 3200 3168 3200 3264 3168 3168 3072 3072 3104 3136 3232 3136 3136
+exit 0 (bench_trace trace nn 1536x256x1536 k26) at 31 s
+trace 1536x256x1536 k26: 5.239 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1339  median    1430  max    1507  (864 values)
+trace stores mark  3: cycles min    1462  median    1609  max    1787  (864 values)
+trace stores mark  2: cycles min    1620  median    1691  max    1784  (864 values)
+trace stores mark  4: cycles min    2506  median    2657  max    2845  (864 values)
+trace stores mark  5: cycles min    2719  median    2873  max    3061  (864 values)
+trace stores mark 20: cycles min    3262  median    3419  max    3609  (864 values)
+trace stores mark  8: cycles min    5284  median    5763  max    6056  (864 values)
+trace stores mark 21: cycles min       4  median       4  max       4  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 3328 ns
+trace launch 1: runs 3424 ns, starts 1760 ns after the launch before it ended
+trace launch 2: runs 3424 ns, starts 1792 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 32 0 0 0 0 32 0 0 32
+trace ends:   3232 3200 3360 3296 3264 3328 3264 3232 3296 3392 3232 3264 3168 3232 3200 3232 3296 3232 3232
+exit 0 (bench_trace_a2 trace nn 1536x256x1536 k26) at 32 s
+trace 1536x256x1536 k26: 5.195 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1005  median    1082  max    1156  (864 values)
+trace stores mark  3: cycles min    1399  median    1534  max    1707  (864 values)
+trace stores mark  2: cycles min    1939  median    2066  max    2165  (864 values)
+trace stores mark  4: cycles min    2477  median    2649  max    2804  (864 values)
+trace stores mark  5: cycles min    2786  median    2975  max    3162  (864 values)
+trace stores mark 20: cycles min    3295  median    3482  max    3673  (864 values)
+trace stores mark  8: cycles min    5286  median    5801  max    6064  (864 values)
+trace stores mark 21: cycles min       4  median       4  max       4  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 3296 ns
+trace launch 1: runs 3392 ns, starts 1792 ns after the launch before it ended
+trace launch 2: runs 3392 ns, starts 1760 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 32 32 32 0 32 32 0 32 32
+trace ends:   3296 3264 3424 3296 3264 3360 3232 3264 3360 3360 3264 3264 3168 3232 3232 3328 3264 3328 3232
+exit 0 (bench_trace_p2 trace nn 1536x256x1536 k26) at 32 s
+trace 1536x256x1536 k26: 5.245 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1083  median    1157  max    1236  (864 values)
+trace stores mark  3: cycles min    1459  median    1608  max    1779  (864 values)
+trace stores mark  2: cycles min    1953  median    2026  max    2125  (864 values)
+trace stores mark  4: cycles min    2572  median    2698  max    2858  (864 values)
+trace stores mark  5: cycles min    2781  median    2911  max    3052  (864 values)
+trace stores mark 20: cycles min    3308  median    3457  max    3602  (864 values)
+trace stores mark  8: cycles min    5337  median    5809  max    6052  (864 values)
+trace stores mark 21: cycles min       4  median       4  max       4  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 3296 ns
+trace launch 1: runs 3392 ns, starts 1856 ns after the launch before it ended
+trace launch 2: runs 3456 ns, starts 1824 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 32 0 0 0 0 32 0 0 32
+trace ends:   3264 3264 3328 3296 3264 3296 3264 3264 3328 3360 3264 3264 3232 3232 3200 3264 3264 3264 3232
+exit 0 (bench_trace_p2a2 trace nn 1536x256x1536 k26) at 33 s
+trace 2048x2048x2048 k26: 15.266 us per launch in a row of 2000, 128 blocks
+trace stores mark 17: cycles min    1153  median    1238  max    1322  (768 values)
+trace stores mark  3: cycles min    1838  median    2072  max    2248  (768 values)
+trace stores mark  2: cycles min   16611  median   16833  max   17005  (768 values)
+trace stores mark  4: cycles min   17639  median   17868  max   18042  (768 values)
+trace stores mark  5: cycles min   18412  median   18634  max   18797  (768 values)
+trace stores mark 20: cycles min   19037  median   19273  max   19465  (768 values)
+trace stores mark  8: cycles min   21357  median   23373  max   23929  (768 values)
+trace stores mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13472 ns
+trace launch 1: runs 13664 ns, starts 1760 ns after the launch before it ended
+trace launch 2: runs 13664 ns, starts 1632 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 32
+trace ends:   13376 13376 13568 13536 13504 13536 13216 13216 13344 13344 13120 13088 13184 13152 13248 13216 13280
+exit 0 (bench_trace_p0 trace nn 2048x2048x2048 k26) at 33 s
+trace 2048x2048x2048 k26: 15.018 us per launch in a row of 2000, 128 blocks
+trace stores mark 17: cycles min    1221  median    1303  max    1376  (768 values)
+trace stores mark  3: cycles min    1568  median    1732  max    1909  (768 values)
+trace stores mark  2: cycles min   16357  median   16517  max   16682  (768 values)
+trace stores mark  4: cycles min   17607  median   17774  max   17948  (768 values)
+trace stores mark  5: cycles min   18131  median   18291  max   18450  (768 values)
+trace stores mark 20: cycles min   18734  median   18942  max   19127  (768 values)
+trace stores mark  8: cycles min   21215  median   23045  max   23580  (768 values)
+trace stores mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13312 ns
+trace launch 1: runs 13440 ns, starts 1664 ns after the launch before it ended
+trace launch 2: runs 13408 ns, starts 1568 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 32 0 32 0 0 0 32
+trace ends:   13120 13152 13408 13376 13280 13248 13024 13024 13120 13120 12928 12896 12992 12960 13024 13024 13120
+exit 0 (bench_trace trace nn 2048x2048x2048 k26) at 34 s
+trace 2048x2048x2048 k26: 15.134 us per launch in a row of 2000, 128 blocks
+trace stores mark 17: cycles min    1338  median    1421  max    1496  (768 values)
+trace stores mark  3: cycles min    1602  median    1802  max    1946  (768 values)
+trace stores mark  2: cycles min   16416  median   16611  max   16757  (768 values)
+trace stores mark  4: cycles min   17668  median   17868  max   18012  (768 values)
+trace stores mark  5: cycles min   18176  median   18367  max   18512  (768 values)
+trace stores mark 20: cycles min   18785  median   19011  max   19164  (768 values)
+trace stores mark  8: cycles min   20922  median   23030  max   23715  (768 values)
+trace stores mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13408 ns
+trace launch 1: runs 13472 ns, starts 1600 ns after the launch before it ended
+trace launch 2: runs 13536 ns, starts 1632 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 32
+trace ends:   13216 13216 13504 13440 13376 13312 13088 13088 13184 13184 12992 12960 13024 13024 13056 13056 13152
+exit 0 (bench_trace_a2 trace nn 2048x2048x2048 k26) at 34 s
+trace 2048x2048x2048 k26: 15.015 us per launch in a row of 2000, 128 blocks
+trace stores mark 17: cycles min    1014  median    1080  max    1153  (768 values)
+trace stores mark  3: cycles min    1577  median    1752  max    1903  (768 values)
+trace stores mark  2: cycles min   16364  median   16530  max   16684  (768 values)
+trace stores mark  4: cycles min   17350  median   17519  max   17670  (768 values)
+trace stores mark  5: cycles min   18140  median   18306  max   18454  (768 values)
+trace stores mark 20: cycles min   18730  median   18948  max   19113  (768 values)
+trace stores mark  8: cycles min   21184  median   23043  max   23637  (768 values)
+trace stores mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13280 ns
+trace launch 1: runs 13440 ns, starts 1696 ns after the launch before it ended
+trace launch 2: runs 13504 ns, starts 1600 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 0
+trace ends:   13184 13120 13472 13408 13344 13280 13056 13056 13152 13120 12896 12896 12960 12928 12992 12992 13088
+exit 0 (bench_trace_p2 trace nn 2048x2048x2048 k26) at 34 s
+trace 2048x2048x2048 k26: 15.125 us per launch in a row of 2000, 128 blocks
+trace stores mark 17: cycles min    1077  median    1141  max    1214  (768 values)
+trace stores mark  3: cycles min    1624  median    1801  max    1955  (768 values)
+trace stores mark  2: cycles min   16452  median   16610  max   16771  (768 values)
+trace stores mark  4: cycles min   17696  median   17867  max   18021  (768 values)
+trace stores mark  5: cycles min   18202  median   18364  max   18527  (768 values)
+trace stores mark 20: cycles min   18809  median   19007  max   19180  (768 values)
+trace stores mark  8: cycles min   21057  median   23047  max   23652  (768 values)
+trace stores mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13376 ns
+trace launch 1: runs 13536 ns, starts 1600 ns after the launch before it ended
+trace launch 2: runs 13568 ns, starts 1632 ns after the launch before it ended
+trace starts: 0 0 0 0 32 32 32 0 32 0 0 0 0 0 0 0 0
+trace ends:   13184 13152 13472 13376 13280 13280 13088 13088 13184 13184 12896 12896 12992 12992 13024 12992 13088
+exit 0 (bench_trace_p2a2 trace nn 2048x2048x2048 k26) at 35 s
+trace 4096x7168x256 k26: 15.440 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1138  median    1210  max    1272  (768 values)
+trace adds   mark  3: cycles min    1398  median    1513  max    1659  (768 values)
+trace adds   mark  2: cycles min   19096  median   19853  max   20614  (768 values)
+trace adds   mark  4: cycles min   19697  median   20397  max   21117  (768 values)
+trace adds   mark  5: cycles min   20014  median   20720  max   21441  (768 values)
+trace adds   mark 20: cycles min   20506  median   21215  max   21942  (768 values)
+trace adds   mark  8: cycles min   22882  median   23883  max   24617  (768 values)
+trace adds   mark 21: cycles min      56  median      56  max      56  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13568 ns
+trace launch 1: runs 13760 ns, starts 1664 ns after the launch before it ended
+trace launch 2: runs 13792 ns, starts 1664 ns after the launch before it ended
+trace starts: 0 0 32 0 32 32 32 32 32 0 0 0 0 0 0 0 0
+trace ends:   13248 13408 13440 13440 13248 13312 13344 13344 13280 13280 13184 13248 13184 13472 13184 13408 13376
+exit 0 (bench_trace trace nt 4096x7168x256 k26) at 35 s
+trace 4096x7168x256 k26: 15.457 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1159  median    1219  max    1265  (768 values)
+trace adds   mark  3: cycles min    1412  median    1524  max    1653  (768 values)
+trace adds   mark  2: cycles min   19069  median   19650  max   20822  (768 values)
+trace adds   mark  4: cycles min   19696  median   20206  max   21362  (768 values)
+trace adds   mark  5: cycles min   20033  median   20566  max   21712  (768 values)
+trace adds   mark 20: cycles min   20560  median   21079  max   22221  (768 values)
+trace adds   mark  8: cycles min   22961  median   23760  max   24905  (768 values)
+trace adds   mark 21: cycles min      56  median      56  max      56  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13600 ns
+trace launch 1: runs 13760 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 13888 ns, starts 1792 ns after the launch before it ended
+trace starts: 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32 32
+trace ends:   13408 13600 13728 13696 13664 13664 13792 13536 13568 13536 13216 13248 13280 13312 13248 13248 13376
+exit 0 (bench_trace_a2 trace nt 4096x7168x256 k26) at 36 s
+trace 4096x7168x256 k26: 15.617 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min     963  median    1031  max    1075  (768 values)
+trace adds   mark  3: cycles min    1398  median    1513  max    1666  (768 values)
+trace adds   mark  2: cycles min   19045  median   19737  max   20877  (768 values)
+trace adds   mark  4: cycles min   19737  median   20340  max   21389  (768 values)
+trace adds   mark  5: cycles min   20061  median   20664  max   21723  (768 values)
+trace adds   mark 20: cycles min   20558  median   21161  max   22217  (768 values)
+trace adds   mark  8: cycles min   23016  median   23828  max   24861  (768 values)
+trace adds   mark 21: cycles min      56  median      56  max      56  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13824 ns
+trace launch 1: runs 13792 ns, starts 1632 ns after the launch before it ended
+trace launch 2: runs 13696 ns, starts 1792 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 32
+trace ends:   13312 13504 13376 13408 13280 13344 13184 13216 13536 13280 13376 13312 13280 13120 13280 13216 13312
+exit 0 (bench_trace_p2 trace nt 4096x7168x256 k26) at 36 s
+trace 4096x7168x256 k26: 15.602 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min     975  median    1041  max    1094  (768 values)
+trace adds   mark  3: cycles min    1406  median    1532  max    1681  (768 values)
+trace adds   mark  2: cycles min   18994  median   19765  max   20830  (768 values)
+trace adds   mark  4: cycles min   19709  median   20374  max   21337  (768 values)
+trace adds   mark  5: cycles min   20056  median   20737  max   21682  (768 values)
+trace adds   mark 20: cycles min   20573  median   21250  max   22197  (768 values)
+trace adds   mark  8: cycles min   22993  median   23934  max   24877  (768 values)
+trace adds   mark 21: cycles min      56  median      56  max      56  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 14048 ns
+trace launch 1: runs 13664 ns, starts 1600 ns after the launch before it ended
+trace launch 2: runs 13888 ns, starts 1760 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 0 0 0 0 0 32
+trace ends:   13376 13568 13952 13632 13664 13472 13664 13632 13600 13600 13312 13248 13312 13312 13376 13312 13472
+exit 0 (bench_trace_p2a2 trace nt 4096x7168x256 k26) at 37 s
+== times, single blocks
+sum 1536x1536x1536       lt                                7.095 us    1022 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.734 us     830 TFLOPS  time / fastest cuBLAS 1.2309 (1.2276 to 1.2316)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.278 us     502 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               8.199 us     262 TFLOPS  time / fastest cuBLAS 1.9121 (1.9121 to 1.9182)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.072 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.260 us     230 TFLOPS  time / fastest cuBLAS 1.2918 (1.2917 to 1.2921)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.480 us    1013 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1957 MHz
+sum 1024x4096x1024       k26                              11.369 us     756 TFLOPS  time / fastest cuBLAS 1.3285 (1.3174 to 1.3452)  clock 1957 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.671 us    1171 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1852 MHz
+sum 2048x2048x2048       k26                              16.443 us    1045 TFLOPS  time / fastest cuBLAS 1.0933 (1.0825 to 1.1217)  clock 1852 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.662 us      14 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.518 us      12 TFLOPS  time / fastest cuBLAS 1.2334 (1.2324 to 1.3694)  clock 1935 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.641 us      17 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.771 us      11 TFLOPS  time / fastest cuBLAS 1.5853 (1.5768 to 1.7600)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_p0 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 40 s
+sum 1536x1536x1536       lt                                7.084 us    1023 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.428 us     860 TFLOPS  time / fastest cuBLAS 1.1898 (1.1860 to 1.1902)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.289 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               7.922 us     271 TFLOPS  time / fastest cuBLAS 1.8476 (1.8462 to 1.8481)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.072 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.090 us     237 TFLOPS  time / fastest cuBLAS 1.2497 (1.2497 to 1.2509)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.461 us    1015 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1950 MHz
+sum 1024x4096x1024       k26                              11.194 us     767 TFLOPS  time / fastest cuBLAS 1.3099 (1.3055 to 1.3249)  clock 1950 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.538 us    1182 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1815 MHz
+sum 2048x2048x2048       k26                              16.173 us    1062 TFLOPS  time / fastest cuBLAS 1.1003 (1.0690 to 1.1270)  clock 1815 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.459 us      15 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.334 us      12 TFLOPS  time / fastest cuBLAS 1.2528 (1.2498 to 1.2619)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.576 us      17 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.622 us      11 TFLOPS  time / fastest cuBLAS 1.5723 (1.5723 to 1.6200)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 43 s
+sum 1536x1536x1536       lt                                7.099 us    1021 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.449 us     858 TFLOPS  time / fastest cuBLAS 1.1902 (1.1865 to 1.1904)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.288 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               7.698 us     279 TFLOPS  time / fastest cuBLAS 1.7951 (1.7947 to 1.7968)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.070 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.103 us     237 TFLOPS  time / fastest cuBLAS 1.2536 (1.2533 to 1.2543)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.458 us    1016 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.110 us     773 TFLOPS  time / fastest cuBLAS 1.3135 (1.3053 to 1.3292)  clock 1957 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.660 us    1172 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1867 MHz
+sum 2048x2048x2048       k26                              16.206 us    1060 TFLOPS  time / fastest cuBLAS 1.0968 (1.0689 to 1.1503)  clock 1762 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.396 us      15 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1957 MHz
+sum 640x64x640           k26                               4.378 us      12 TFLOPS  time / fastest cuBLAS 1.2890 (1.2773 to 1.2916)  clock 1957 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.522 us      18 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.631 us      11 TFLOPS  time / fastest cuBLAS 1.5990 (1.5726 to 1.6444)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_a2 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 46 s
+sum 1536x1536x1536       lt                                7.091 us    1022 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.498 us     853 TFLOPS  time / fastest cuBLAS 1.1974 (1.1962 to 1.1984)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.288 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               8.103 us     265 TFLOPS  time / fastest cuBLAS 1.8898 (1.8891 to 1.8905)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.070 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.099 us     237 TFLOPS  time / fastest cuBLAS 1.2526 (1.2525 to 1.2526)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.484 us    1013 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.122 us     772 TFLOPS  time / fastest cuBLAS 1.3090 (1.3020 to 1.3123)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.718 us    1167 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1807 MHz
+sum 2048x2048x2048       k26                              16.306 us    1054 TFLOPS  time / fastest cuBLAS 1.0857 (1.0829 to 1.1389)  clock 1807 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.492 us      15 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.334 us      12 TFLOPS  time / fastest cuBLAS 1.2411 (1.2408 to 1.2429)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.524 us      18 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.585 us      11 TFLOPS  time / fastest cuBLAS 1.5851 (1.5823 to 1.5870)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 49 s
+sum 1536x1536x1536       lt                                7.101 us    1021 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.536 us     849 TFLOPS  time / fastest cuBLAS 1.2021 (1.1993 to 1.2044)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.285 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               8.234 us     261 TFLOPS  time / fastest cuBLAS 1.9219 (1.9207 to 1.9233)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.071 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.130 us     235 TFLOPS  time / fastest cuBLAS 1.2601 (1.2600 to 1.2606)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.455 us    1016 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1957 MHz
+sum 1024x4096x1024       k26                              11.407 us     753 TFLOPS  time / fastest cuBLAS 1.3256 (1.3231 to 1.3491)  clock 1957 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.810 us    1160 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1830 MHz
+sum 2048x2048x2048       k26                              16.373 us    1049 TFLOPS  time / fastest cuBLAS 1.0814 (1.0729 to 1.1235)  clock 1830 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.756 us      14 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.376 us      12 TFLOPS  time / fastest cuBLAS 1.1652 (1.1636 to 1.1722)  clock 1852 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.792 us      16 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.631 us      11 TFLOPS  time / fastest cuBLAS 1.4849 (1.4813 to 1.4869)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2a2 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 52 s
+sum 1536x1536x1536       lt                                7.101 us    1021 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.735 us     830 TFLOPS  time / fastest cuBLAS 1.2301 (1.2294 to 1.2312)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.277 us     502 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               8.178 us     263 TFLOPS  time / fastest cuBLAS 1.9110 (1.9081 to 1.9122)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.070 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.260 us     230 TFLOPS  time / fastest cuBLAS 1.2924 (1.2920 to 1.2927)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.503 us    1010 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.444 us     751 TFLOPS  time / fastest cuBLAS 1.3256 (1.3134 to 1.3556)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.451 us    1189 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1860 MHz
+sum 2048x2048x2048       k26                              16.554 us    1038 TFLOPS  time / fastest cuBLAS 1.1111 (1.0995 to 1.1498)  clock 1777 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.673 us      14 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.519 us      12 TFLOPS  time / fastest cuBLAS 1.2302 (1.2279 to 1.4564)  clock 1950 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.154 us      20 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.771 us      11 TFLOPS  time / fastest cuBLAS 1.8299 (1.5486 to 1.8365)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_p0 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 55 s
+sum 1536x1536x1536       lt                                7.101 us    1021 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.432 us     860 TFLOPS  time / fastest cuBLAS 1.1874 (1.1874 to 1.1875)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.287 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               7.926 us     271 TFLOPS  time / fastest cuBLAS 1.8493 (1.8473 to 1.8497)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.068 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.090 us     237 TFLOPS  time / fastest cuBLAS 1.2513 (1.2504 to 1.2515)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.468 us    1014 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.207 us     766 TFLOPS  time / fastest cuBLAS 1.3235 (1.3149 to 1.3288)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.852 us    1157 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1845 MHz
+sum 2048x2048x2048       k26                              15.974 us    1075 TFLOPS  time / fastest cuBLAS 1.0828 (1.0756 to 1.1144)  clock 1867 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.738 us      14 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.333 us      12 TFLOPS  time / fastest cuBLAS 1.1594 (1.1568 to 1.3934)  clock 1950 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.755 us      17 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.624 us      11 TFLOPS  time / fastest cuBLAS 1.4976 (1.4754 to 1.5046)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 58 s
+sum 1536x1536x1536       lt                                7.108 us    1020 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.452 us     858 TFLOPS  time / fastest cuBLAS 1.1891 (1.1870 to 1.1917)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.288 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               7.703 us     279 TFLOPS  time / fastest cuBLAS 1.7962 (1.7962 to 1.7963)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.071 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.106 us     237 TFLOPS  time / fastest cuBLAS 1.2543 (1.2538 to 1.2545)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.486 us    1012 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.121 us     772 TFLOPS  time / fastest cuBLAS 1.3026 (1.3000 to 1.3120)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.768 us    1163 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1852 MHz
+sum 2048x2048x2048       k26                              16.437 us    1045 TFLOPS  time / fastest cuBLAS 1.0831 (1.0762 to 1.1417)  clock 1762 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.504 us      15 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.379 us      12 TFLOPS  time / fastest cuBLAS 1.2499 (1.2492 to 1.2746)  clock 1897 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.526 us      18 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.632 us      11 TFLOPS  time / fastest cuBLAS 1.5974 (1.5950 to 1.6007)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_a2 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 61 s
+sum 1536x1536x1536       lt                                7.109 us    1020 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.500 us     853 TFLOPS  time / fastest cuBLAS 1.1958 (1.1919 to 1.1982)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.288 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               8.101 us     265 TFLOPS  time / fastest cuBLAS 1.8891 (1.8890 to 1.8892)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.070 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.100 us     237 TFLOPS  time / fastest cuBLAS 1.2526 (1.2524 to 1.2535)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.488 us    1012 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1957 MHz
+sum 1024x4096x1024       k26                              11.237 us     764 TFLOPS  time / fastest cuBLAS 1.3023 (1.3003 to 1.3307)  clock 1957 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.736 us    1166 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1845 MHz
+sum 2048x2048x2048       k26                              16.269 us    1056 TFLOPS  time / fastest cuBLAS 1.0817 (1.0787 to 1.1041)  clock 1845 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.420 us      15 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1957 MHz
+sum 640x64x640           k26                               4.333 us      12 TFLOPS  time / fastest cuBLAS 1.2670 (1.2658 to 1.2960)  clock 1957 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.442 us      18 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.585 us      11 TFLOPS  time / fastest cuBLAS 1.6226 (1.6224 to 1.6299)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 64 s
+sum 1536x1536x1536       lt                                7.106 us    1020 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.535 us     849 TFLOPS  time / fastest cuBLAS 1.2015 (1.2012 to 1.2018)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x1024x1024       lt                                4.286 us     501 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               8.241 us     261 TFLOPS  time / fastest cuBLAS 1.9229 (1.9192 to 1.9258)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x256x1536        lt                                4.073 us     297 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x256x1536        k26                               5.130 us     235 TFLOPS  time / fastest cuBLAS 1.2595 (1.2584 to 1.2597)  clock 1965 MHz
+check after 1536x256x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.48e-07
+sum 1024x4096x1024       lt                                8.489 us    1012 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.261 us     763 TFLOPS  time / fastest cuBLAS 1.3170 (1.3113 to 1.3333)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.768 us    1163 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1852 MHz
+sum 2048x2048x2048       k26                              16.498 us    1041 TFLOPS  time / fastest cuBLAS 1.0846 (1.0769 to 1.1241)  clock 1852 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 640x64x640           lt                                3.486 us      15 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.376 us      12 TFLOPS  time / fastest cuBLAS 1.2552 (1.2536 to 1.2613)  clock 1830 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 300x200x520          lt                                3.507 us      18 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.632 us      11 TFLOPS  time / fastest cuBLAS 1.6059 (1.6032 to 1.6135)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+ALL CHECKS PASSED
+exit 0 (bench_p2a2 nn 1536x1536x1536,1024x1024x1024,1536x256x1536,1024x4096x1024,2048x2048x2048,640x64x640,300x200x520 lt,k26) at 67 s
+sum 4096x7168x256        lt                               13.881 us    1083 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1822 MHz
+sum 4096x7168x256        k26                              16.109 us     933 TFLOPS  time / fastest cuBLAS 1.1549 (1.1251 to 1.2075)  clock 1822 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+sum 128x7168x576         lt                                6.431 us     164 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               7.197 us     147 TFLOPS  time / fastest cuBLAS 1.1190 (1.1054 to 1.1191)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.38e-07
+sum 4096x1792x256        lt                                5.652 us     665 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 4096x1792x256        k26                               8.542 us     440 TFLOPS  time / fastest cuBLAS 1.5111 (1.5099 to 1.5121)  clock 1965 MHz
+check after 4096x1792x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.01e-06
+ALL CHECKS PASSED
+exit 0 (bench_p0 nt 4096x7168x256,128x7168x576,4096x1792x256 lt,k26) at 69 s
+sum 4096x7168x256        lt                               13.622 us    1104 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1882 MHz
+sum 4096x7168x256        k26                              16.268 us     924 TFLOPS  time / fastest cuBLAS 1.1547 (1.1503 to 1.2342)  clock 1882 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+sum 128x7168x576         lt                                6.435 us     164 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               7.070 us     150 TFLOPS  time / fastest cuBLAS 1.0985 (1.0911 to 1.0999)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.43e-07
+sum 4096x1792x256        lt                                5.651 us     665 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 4096x1792x256        k26                               8.721 us     431 TFLOPS  time / fastest cuBLAS 1.5432 (1.5400 to 1.5433)  clock 1965 MHz
+check after 4096x1792x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.01e-06
+ALL CHECKS PASSED
+exit 0 (bench nt 4096x7168x256,128x7168x576,4096x1792x256 lt,k26) at 71 s
+sum 4096x7168x256        lt                               13.772 us    1092 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1897 MHz
+sum 4096x7168x256        k26                              15.787 us     952 TFLOPS  time / fastest cuBLAS 1.1350 (1.1339 to 1.1866)  clock 1830 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+sum 128x7168x576         lt                                6.443 us     164 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               7.263 us     146 TFLOPS  time / fastest cuBLAS 1.1244 (1.1116 to 1.1273)  clock 1957 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.14e-07
+sum 4096x1792x256        lt                                5.651 us     665 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 4096x1792x256        k26                               8.631 us     435 TFLOPS  time / fastest cuBLAS 1.5275 (1.5258 to 1.5281)  clock 1965 MHz
+check after 4096x1792x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.01e-06
+ALL CHECKS PASSED
+exit 0 (bench_a2 nt 4096x7168x256,128x7168x576,4096x1792x256 lt,k26) at 72 s
+sum 4096x7168x256        lt                               13.781 us    1091 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1905 MHz
+sum 4096x7168x256        k26                              16.382 us     918 TFLOPS  time / fastest cuBLAS 1.1842 (1.1501 to 1.2328)  clock 1905 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+sum 128x7168x576         lt                                6.436 us     164 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               6.942 us     152 TFLOPS  time / fastest cuBLAS 1.0787 (1.0709 to 1.0791)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.16e-07
+sum 4096x1792x256        lt                                5.651 us     665 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 4096x1792x256        k26                               8.564 us     439 TFLOPS  time / fastest cuBLAS 1.5156 (1.5142 to 1.5157)  clock 1965 MHz
+check after 4096x1792x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.01e-06
+ALL CHECKS PASSED
+exit 0 (bench_p2 nt 4096x7168x256,128x7168x576,4096x1792x256 lt,k26) at 74 s
+sum 4096x7168x256        lt                               13.809 us    1089 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1837 MHz
+sum 4096x7168x256        k26                              16.275 us     924 TFLOPS  time / fastest cuBLAS 1.1620 (1.1394 to 1.2168)  clock 1837 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+sum 128x7168x576         lt                                6.425 us     164 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               7.041 us     150 TFLOPS  time / fastest cuBLAS 1.0952 (1.0831 to 1.0965)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.59e-07
+sum 4096x1792x256        lt                                5.653 us     665 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 4096x1792x256        k26                               8.624 us     436 TFLOPS  time / fastest cuBLAS 1.5246 (1.5241 to 1.5264)  clock 1965 MHz
+check after 4096x1792x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.01e-06
+ALL CHECKS PASSED
+exit 0 (bench_p2a2 nt 4096x7168x256,128x7168x576,4096x1792x256 lt,k26) at 75 s
+sum 4096x7168x256        lt                               13.935 us    1079 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1890 MHz
+sum 4096x7168x256        k26                              15.950 us     942 TFLOPS  time / fastest cuBLAS 1.1508 (1.1183 to 1.1945)  clock 1890 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+sum 128x7168x576         lt                                6.431 us     164 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               7.195 us     147 TFLOPS  time / fastest cuBLAS 1.1190 (1.1047 to 1.1190)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.26e-07
+sum 4096x1792x256        lt                                5.655 us     665 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 4096x1792x256        k26                               8.534 us     440 TFLOPS  time / fastest cuBLAS 1.5102 (1.5086 to 1.5107)  clock 1965 MHz
+check after 4096x1792x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.01e-06
+ALL CHECKS PASSED
+exit 0 (bench_p0 nt 4096x7168x256,128x7168x576,4096x1792x256 lt,k26) at 77 s
+== times, clusters: the early ask is not in this kernel
+sum 4096x4096x4096       lt                               97.953 us    1403 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1575 MHz
+sum 4096x4096x4096       k26                              90.767 us    1514 TFLOPS  time / fastest cuBLAS 0.9145 (0.9141 to 1.0262)  clock 1575 MHz
+check after 4096x4096x4096 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+sum 2560x2560x2560       lt                               24.671 us    1360 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1672 MHz
+sum 2560x2560x2560       k26                              33.835 us     992 TFLOPS  time / fastest cuBLAS 1.3316 (1.3248 to 1.4114)  clock 1672 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 3072x3072x3072       lt                               41.858 us    1385 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1620 MHz
+sum 3072x3072x3072       k26                              44.522 us    1302 TFLOPS  time / fastest cuBLAS 1.0637 (1.0537 to 1.0668)  clock 1530 MHz
+check after 3072x3072x3072 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.06e-05
+ALL CHECKS PASSED
+exit 0 (bench_p0 nn 4096x4096x4096,2560x2560x2560,3072x3072x3072 lt,k26) at 78 s
+sum 4096x4096x4096       lt                              100.774 us    1364 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1500 MHz
+sum 4096x4096x4096       k26                              90.941 us    1511 TFLOPS  time / fastest cuBLAS 0.9137 (0.9024 to 0.9591)  clock 1665 MHz
+check after 4096x4096x4096 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+sum 2560x2560x2560       lt                               26.354 us    1273 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1882 MHz
+sum 2560x2560x2560       k26                              34.062 us     985 TFLOPS  time / fastest cuBLAS 1.2791 (1.2645 to 1.3285)  clock 1687 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 3072x3072x3072       lt                               42.120 us    1377 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1635 MHz
+sum 3072x3072x3072       k26                              44.111 us    1314 TFLOPS  time / fastest cuBLAS 1.0663 (1.0378 to 1.0829)  clock 1567 MHz
+check after 3072x3072x3072 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.06e-05
+ALL CHECKS PASSED
+exit 0 (bench nn 4096x4096x4096,2560x2560x2560,3072x3072x3072 lt,k26) at 80 s
+sum 4096x4096x4096       lt                              100.752 us    1364 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1500 MHz
+sum 4096x4096x4096       k26                              90.833 us    1513 TFLOPS  time / fastest cuBLAS 0.9016 (0.8998 to 0.9555)  clock 1620 MHz
+check after 4096x4096x4096 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+sum 2560x2560x2560       lt                               26.321 us    1275 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1830 MHz
+sum 2560x2560x2560       k26                              34.422 us     975 TFLOPS  time / fastest cuBLAS 1.3187 (1.2720 to 1.3594)  clock 1710 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 3072x3072x3072       lt                               41.274 us    1405 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1650 MHz
+sum 3072x3072x3072       k26                              43.299 us    1339 TFLOPS  time / fastest cuBLAS 1.0297 (1.0139 to 1.0490)  clock 1575 MHz
+check after 3072x3072x3072 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.06e-05
+ALL CHECKS PASSED
+exit 0 (bench_a2 nn 4096x4096x4096,2560x2560x2560,3072x3072x3072 lt,k26) at 82 s
+sum 4096x4096x4096       lt                              100.003 us    1374 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1612 MHz
+sum 4096x4096x4096       k26                              90.764 us    1514 TFLOPS  time / fastest cuBLAS 0.9092 (0.8617 to 0.9865)  clock 1665 MHz
+check after 4096x4096x4096 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+sum 2560x2560x2560       lt                               26.195 us    1281 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1882 MHz
+sum 2560x2560x2560       k26                              34.415 us     975 TFLOPS  time / fastest cuBLAS 1.3138 (1.2985 to 1.3183)  clock 1777 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 3072x3072x3072       lt                               41.955 us    1382 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1642 MHz
+sum 3072x3072x3072       k26                              44.715 us    1297 TFLOPS  time / fastest cuBLAS 1.0692 (1.0658 to 1.0972)  clock 1545 MHz
+check after 3072x3072x3072 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.06e-05
+ALL CHECKS PASSED
+exit 0 (bench_p2 nn 4096x4096x4096,2560x2560x2560,3072x3072x3072 lt,k26) at 83 s
+sum 4096x4096x4096       lt                              100.757 us    1364 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1537 MHz
+sum 4096x4096x4096       k26                              91.512 us    1502 TFLOPS  time / fastest cuBLAS 0.9082 (0.9020 to 0.9687)  clock 1537 MHz
+check after 4096x4096x4096 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+sum 2560x2560x2560       lt                               26.511 us    1266 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1687 MHz
+sum 2560x2560x2560       k26                              34.852 us     963 TFLOPS  time / fastest cuBLAS 1.3146 (1.2598 to 1.3302)  clock 1687 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+sum 3072x3072x3072       lt                               43.448 us    1335 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1545 MHz
+sum 3072x3072x3072       k26                              44.715 us    1297 TFLOPS  time / fastest cuBLAS 1.0298 (1.0228 to 1.0706)  clock 1597 MHz
+check after 3072x3072x3072 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.06e-05
+ALL CHECKS PASSED
+exit 0 (bench_p2a2 nn 4096x4096x4096,2560x2560x2560,3072x3072x3072 lt,k26) at 85 s
+run k finished at 85 s
+[mrun] exit 0 after 85.2 s

@@ -1,0 +1,1031 @@
+NVIDIA B200, 1000.00 W, 33.12
+== first checks
+plan 2048x512x2048 k26: tiles 8 x 8 of 256 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 64 of 74 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 32 MB, stores 16 MB, most items 1, stagger 146 pause 342
+check before 2048x512x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+sum 2048x512x2048        k26                               8.289 us     518 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 2048x512x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+ALL CHECKS PASSED
+exit 0 (nn 2048x512x2048 k26) at 1 s
+plan 128x2048x7168 k26: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+check before 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+sum 128x2048x7168        k26                              11.093 us     339 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+ALL CHECKS PASSED
+exit 0 (nn 128x2048x7168 k26) at 2 s
+plan 4096x1024x4096 k26: tiles 16 x 16 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 211 MB, stores 64 MB, most items 4, stagger 293 pause 685
+check before 4096x1024x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.52e-06
+sum 4096x1024x4096       k26                              28.197 us    1219 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 4096x1024x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.52e-06
+ALL CHECKS PASSED
+exit 0 (nn 4096x1024x4096 k26) at 2 s
+plan 256x4096x256 k26: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:sg1:tc128: tiles 2 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:zf0: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 8 of 74 clusters, busiest 9.0 steps (mean 8.0), 1 cut tiles in 8 pieces, 0% of the steps shared, copies 4 MB, stores 2 MB, most items 1, stagger 320 pause 1300
+check before 256x4096x256 k26: 2 launches, 0 with errors, 0 elements off, max rel error 4.53e-07
+check before 256x4096x256 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.7e-07
+check before 256x4096x256 k26:zf0: 2 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+sum 256x4096x256         k26                               8.224 us      65 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 256x4096x256         k26:sg1:tc128                     6.508 us      82 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 256x4096x256         k26:zf0                          10.274 us      52 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 256x4096x256 k26: 2 launches, 0 with errors, 0 elements off, max rel error 4.91e-07
+check after 256x4096x256 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.57e-07
+check after 256x4096x256 k26:zf0: 2 launches, 0 with errors, 0 elements off, max rel error 1.06e-06
+ALL CHECKS PASSED
+exit 0 (nn 256x4096x256 k26,k26:sg1:tc128,k26:zf0) at 3 s
+== where the cycles go
+plan 2048x512x2048 k26: tiles 8 x 8 of 256 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 64 of 74 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 32 MB, stores 16 MB, most items 1, stagger 146 pause 342
+trace 2048x512x2048 k26: 8.628 us per launch in a row of 2000, 128 blocks
+trace stores mark 15: cycles min     506  median     541  max     587  (768 values)
+trace stores mark 14: cycles min     606  median     656  max     721  (768 values)
+trace stores mark  0: cycles min     644  median     694  max     759  (768 values)
+trace stores mark 16: cycles min    1109  median    1291  max    1453  (768 values)
+trace stores mark  1: cycles min     727  median     782  max     849  (768 values)
+trace stores mark 17: cycles min    1309  median    1381  max    1499  (768 values)
+trace stores mark  3: cycles min    1962  median    2157  max    2393  (384 values)
+trace stores mark  2: cycles min    3659  median    3876  max    4133  (768 values)
+trace stores mark  4: cycles min    6412  median    6615  max    6862  (384 values)
+trace stores mark  5: cycles min    6574  median    6786  max    7028  (768 values)
+trace stores mark 18: cycles min    6643  median    6862  max    7110  (768 values)
+trace stores mark 23: cycles min    6994  median    7262  max    7529  (768 values)
+trace stores mark 20: cycles min    7261  median    7489  max    8059  (768 values)
+trace stores mark  7: cycles min    8523  median   10466  max   11149  (768 values)
+trace stores mark  9: cycles min    8268  median    8480  max    8871  (768 values)
+trace stores mark  8: cycles min    9060  median   11488  max   11931  (768 values)
+trace steps asked  : 1417 1688 1928 2168 2408 2648 3104 3650
+trace steps arrived: 2176 2730 3279 3828 4376 4924 5472 6020
+trace launch 0: runs 6624 ns
+trace launch 1: runs 6752 ns, starts 1888 ns after the launch before it ended
+trace launch 2: runs 6752 ns, starts 1888 ns after the launch before it ended
+trace launch 3: runs 6784 ns, starts 1888 ns after the launch before it ended
+trace launch 4: runs 6752 ns, starts 1760 ns after the launch before it ended
+trace launch 5: runs 6816 ns, starts 1856 ns after the launch before it ended
+trace launch 6: runs 6784 ns, starts 1792 ns after the launch before it ended
+trace launch 7: runs 6784 ns, starts 1888 ns after the launch before it ended
+trace starts: 32 32 0 32 32 32 32 64 32 64 32 32 64 96 64 96 64
+trace ends:   6560 6496 6528 6624 6464 6496 6464 6624 6496 6592 6496 6592 6592 6688 6784 6592 6688
+exit 0 (trace nn 2048x512x2048 k26) at 4 s
+plan 2048x512x2048 k26:sg1: tiles 16 x 8 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1, stagger 220 pause 513
+trace 2048x512x2048 k26:sg1: 8.232 us per launch in a row of 2000, 128 blocks
+trace stores mark 15: cycles min     531  median     589  max     652  (768 values)
+trace stores mark 14: cycles min     437  median     477  max     528  (768 values)
+trace stores mark  0: cycles min     606  median     641  max     703  (768 values)
+trace stores mark 16: cycles min     866  median     921  max     984  (768 values)
+trace stores mark  1: cycles min     666  median     722  max     788  (768 values)
+trace stores mark 17: cycles min    1140  median    1207  max    1331  (768 values)
+trace stores mark  3: cycles min    1800  median    1989  max    2278  (768 values)
+trace stores mark  2: cycles min    4379  median    4646  max    4855  (768 values)
+trace stores mark  4: cycles min    5675  median    5942  max    6153  (768 values)
+trace stores mark  5: cycles min    6106  median    6363  max    6588  (768 values)
+trace stores mark 18: cycles min    6186  median    6440  max    6668  (768 values)
+trace stores mark 23: cycles min    6617  median    6820  max    7088  (768 values)
+trace stores mark 20: cycles min    6806  median    7007  max    7272  (768 values)
+trace stores mark  7: cycles min    8054  median   10031  max   10472  (768 values)
+trace stores mark  9: cycles min    7734  median    7998  max    8203  (768 values)
+trace stores mark  8: cycles min    9276  median   11037  max   11397  (768 values)
+trace steps asked  : 1240 1589 1873 2157 2923 3515 4028 4541
+trace steps arrived: 2016 2574 3050 3520 3990 4466 4967 5475
+trace launch 0: runs 6272 ns
+trace launch 1: runs 6432 ns, starts 1856 ns after the launch before it ended
+trace launch 2: runs 6400 ns, starts 1792 ns after the launch before it ended
+trace launch 3: runs 6400 ns, starts 1856 ns after the launch before it ended
+trace launch 4: runs 6368 ns, starts 1856 ns after the launch before it ended
+trace launch 5: runs 6400 ns, starts 1856 ns after the launch before it ended
+trace launch 6: runs 6368 ns, starts 1792 ns after the launch before it ended
+trace launch 7: runs 6432 ns, starts 1856 ns after the launch before it ended
+trace starts: 32 0 32 0 0 0 32 32 32 32 0 0 0 0 0 0 0
+trace ends:   6272 6240 6304 6304 6272 6176 6336 6336 6240 6304 6272 6240 6208 6208 6240 6240 6368
+exit 0 (trace nn 2048x512x2048 k26:sg1) at 4 s
+plan 2048x512x2048 k26:sg1:tc128: tiles 16 x 16 of 128 x 128, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 148 of 148 clusters, busiest 8.0 steps (mean 6.9), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 2, stagger 220 pause 513
+trace 2048x512x2048 k26:sg1:tc128: 10.246 us per launch in a row of 2000, 148 blocks
+trace stores mark 15: cycles min     528  median     593  max     654  (888 values)
+trace stores mark 14: cycles min     437  median     478  max     531  (888 values)
+trace stores mark  0: cycles min     603  median     703  max     800  (888 values)
+trace stores mark 16: cycles min     882  median     982  max    1080  (888 values)
+trace stores mark  1: cycles min     673  median     791  max     899  (888 values)
+trace stores mark 17: cycles min    1142  median    1293  max    1432  (888 values)
+trace stores mark  3: cycles min    1762  median    1922  max    2162  (888 values)
+trace stores mark  2: cycles min    3944  median    8442  max    8707  (888 values)
+trace stores mark  4: cycles min    5462  median   10040  max   10547  (888 values)
+trace stores mark  5: cycles min    5510  median   10333  max   12550  (888 values)
+trace stores mark 18: cycles min    5579  median   10405  max   12619  (888 values)
+trace stores mark 23: cycles min    5857  median   10644  max   12901  (888 values)
+trace stores mark 20: cycles min    6046  median   10826  max   13090  (888 values)
+trace stores mark  7: cycles min    7090  median   11661  max   14318  (888 values)
+trace stores mark  9: cycles min    6724  median   13022  max   13762  (888 values)
+trace stores mark  8: cycles min    8020  median   12175  max   15398  (888 values)
+trace steps asked  : 1329 1641 1925 2211 2629 3077 3548 4019
+trace steps arrived: 1949 2422 2892 3362 3832 4302 4772 5242
+trace launch 0: runs 8224 ns
+trace launch 1: runs 8608 ns, starts 1664 ns after the launch before it ended
+trace launch 2: runs 8512 ns, starts 1728 ns after the launch before it ended
+trace launch 3: runs 8352 ns, starts 1856 ns after the launch before it ended
+trace launch 4: runs 8544 ns, starts 1664 ns after the launch before it ended
+trace launch 5: runs 8576 ns, starts 1760 ns after the launch before it ended
+trace launch 6: runs 8160 ns, starts 1856 ns after the launch before it ended
+trace launch 7: runs 8544 ns, starts 1856 ns after the launch before it ended
+trace starts: 64 32 64 32 32 32 32 64 64 64 64 32 32 32 0 32 0 0 0 32
+trace ends:   8000 8000 8384 8064 8064 8096 8032 8480 8416 8480 8256 7968 8064 8096 4736 4864 4736 4736 4736 4832
+exit 0 (trace nn 2048x512x2048 k26:sg1:tc128) at 5 s
+plan 1024x256x1896 k26: tiles 4 x 8 of 256 x 256, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 32 of 74 clusters, busiest 4.0 steps (mean 3.8), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 8 MB, stores 7 MB, most items 1, stagger 73 pause 171
+trace 1024x256x1896 k26: 7.141 us per launch in a row of 2000, 64 blocks
+trace stores mark 15: cycles min     511  median     537  max     577  (384 values)
+trace stores mark 14: cycles min     608  median     649  max     714  (384 values)
+trace stores mark  0: cycles min     646  median     686  max     752  (384 values)
+trace stores mark 16: cycles min    1106  median    1288  max    1453  (384 values)
+trace stores mark  1: cycles min     729  median     776  max     837  (384 values)
+trace stores mark 17: cycles min    1309  median    1376  max    1586  (384 values)
+trace stores mark  3: cycles min    2125  median    2191  max    2393  (192 values)
+trace stores mark  2: cycles min    2301  median    2380  max    2696  (384 values)
+trace stores mark  4: cycles min    4340  median    4455  max    4671  (192 values)
+trace stores mark  5: cycles min    4384  median    4609  max    4840  (384 values)
+trace stores mark 18: cycles min    4453  median    4686  max    4918  (384 values)
+trace stores mark 23: cycles min    4728  median    5111  max    5339  (384 values)
+trace stores mark 20: cycles min    4934  median    5310  max    5735  (384 values)
+trace stores mark  7: cycles min    6176  median    8338  max    9128  (384 values)
+trace stores mark  9: cycles min    5643  median    6327  max    6674  (384 values)
+trace stores mark  8: cycles min    7042  median    9343  max    9723  (384 values)
+trace steps asked  : 1412 1676 1916 2156
+trace steps arrived: 2210 2764 3312 3860
+trace launch 0: runs 5216 ns
+trace launch 1: runs 5376 ns, starts 1760 ns after the launch before it ended
+trace launch 2: runs 5376 ns, starts 1728 ns after the launch before it ended
+trace launch 3: runs 5376 ns, starts 1728 ns after the launch before it ended
+trace launch 4: runs 5376 ns, starts 1760 ns after the launch before it ended
+trace launch 5: runs 5408 ns, starts 1856 ns after the launch before it ended
+trace launch 6: runs 5376 ns, starts 1824 ns after the launch before it ended
+trace launch 7: runs 5408 ns, starts 1760 ns after the launch before it ended
+trace starts: 32 32 32 32 32 32 32 64 96
+trace ends:   5376 5280 5248 5312 5216 5344 5280 5408 4096
+exit 0 (trace nn 1024x256x1896 k26) at 5 s
+plan 1024x256x1896 k26:sg1:tc128: tiles 8 x 15 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 120 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 15 MB, stores 7 MB, most items 1, stagger 110 pause 256
+trace 1024x256x1896 k26:sg1:tc128: 5.762 us per launch in a row of 2000, 120 blocks
+trace stores mark 15: cycles min     530  median     585  max     643  (720 values)
+trace stores mark 14: cycles min     436  median     474  max     519  (720 values)
+trace stores mark  0: cycles min     605  median     638  max     694  (720 values)
+trace stores mark 16: cycles min     876  median     920  max     977  (720 values)
+trace stores mark  1: cycles min     675  median     731  max     789  (720 values)
+trace stores mark 17: cycles min    1141  median    1205  max    1470  (720 values)
+trace stores mark  3: cycles min    1902  median    1963  max    2177  (720 values)
+trace stores mark  2: cycles min    2187  median    2248  max    2960  (720 values)
+trace stores mark  4: cycles min    3719  median    3797  max    4285  (720 values)
+trace stores mark  5: cycles min    3775  median    3853  max    4345  (720 values)
+trace stores mark 18: cycles min    3845  median    3923  max    4419  (720 values)
+trace stores mark 23: cycles min    4120  median    4200  max    4691  (720 values)
+trace stores mark 20: cycles min    4307  median    4394  max    4891  (720 values)
+trace stores mark  7: cycles min    5345  median    5686  max    6175  (720 values)
+trace stores mark  9: cycles min    4976  median    5091  max    5583  (720 values)
+trace stores mark  8: cycles min    6276  median    6739  max    6976  (720 values)
+trace steps asked  : 1233 1575 1859 2143
+trace steps arrived: 1990 2464 2946 3417
+trace launch 0: runs 3776 ns
+trace launch 1: runs 3872 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 3904 ns, starts 1824 ns after the launch before it ended
+trace launch 3: runs 3936 ns, starts 1824 ns after the launch before it ended
+trace launch 4: runs 3872 ns, starts 1824 ns after the launch before it ended
+trace launch 5: runs 3904 ns, starts 1856 ns after the launch before it ended
+trace launch 6: runs 3904 ns, starts 1856 ns after the launch before it ended
+trace launch 7: runs 3904 ns, starts 1856 ns after the launch before it ended
+trace starts: 32 32 32 32 0 0 32 32 32 32 0 0 0 32 0 32
+trace ends:   3840 3808 3744 3744 3680 3680 3744 3744 3744 3744 3712 3808 3712 3872 3744 3840
+exit 0 (trace nn 1024x256x1896 k26:sg1:tc128) at 6 s
+plan 256x4096x256 k26: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+trace 256x4096x256 k26: 8.453 us per launch in a row of 2000, 64 blocks
+trace adds   mark 15: cycles min     512  median     538  max     582  (384 values)
+trace adds   mark 14: cycles min     599  median     649  max     711  (384 values)
+trace adds   mark  0: cycles min     637  median     687  max     749  (384 values)
+trace adds   mark 16: cycles min    1104  median    1311  max    1787  (384 values)
+trace adds   mark  1: cycles min     731  median     779  max     891  (384 values)
+trace adds   mark 17: cycles min    1261  median    1371  max    1501  (384 values)
+trace adds   mark  3: cycles min    1978  median    2081  max    2470  (192 values)
+trace adds   mark  2: cycles min    1831  median    1909  max    1993  (384 values)
+trace adds   mark  4: cycles min    3159  median    3300  max    3644  (192 values)
+trace adds   mark 10: cycles min    3498  median    3549  max    3565  (12 values)
+trace adds   mark 13: cycles min    4349  median    4398  max    4483  (5 values)
+trace adds   mark  5: cycles min    4127  median    4373  max    5413  (384 values)
+trace adds   mark 18: cycles min    4205  median    4499  max    5534  (384 values)
+trace adds   mark 23: cycles min    4404  median    4897  max    5890  (384 values)
+trace adds   mark 19: cycles min    5863  median    6522  max    7277  (367 values)
+trace adds   mark 20: cycles min    4600  median    6663  max    7424  (384 values)
+trace adds   mark  7: cycles min    5342  median   10218  max   10998  (384 values)
+trace adds   mark  9: cycles min    6520  median    7538  max    8077  (384 values)
+trace adds   mark  8: cycles min    5643  median   11393  max   12019  (384 values)
+trace steps asked  : 1408 1685
+trace steps arrived: 2100 2668
+trace launch 0: runs 6400 ns
+trace launch 1: runs 6432 ns, starts 2016 ns after the launch before it ended
+trace launch 2: runs 6432 ns, starts 2048 ns after the launch before it ended
+trace launch 3: runs 6400 ns, starts 2016 ns after the launch before it ended
+trace launch 4: runs 6368 ns, starts 2016 ns after the launch before it ended
+trace launch 5: runs 6400 ns, starts 1984 ns after the launch before it ended
+trace launch 6: runs 6464 ns, starts 2016 ns after the launch before it ended
+trace launch 7: runs 6496 ns, starts 2016 ns after the launch before it ended
+trace starts: 32 32 32 32 32 32 32 64 96
+trace ends:   6016 5952 6400 6272 6368 6176 6368 6304 6304
+exit 0 (trace nn 256x4096x256 k26) at 6 s
+plan 256x4096x256 k26:sg1:tc128: tiles 2 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+trace 256x4096x256 k26:sg1:tc128: 6.687 us per launch in a row of 2000, 128 blocks
+trace adds   mark 15: cycles min     530  median     588  max     652  (768 values)
+trace adds   mark 14: cycles min     437  median     476  max     528  (768 values)
+trace adds   mark  0: cycles min     605  median     641  max     703  (768 values)
+trace adds   mark 16: cycles min     866  median     921  max     976  (768 values)
+trace adds   mark  1: cycles min     675  median     733  max     797  (768 values)
+trace adds   mark 17: cycles min    1141  median    1206  max    1278  (768 values)
+trace adds   mark  3: cycles min    1738  median    1964  max    2325  (768 values)
+trace adds   mark  2: cycles min    1598  median    1683  max    1766  (768 values)
+trace adds   mark  4: cycles min    2642  median    2848  max    3207  (768 values)
+trace adds   mark 10: cycles min    3129  median    3164  max    3274  (24 values)
+trace adds   mark  5: cycles min    2800  median    3901  max    4240  (768 values)
+trace adds   mark 18: cycles min    2872  median    4018  max    4360  (768 values)
+trace adds   mark 23: cycles min    3081  median    4274  max    4728  (768 values)
+trace adds   mark 19: cycles min    3756  median    5363  max    5795  (744 values)
+trace adds   mark 20: cycles min    3894  median    5494  max    5933  (768 values)
+trace adds   mark  7: cycles min    4713  median    6760  max    7248  (768 values)
+trace adds   mark  9: cycles min    4621  median    6106  max    6563  (768 values)
+trace adds   mark  8: cycles min    5083  median    8146  max    8711  (768 values)
+trace steps asked  : 1236 1576
+trace steps arrived: 1992 2466
+trace launch 0: runs 4640 ns
+trace launch 1: runs 4704 ns, starts 1920 ns after the launch before it ended
+trace launch 2: runs 4736 ns, starts 1952 ns after the launch before it ended
+trace launch 3: runs 4704 ns, starts 1888 ns after the launch before it ended
+trace launch 4: runs 4704 ns, starts 2016 ns after the launch before it ended
+trace launch 5: runs 4768 ns, starts 1984 ns after the launch before it ended
+trace launch 6: runs 4640 ns, starts 1952 ns after the launch before it ended
+trace launch 7: runs 4736 ns, starts 2016 ns after the launch before it ended
+trace starts: 64 32 32 32 0 0 64 32 32 32 32 0 32 32 32 32 32
+trace ends:   3712 4480 4512 3968 3840 4352 4512 4416 3680 4416 3968 4032 3840 4320 4512 4192 4448
+exit 0 (trace nn 256x4096x256 k26:sg1:tc128) at 7 s
+plan 256x4096x256 k26:zm16: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+trace 256x4096x256 k26:zm16: 8.858 us per launch in a row of 2000, 64 blocks
+trace adds   mark 15: cycles min     513  median     538  max     580  (384 values)
+trace adds   mark 14: cycles min     610  median     649  max     713  (384 values)
+trace adds   mark  0: cycles min     648  median     687  max     751  (384 values)
+trace adds   mark 16: cycles min    1108  median    1303  max    1782  (384 values)
+trace adds   mark  1: cycles min     730  median     777  max     882  (384 values)
+trace adds   mark 17: cycles min    1242  median    1367  max    1476  (384 values)
+trace adds   mark  3: cycles min    1987  median    2047  max    2455  (192 values)
+trace adds   mark  2: cycles min    1807  median    1903  max    2019  (384 values)
+trace adds   mark  4: cycles min    3169  median    3250  max    3630  (192 values)
+trace adds   mark 10: cycles min    3755  median    3811  max    4181  (12 values)
+trace adds   mark  5: cycles min    4144  median    4380  max    4850  (384 values)
+trace adds   mark 18: cycles min    4267  median    4503  max    5005  (384 values)
+trace adds   mark 23: cycles min    4498  median    4891  max    5549  (384 values)
+trace adds   mark 19: cycles min    6787  median    7236  max    7917  (372 values)
+trace adds   mark 20: cycles min    4891  median    7451  max    8234  (384 values)
+trace adds   mark  7: cycles min    5732  median   10962  max   11822  (384 values)
+trace adds   mark  9: cycles min    7833  median    8354  max    9012  (384 values)
+trace adds   mark  8: cycles min    6081  median   12231  max   12874  (384 values)
+trace steps asked  : 1404 1676
+trace steps arrived: 2066 2634
+trace launch 0: runs 6816 ns
+trace launch 1: runs 6848 ns, starts 2016 ns after the launch before it ended
+trace launch 2: runs 6880 ns, starts 2016 ns after the launch before it ended
+trace launch 3: runs 6816 ns, starts 2016 ns after the launch before it ended
+trace launch 4: runs 6880 ns, starts 2016 ns after the launch before it ended
+trace launch 5: runs 6880 ns, starts 2016 ns after the launch before it ended
+trace launch 6: runs 6816 ns, starts 2016 ns after the launch before it ended
+trace launch 7: runs 6784 ns, starts 2016 ns after the launch before it ended
+trace starts: 32 32 0 32 0 32 32 64 64
+trace ends:   6560 6368 6688 6656 6720 6592 6720 6720 6688
+exit 0 (trace nn 256x4096x256 k26:zm16) at 7 s
+plan 1024x4096x1024 k26: tiles 4 x 4 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 64 of 74 clusters, busiest 16.0 steps (mean 16.0), 16 cut tiles in 64 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+trace 1024x4096x1024 k26: 13.428 us per launch in a row of 2000, 128 blocks
+trace adds   mark 15: cycles min     501  median     541  max     589  (768 values)
+trace adds   mark 14: cycles min     596  median     654  max     720  (768 values)
+trace adds   mark  0: cycles min     634  median     692  max     758  (768 values)
+trace adds   mark 16: cycles min    1109  median    1648  max    2020  (768 values)
+trace adds   mark  1: cycles min     724  median     786  max     920  (768 values)
+trace adds   mark 17: cycles min    1239  median    1319  max    1423  (768 values)
+trace adds   mark  3: cycles min    2239  median    2445  max    2676  (384 values)
+trace adds   mark  2: cycles min    8412  median    8699  max   10668  (768 values)
+trace adds   mark  4: cycles min   11169  median   12241  max   16345  (384 values)
+trace adds   mark 10: cycles min    4611  median    5852  max    8780  (192 values)
+trace adds   mark 13: cycles min    5091  median    7679  max   16552  (565 values)
+trace adds   mark  5: cycles min   11327  median   12441  max   17416  (768 values)
+trace adds   mark 18: cycles min   11396  median   12535  max   17536  (768 values)
+trace adds   mark 23: cycles min   11745  median   12954  max   17730  (768 values)
+trace adds   mark 19: cycles min   13870  median   14107  max   14224  (11 values)
+trace adds   mark 20: cycles min   11957  median   13288  max   18113  (768 values)
+trace adds   mark  7: cycles min   13104  median   16375  max   20883  (768 values)
+trace adds   mark  9: cycles min   13045  median   15256  max   19807  (768 values)
+trace adds   mark  8: cycles min   13767  median   17516  max   21913  (768 values)
+trace steps asked  : 1361 1639 1951 2231 2522 2949 3425 3938
+trace steps arrived: 2465 3024 3585 4182 4738 5293 5847 6406
+trace launch 0: runs 11360 ns
+trace launch 1: runs 11968 ns, starts 1792 ns after the launch before it ended
+trace launch 2: runs 11360 ns, starts 1696 ns after the launch before it ended
+trace launch 3: runs 12416 ns, starts 1664 ns after the launch before it ended
+trace launch 4: runs 11360 ns, starts 1664 ns after the launch before it ended
+trace launch 5: runs 12448 ns, starts 1664 ns after the launch before it ended
+trace launch 6: runs 11776 ns, starts 1664 ns after the launch before it ended
+trace launch 7: runs 11136 ns, starts 1664 ns after the launch before it ended
+trace starts: 32 32 32 64 32 64 32 64 64 64 64 64 64 96 96 96 96
+trace ends:   10848 10944 9760 11104 9760 10912 9792 11104 9920 10880 9824 9856 9856 11040 9984 10944 9824
+exit 0 (trace nn 1024x4096x1024 k26) at 8 s
+plan 1024x4096x1024 k26:sg1: tiles 8 x 4 of 128 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 96 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+trace 1024x4096x1024 k26:sg1: 13.573 us per launch in a row of 2000, 128 blocks
+trace adds   mark 15: cycles min     530  median     588  max     643  (768 values)
+trace adds   mark 14: cycles min     434  median     476  max     526  (768 values)
+trace adds   mark  0: cycles min     605  median     640  max     701  (768 values)
+trace adds   mark 16: cycles min     864  median     923  max     982  (768 values)
+trace adds   mark  1: cycles min     662  median     721  max     775  (768 values)
+trace adds   mark 17: cycles min    1092  median    1190  max    1289  (768 values)
+trace adds   mark  3: cycles min    1908  median    2114  max    2450  (768 values)
+trace adds   mark  2: cycles min   10919  median   12313  max   13900  (768 values)
+trace adds   mark  4: cycles min   12799  median   14244  max   15587  (768 values)
+trace adds   mark 10: cycles min    4924  median    5995  max    7295  (192 values)
+trace adds   mark 13: cycles min    5912  median    8114  max   13377  (576 values)
+trace adds   mark  5: cycles min   13201  median   14669  max   16015  (768 values)
+trace adds   mark 18: cycles min   13285  median   14747  max   16099  (768 values)
+trace adds   mark 23: cycles min   13713  median   15132  max   16513  (768 values)
+trace adds   mark 20: cycles min   13892  median   15309  max   16685  (768 values)
+trace adds   mark  7: cycles min   15472  median   18494  max   20608  (768 values)
+trace adds   mark  9: cycles min   14833  median   16305  max   17638  (768 values)
+trace adds   mark  8: cycles min   16829  median   19731  max   21791  (768 values)
+trace steps asked  : 1217 1562 1936 2351 3080 3579 4440 4985
+trace steps arrived: 2142 2620 3532 4042 5082 5644 6238 6799
+trace launch 0: runs 11936 ns
+trace launch 1: runs 12096 ns, starts 1664 ns after the launch before it ended
+trace launch 2: runs 11904 ns, starts 1632 ns after the launch before it ended
+trace launch 3: runs 11872 ns, starts 1632 ns after the launch before it ended
+trace launch 4: runs 12160 ns, starts 1632 ns after the launch before it ended
+trace launch 5: runs 11808 ns, starts 1600 ns after the launch before it ended
+trace launch 6: runs 11232 ns, starts 1856 ns after the launch before it ended
+trace launch 7: runs 11872 ns, starts 1824 ns after the launch before it ended
+trace starts: 64 32 64 32 32 0 64 64 64 64 32 32 32 32 32 32 32
+trace ends:   11552 11456 11648 11616 11520 11392 11616 11520 11616 11488 11392 11424 11392 11488 11520 11488 11424
+exit 0 (trace nn 1024x4096x1024 k26:sg1) at 8 s
+plan 128x2048x7168 k26: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+trace 128x2048x7168 k26: 11.114 us per launch in a row of 2000, 140 blocks
+trace adds   mark 15: cycles min     522  median     584  max     632  (840 values)
+trace adds   mark 14: cycles min     418  median     453  max     505  (840 values)
+trace adds   mark  0: cycles min     594  median     638  max     684  (840 values)
+trace adds   mark 16: cycles min     860  median     916  max     974  (840 values)
+trace adds   mark  1: cycles min     656  median     719  max     769  (840 values)
+trace adds   mark 17: cycles min    1027  median    1104  max    1183  (840 values)
+trace adds   mark  3: cycles min    1879  median    2110  max    2439  (840 values)
+trace adds   mark  2: cycles min    3386  median    3761  max    4535  (840 values)
+trace adds   mark  4: cycles min    5486  median    5928  max    9673  (840 values)
+trace adds   mark 10: cycles min    5183  median    5448  max    6493  (168 values)
+trace adds   mark 13: cycles min    5611  median    6141  max   11529  (548 values)
+trace adds   mark  5: cycles min    6029  median    6903  max   12271  (840 values)
+trace adds   mark 18: cycles min    6098  median    7043  max   12392  (840 values)
+trace adds   mark 23: cycles min    6358  median    7434  max   12715  (840 values)
+trace adds   mark 19: cycles min    8179  median    9971  max   13729  (124 values)
+trace adds   mark 20: cycles min    6536  median    7767  max   13872  (840 values)
+trace adds   mark  7: cycles min    7258  median   10913  max   15783  (840 values)
+trace adds   mark  9: cycles min    7956  median    9456  max   14966  (840 values)
+trace adds   mark  8: cycles min    8050  median   12126  max   16963  (840 values)
+trace steps asked  : 1145 1395 1691 1957 3000 3607 4129
+trace steps arrived: 2137 2735 3230 3863 4942 5480 5303
+trace launch 0: runs 9184 ns
+trace launch 1: runs 9856 ns, starts 1664 ns after the launch before it ended
+trace launch 2: runs 9088 ns, starts 1664 ns after the launch before it ended
+trace launch 3: runs 8960 ns, starts 1792 ns after the launch before it ended
+trace launch 4: runs 9408 ns, starts 1696 ns after the launch before it ended
+trace launch 5: runs 8896 ns, starts 1792 ns after the launch before it ended
+trace launch 6: runs 9088 ns, starts 1792 ns after the launch before it ended
+trace launch 7: runs 9408 ns, starts 1792 ns after the launch before it ended
+trace starts: 64 32 32 32 32 32 32 32 64 32 64 32 32 32 32 32 32 32 32
+trace ends:   6656 6464 8672 6656 6592 6912 7008 7456 9088 7744 7296 7456 7456 7008 6976 6656 6560 7456 6816
+exit 0 (trace nt 128x2048x7168 k26) at 9 s
+plan 128x2048x7168 k26:tc128: tiles 1 x 56 of 128 x 128, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 112 of 148 clusters, busiest 8.0 steps (mean 8.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 56 MB, stores 7 MB, most items 1, stagger 320 pause 1300
+trace 128x2048x7168 k26:tc128: 9.869 us per launch in a row of 2000, 112 blocks
+trace adds   mark 15: cycles min     529  median     580  max     617  (672 values)
+trace adds   mark 14: cycles min     425  median     450  max     493  (672 values)
+trace adds   mark  0: cycles min     595  median     634  max     672  (672 values)
+trace adds   mark 16: cycles min     863  median     910  max     952  (672 values)
+trace adds   mark  1: cycles min     673  median     726  max     761  (672 values)
+trace adds   mark 17: cycles min    1033  median    1104  max    1172  (672 values)
+trace adds   mark  3: cycles min    1614  median    1773  max    1935  (672 values)
+trace adds   mark  2: cycles min    7863  median    8689  max   10551  (672 values)
+trace adds   mark  4: cycles min    9406  median   10238  max   12088  (672 values)
+trace adds   mark 10: cycles min    4895  median    5823  max    7489  (336 values)
+trace adds   mark 13: cycles min    5483  median    6612  max    9584  (336 values)
+trace adds   mark  5: cycles min    9467  median   10297  max   12149  (672 values)
+trace adds   mark 18: cycles min    9539  median   10369  max   12220  (672 values)
+trace adds   mark 23: cycles min    9812  median   10644  max   12499  (672 values)
+trace adds   mark 20: cycles min    9990  median   10823  max   12697  (672 values)
+trace adds   mark  7: cycles min   11235  median   12140  max   14002  (672 values)
+trace adds   mark  9: cycles min   10674  median   11504  max   13355  (672 values)
+trace adds   mark  8: cycles min   12524  median   13496  max   15351  (672 values)
+trace steps asked  : 1206 1568 1808 2100 2471 3084 3541 4202
+trace steps arrived: 1801 2368 2944 3596 4083 4998 5610 6090
+trace launch 0: runs 7840 ns
+trace launch 1: runs 8192 ns, starts 1632 ns after the launch before it ended
+trace launch 2: runs 8032 ns, starts 1632 ns after the launch before it ended
+trace launch 3: runs 7744 ns, starts 1632 ns after the launch before it ended
+trace launch 4: runs 8128 ns, starts 1728 ns after the launch before it ended
+trace launch 5: runs 8064 ns, starts 1632 ns after the launch before it ended
+trace launch 6: runs 8416 ns, starts 1664 ns after the launch before it ended
+trace launch 7: runs 8192 ns, starts 1632 ns after the launch before it ended
+trace starts: 32 32 32 32 0 0 32 64 32 0 0 0 32 0 32
+trace ends:   8064 7584 8192 8128 7456 7616 8064 8032 8032 7616 7648 7552 7648 7552 7392
+exit 0 (trace nt 128x2048x7168 k26:tc128) at 9 s
+plan 128x7168x4096 k26: tiles 1 x 16 of 128 x 256, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 144 of 148 clusters, busiest 13.0 steps (mean 12.4), 16 cut tiles in 144 pieces, 0% of the steps shared, copies 84 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+trace 128x7168x4096 k26: 13.489 us per launch in a row of 2000, 144 blocks
+trace adds   mark 15: cycles min     530  median     586  max     650  (864 values)
+trace adds   mark 14: cycles min     436  median     476  max     528  (864 values)
+trace adds   mark  0: cycles min     600  median     640  max     703  (864 values)
+trace adds   mark 16: cycles min     862  median     920  max     983  (864 values)
+trace adds   mark  1: cycles min     666  median     720  max     786  (864 values)
+trace adds   mark 17: cycles min    1130  median    1200  max    1285  (864 values)
+trace adds   mark  3: cycles min    2050  median    2280  max    2640  (864 values)
+trace adds   mark  2: cycles min    7177  median   10566  max   13098  (864 values)
+trace adds   mark  4: cycles min   11283  median   12759  max   14402  (864 values)
+trace adds   mark 10: cycles min    4985  median    5394  max    5815  (96 values)
+trace adds   mark 13: cycles min    5859  median    8578  max   12882  (768 values)
+trace adds   mark  5: cycles min   11701  median   13183  max   14840  (864 values)
+trace adds   mark 18: cycles min   11770  median   13259  max   14924  (864 values)
+trace adds   mark 23: cycles min   12123  median   13673  max   15349  (864 values)
+trace adds   mark 20: cycles min   12299  median   13849  max   15521  (864 values)
+trace adds   mark  7: cycles min   14076  median   17179  max   20123  (864 values)
+trace adds   mark  9: cycles min   13354  median   14814  max   16471  (864 values)
+trace adds   mark  8: cycles min   15555  median   18523  max   21399  (864 values)
+trace steps asked  : 1227 1568 1876 2202 3216 3856 4586 5252
+trace steps arrived: 2307 2932 3675 4334 4940 5457 6006 8375
+trace launch 0: runs 11616 ns
+trace launch 1: runs 12000 ns, starts 1696 ns after the launch before it ended
+trace launch 2: runs 11424 ns, starts 1632 ns after the launch before it ended
+trace launch 3: runs 11232 ns, starts 1888 ns after the launch before it ended
+trace launch 4: runs 11616 ns, starts 1856 ns after the launch before it ended
+trace launch 5: runs 11904 ns, starts 1632 ns after the launch before it ended
+trace launch 6: runs 11840 ns, starts 1856 ns after the launch before it ended
+trace launch 7: runs 11584 ns, starts 1856 ns after the launch before it ended
+trace starts: 32 32 32 32 32 0 32 32 64 32 64 32 0 0 32 32 32 32 32
+trace ends:   10432 10464 10688 10784 10720 10432 10400 10784 10848 10944 10880 11296 11360 11136 9888 9984 10688 9792 10944
+exit 0 (trace nn 128x7168x4096 k26) at 10 s
+plan 4096x4096x4096 k26:g2: tiles 16 x 16 of 256 x 256, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 809 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+trace 4096x4096x4096 k26:g2: 90.454 us per launch in a row of 2000, 148 blocks
+trace stores mark 15: cycles min     504  median     558  max     620  (888 values)
+trace stores mark 14: cycles min     601  median     671  max     760  (888 values)
+trace stores mark  0: cycles min     887  median    1314  max    2106  (888 values)
+trace stores mark 16: cycles min    1341  median    1854  max    2794  (888 values)
+trace stores mark  1: cycles min     966  median    1404  max    2213  (888 values)
+trace stores mark 17: cycles min    1839  median    2470  max    3251  (888 values)
+trace stores mark  3: cycles min    2577  median    4671  max    5320  (444 values)
+trace stores mark  2: cycles min  100809  median  118229  max  120402  (888 values)
+trace stores mark  4: cycles min  103767  median  121132  max  123198  (444 values)
+trace stores mark  5: cycles min  103841  median  121596  max  123933  (888 values)
+trace stores mark 18: cycles min  103923  median  121667  max  124011  (888 values)
+trace stores mark 23: cycles min  104361  median  122031  max  124430  (888 values)
+trace stores mark 20: cycles min  104557  median  122260  max  124725  (888 values)
+trace stores mark  7: cycles min  107063  median  124870  max  127422  (888 values)
+trace stores mark  9: cycles min  105532  median  123235  max  125412  (888 values)
+trace stores mark  8: cycles min  108075  median  125856  max  128243  (888 values)
+trace steps asked  : 2497 2847 3202 3555 6238 7268 8291 9315
+trace steps arrived: 4690 5609 6516 7423 8331 9238 10147 11056
+trace launch 0: runs 89280 ns
+trace launch 1: runs 88960 ns, starts 1984 ns after the launch before it ended
+trace launch 2: runs 89440 ns, starts 2176 ns after the launch before it ended
+trace launch 3: runs 89696 ns, starts 2208 ns after the launch before it ended
+trace launch 4: runs 89248 ns, starts 1952 ns after the launch before it ended
+trace launch 5: runs 89632 ns, starts 2240 ns after the launch before it ended
+trace launch 6: runs 89312 ns, starts 2016 ns after the launch before it ended
+trace launch 7: runs 89088 ns, starts 2048 ns after the launch before it ended
+trace starts: 32 32 64 32 64 32 64 32 96 32 64 64 96 32 96 32 32 64 96 96
+trace ends:   87552 88160 87136 88288 87296 88320 87296 88256 87360 88320 87168 86912 87616 87488 88416 87200 78144 87136 77472 80544
+exit 0 (trace nn 4096x4096x4096 k26:g2) at 11 s
+== checks and times
+plan 2048x512x2048 k26: tiles 8 x 8 of 256 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 64 of 74 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 32 MB, stores 16 MB, most items 1, stagger 146 pause 342
+plan 2048x512x2048 k26:sg1: tiles 16 x 8 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1, stagger 220 pause 513
+plan 2048x512x2048 k26:tc128: tiles 8 x 16 of 256 x 128, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 8.0 steps (mean 6.9), 0 cut tiles in 0 pieces, 42% of the steps shared, copies 41 MB, stores 16 MB, most items 2, stagger 146 pause 342
+plan 2048x512x2048 k26:sg1:tc128: tiles 16 x 16 of 128 x 128, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 148 of 148 clusters, busiest 8.0 steps (mean 6.9), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 2, stagger 220 pause 513
+check before 2048x512x2048 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 2048x512x2048 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 2048x512x2048 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 2048x512x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 2048x512x2048 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 2048x512x2048 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 2048x512x2048 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+sum 2048x512x2048        blas                              7.291 us     589 TFLOPS  time / fastest cuBLAS 1.0576 (1.0570 to 1.0577)  clock 1965 MHz
+sum 2048x512x2048        lt                                6.894 us     623 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 2048x512x2048        k25                               9.121 us     471 TFLOPS  time / fastest cuBLAS 1.3230 (1.3225 to 1.3236)  clock 1965 MHz
+sum 2048x512x2048        k26                               8.293 us     518 TFLOPS  time / fastest cuBLAS 1.2030 (1.2024 to 1.2032)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1                           8.064 us     533 TFLOPS  time / fastest cuBLAS 1.1698 (1.1692 to 1.1699)  clock 1965 MHz
+sum 2048x512x2048        k26:tc128                        11.539 us     372 TFLOPS  time / fastest cuBLAS 1.6735 (1.6735 to 1.6741)  clock 1965 MHz
+sum 2048x512x2048        k26:sg1:tc128                    10.123 us     424 TFLOPS  time / fastest cuBLAS 1.4686 (1.4678 to 1.4686)  clock 1965 MHz
+check after 2048x512x2048 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 2048x512x2048 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+plan 1024x256x1896 k26: tiles 4 x 8 of 256 x 256, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 32 of 74 clusters, busiest 4.0 steps (mean 3.8), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 8 MB, stores 7 MB, most items 1, stagger 73 pause 171
+plan 1024x256x1896 k26:sg1: tiles 8 x 8 of 128 x 256, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 64 of 148 clusters, busiest 4.0 steps (mean 3.8), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 12 MB, stores 7 MB, most items 1, stagger 110 pause 256
+plan 1024x256x1896 k26:tc128: tiles 4 x 15 of 256 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 60 of 74 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 11 MB, stores 7 MB, most items 1, stagger 73 pause 171
+plan 1024x256x1896 k26:sg1:tc128: tiles 8 x 15 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 120 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 15 MB, stores 7 MB, most items 1, stagger 110 pause 256
+check before 1024x256x1896 blas: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check before 1024x256x1896 lt: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check before 1024x256x1896 k25: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check before 1024x256x1896 k26: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check before 1024x256x1896 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check before 1024x256x1896 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check before 1024x256x1896 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+sum 1024x256x1896        blas                              4.453 us     223 TFLOPS  time / fastest cuBLAS 1.0002 (1.0001 to 1.0011)  clock 1965 MHz
+sum 1024x256x1896        lt                                4.450 us     223 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x256x1896        k25                               7.726 us     129 TFLOPS  time / fastest cuBLAS 1.7362 (1.7348 to 1.7363)  clock 1965 MHz
+sum 1024x256x1896        k26                               6.912 us     144 TFLOPS  time / fastest cuBLAS 1.5531 (1.5525 to 1.5535)  clock 1965 MHz
+sum 1024x256x1896        k26:sg1                           7.302 us     136 TFLOPS  time / fastest cuBLAS 1.6405 (1.6404 to 1.6411)  clock 1965 MHz
+sum 1024x256x1896        k26:tc128                         5.861 us     170 TFLOPS  time / fastest cuBLAS 1.3170 (1.3168 to 1.3173)  clock 1965 MHz
+sum 1024x256x1896        k26:sg1:tc128                     5.556 us     179 TFLOPS  time / fastest cuBLAS 1.2481 (1.2473 to 1.2517)  clock 1965 MHz
+check after 1024x256x1896 k25: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check after 1024x256x1896 k26: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check after 1024x256x1896 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check after 1024x256x1896 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+check after 1024x256x1896 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.45e-07
+plan 256x4096x256 k26: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:sg1: tiles 2 x 1 of 128 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 64 of 148 clusters, busiest 2.0 steps (mean 2.0), 2 cut tiles in 64 pieces, 0% of the steps shared, copies 6 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:tc128: tiles 1 x 2 of 256 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 64 of 74 clusters, busiest 1.0 steps (mean 1.0), 2 cut tiles in 64 pieces, 0% of the steps shared, copies 6 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:sg1:tc128: tiles 2 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+check before 256x4096x256 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-05
+check before 256x4096x256 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-05
+check before 256x4096x256 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.06e-06
+check before 256x4096x256 k26: 2 launches, 0 with errors, 0 elements off, max rel error 4.72e-07
+check before 256x4096x256 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 4.57e-07
+check before 256x4096x256 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.67e-07
+check before 256x4096x256 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.74e-07
+sum 256x4096x256         blas                              5.909 us      91 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 256x4096x256         lt                                5.911 us      91 TFLOPS  time / fastest cuBLAS 1.0007 (0.9999 to 1.0007)  clock 1965 MHz
+sum 256x4096x256         k25                              12.302 us      44 TFLOPS  time / fastest cuBLAS 2.0821 (2.0811 to 2.0829)  clock 1965 MHz
+sum 256x4096x256         k26                               9.728 us      55 TFLOPS  time / fastest cuBLAS 1.6472 (1.6447 to 1.6473)  clock 1965 MHz
+sum 256x4096x256         k26:sg1                           7.928 us      68 TFLOPS  time / fastest cuBLAS 1.3417 (1.3410 to 1.3425)  clock 1965 MHz
+sum 256x4096x256         k26:tc128                         6.778 us      79 TFLOPS  time / fastest cuBLAS 1.1471 (1.1471 to 1.1475)  clock 1965 MHz
+sum 256x4096x256         k26:sg1:tc128                     6.495 us      83 TFLOPS  time / fastest cuBLAS 1.0993 (1.0985 to 1.0998)  clock 1965 MHz
+check after 256x4096x256 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.06e-06
+check after 256x4096x256 k26: 2 launches, 0 with errors, 0 elements off, max rel error 4.52e-07
+check after 256x4096x256 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 4.85e-07
+check after 256x4096x256 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.97e-07
+check after 256x4096x256 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.87e-07
+plan 1024x4096x1024 k26: tiles 4 x 4 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 64 of 74 clusters, busiest 16.0 steps (mean 16.0), 16 cut tiles in 64 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+plan 1024x4096x1024 k26:sg1: tiles 8 x 4 of 128 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 96 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+plan 1024x4096x1024 k26:tc128: tiles 4 x 8 of 256 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 64 of 74 clusters, busiest 16.0 steps (mean 16.0), 32 cut tiles in 64 pieces, 0% of the steps shared, copies 96 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 1024x4096x1024 k26:sg1:tc128: tiles 8 x 8 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 128 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+check before 1024x4096x1024 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.32e-05
+check before 1024x4096x1024 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.32e-05
+check before 1024x4096x1024 k25: 2 launches, 0 with errors, 0 elements off, max rel error 3.06e-06
+check before 1024x4096x1024 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.11e-06
+check before 1024x4096x1024 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.1e-06
+check before 1024x4096x1024 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check before 1024x4096x1024 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 1024x4096x1024       blas                              9.841 us     873 TFLOPS  time / fastest cuBLAS 1.1480 (1.1424 to 1.1495)  clock 1965 MHz
+sum 1024x4096x1024       lt                                8.573 us    1002 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k25                              13.748 us     625 TFLOPS  time / fastest cuBLAS 1.6057 (1.5956 to 1.6059)  clock 1965 MHz
+sum 1024x4096x1024       k26                              13.601 us     632 TFLOPS  time / fastest cuBLAS 1.5863 (1.5796 to 1.5871)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1                          13.261 us     648 TFLOPS  time / fastest cuBLAS 1.5484 (1.5401 to 1.5496)  clock 1965 MHz
+sum 1024x4096x1024       k26:tc128                        14.439 us     595 TFLOPS  time / fastest cuBLAS 1.6858 (1.6769 to 1.7073)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg1:tc128                    13.307 us     646 TFLOPS  time / fastest cuBLAS 1.5511 (1.5454 to 1.5770)  clock 1965 MHz
+check after 1024x4096x1024 k25: 2 launches, 0 with errors, 0 elements off, max rel error 3.06e-06
+check after 1024x4096x1024 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.08e-06
+check after 1024x4096x1024 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.1e-06
+check after 1024x4096x1024 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+ALL CHECKS PASSED
+exit 0 (nn 2048x512x2048,1024x256x1896,256x4096x256,1024x4096x1024 blas,lt,k25,k26,k26:sg1,k26:tc128,k26:sg1:tc128) at 17 s
+plan 512x1024x512 k26: tiles 2 x 2 of 256 x 256, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 4 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 293 pause 685
+plan 512x1024x512 k26:sg1: tiles 4 x 2 of 128 x 256, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 64 of 148 clusters, busiest 2.0 steps (mean 2.0), 8 cut tiles in 64 pieces, 0% of the steps shared, copies 6 MB, stores 8 MB, most items 1, stagger 320 pause 1026
+plan 512x1024x512 k26:tc128: tiles 2 x 4 of 256 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 64 of 74 clusters, busiest 1.0 steps (mean 1.0), 8 cut tiles in 64 pieces, 0% of the steps shared, copies 6 MB, stores 8 MB, most items 1, stagger 293 pause 685
+plan 512x1024x512 k26:sg1:tc128: tiles 4 x 4 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 16 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1, stagger 320 pause 1026
+check before 512x1024x512 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.37e-06
+check before 512x1024x512 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.37e-06
+check before 512x1024x512 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.37e-06
+check before 512x1024x512 k26: 2 launches, 0 with errors, 0 elements off, max rel error 3.44e-07
+check before 512x1024x512 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 3.46e-07
+check before 512x1024x512 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 3.7e-07
+check before 512x1024x512 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 3.42e-07
+sum 512x1024x512         blas                              4.375 us     123 TFLOPS  time / fastest cuBLAS 1.1374 (1.0482 to 1.1467)  clock 1965 MHz
+sum 512x1024x512         lt                                3.847 us     140 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 512x1024x512         k25                              10.529 us      51 TFLOPS  time / fastest cuBLAS 2.7369 (2.7325 to 2.7400)  clock 1965 MHz
+sum 512x1024x512         k26                               9.531 us      56 TFLOPS  time / fastest cuBLAS 2.4754 (2.4734 to 2.4790)  clock 1965 MHz
+sum 512x1024x512         k26:sg1                           7.596 us      71 TFLOPS  time / fastest cuBLAS 1.9745 (1.9713 to 1.9767)  clock 1965 MHz
+sum 512x1024x512         k26:tc128                         6.579 us      82 TFLOPS  time / fastest cuBLAS 1.7104 (1.7074 to 1.7127)  clock 1965 MHz
+sum 512x1024x512         k26:sg1:tc128                     6.434 us      83 TFLOPS  time / fastest cuBLAS 1.6726 (1.6687 to 1.6752)  clock 1965 MHz
+check after 512x1024x512 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.37e-06
+check after 512x1024x512 k26: 2 launches, 0 with errors, 0 elements off, max rel error 3.47e-07
+check after 512x1024x512 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 3.39e-07
+check after 512x1024x512 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 3.41e-07
+check after 512x1024x512 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 3.42e-07
+plan 512x512x2048 k26: tiles 2 x 8 of 256 x 256, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 64 of 74 clusters, busiest 2.0 steps (mean 2.0), 16 cut tiles in 64 pieces, 0% of the steps shared, copies 8 MB, stores 16 MB, most items 1, stagger 146 pause 342
+plan 512x512x2048 k26:sg1: tiles 4 x 8 of 128 x 256, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 2.0 steps (mean 2.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 12 MB, stores 16 MB, most items 1, stagger 220 pause 513
+plan 512x512x2048 k26:tc128: tiles 2 x 16 of 256 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 64 of 74 clusters, busiest 2.0 steps (mean 2.0), 32 cut tiles in 64 pieces, 0% of the steps shared, copies 12 MB, stores 8 MB, most items 1, stagger 146 pause 342
+plan 512x512x2048 k26:sg1:tc128: tiles 4 x 16 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 2.0 steps (mean 2.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 16 MB, stores 8 MB, most items 1, stagger 220 pause 513
+check before 512x512x2048 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 512x512x2048 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 512x512x2048 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check before 512x512x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 3.51e-07
+check before 512x512x2048 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 3.51e-07
+check before 512x512x2048 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.93e-07
+check before 512x512x2048 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.93e-07
+sum 512x512x2048         blas                              4.428 us     242 TFLOPS  time / fastest cuBLAS 1.2131 (1.1441 to 1.2512)  clock 1965 MHz
+sum 512x512x2048         lt                                3.539 us     303 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 512x512x2048         k25                               8.683 us     124 TFLOPS  time / fastest cuBLAS 2.4533 (2.3715 to 2.4537)  clock 1965 MHz
+sum 512x512x2048         k26                               8.053 us     133 TFLOPS  time / fastest cuBLAS 2.2754 (2.1994 to 2.2755)  clock 1965 MHz
+sum 512x512x2048         k26:sg1                           9.034 us     119 TFLOPS  time / fastest cuBLAS 2.5518 (2.4675 to 2.5532)  clock 1965 MHz
+sum 512x512x2048         k26:tc128                         8.047 us     133 TFLOPS  time / fastest cuBLAS 2.2661 (2.1978 to 2.2746)  clock 1965 MHz
+sum 512x512x2048         k26:sg1:tc128                     6.868 us     156 TFLOPS  time / fastest cuBLAS 1.9404 (1.8790 to 1.9406)  clock 1965 MHz
+check after 512x512x2048 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.23e-06
+check after 512x512x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 3.44e-07
+check after 512x512x2048 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 3.42e-07
+check after 512x512x2048 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.93e-07
+check after 512x512x2048 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.93e-07
+plan 2048x2048x2048 k26: tiles 8 x 8 of 256 x 256, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 64 of 74 clusters, busiest 32.0 steps (mean 32.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 128 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+plan 2048x2048x2048 k26:sg1: tiles 16 x 8 of 128 x 256, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 128 of 148 clusters, busiest 32.0 steps (mean 32.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 192 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+plan 2048x2048x2048 k26:tc128: tiles 8 x 16 of 256 x 128, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 42% of the steps shared, copies 165 MB, stores 16 MB, most items 2, stagger 320 pause 1300
+plan 2048x2048x2048 k26:sg1:tc128: tiles 16 x 16 of 128 x 128, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 148 of 148 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 256 MB, stores 16 MB, most items 2, stagger 320 pause 1300
+check before 2048x2048x2048 blas: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check before 2048x2048x2048 lt: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check before 2048x2048x2048 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check before 2048x2048x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check before 2048x2048x2048 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check before 2048x2048x2048 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check before 2048x2048x2048 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+sum 2048x2048x2048       blas                             14.341 us    1198 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 2048x2048x2048       lt                               14.678 us    1170 TFLOPS  time / fastest cuBLAS 1.0071 (1.0027 to 1.0237)  clock 1965 MHz
+sum 2048x2048x2048       k25                              16.412 us    1047 TFLOPS  time / fastest cuBLAS 1.1444 (1.1037 to 1.1451)  clock 1927 MHz
+sum 2048x2048x2048       k26                              15.431 us    1113 TFLOPS  time / fastest cuBLAS 1.0763 (1.0374 to 1.0957)  clock 1942 MHz
+sum 2048x2048x2048       k26:sg1                          15.576 us    1103 TFLOPS  time / fastest cuBLAS 1.0667 (1.0531 to 1.0918)  clock 1927 MHz
+sum 2048x2048x2048       k26:tc128                        22.486 us     764 TFLOPS  time / fastest cuBLAS 1.5467 (1.5203 to 1.5914)  clock 1875 MHz
+sum 2048x2048x2048       k26:sg1:tc128                    21.408 us     802 TFLOPS  time / fastest cuBLAS 1.4932 (1.4834 to 1.5208)  clock 1927 MHz
+check after 2048x2048x2048 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check after 2048x2048x2048 k26: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check after 2048x2048x2048 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check after 2048x2048x2048 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check after 2048x2048x2048 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+plan 1024x1024x4096 k26: tiles 4 x 16 of 256 x 256, 16 k steps, deal 1 quantum 0 band 1 wave 0 gap 8: 64 of 74 clusters, busiest 16.0 steps (mean 16.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 1, stagger 293 pause 685
+plan 1024x1024x4096 k26:sg1: tiles 8 x 16 of 128 x 256, 16 k steps, deal 1 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 96 MB, stores 16 MB, most items 1, stagger 320 pause 1026
+plan 1024x1024x4096 k26:tc128: tiles 4 x 32 of 256 x 128, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 42% of the steps shared, copies 82 MB, stores 16 MB, most items 2, stagger 293 pause 685
+plan 1024x1024x4096 k26:sg1:tc128: tiles 8 x 32 of 128 x 128, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 148 of 148 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 128 MB, stores 16 MB, most items 2, stagger 320 pause 1026
+check before 1024x1024x4096 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check before 1024x1024x4096 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check before 1024x1024x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check before 1024x1024x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check before 1024x1024x4096 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check before 1024x1024x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check before 1024x1024x4096 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+sum 1024x1024x4096       blas                              9.578 us     897 TFLOPS  time / fastest cuBLAS 1.0800 (1.0744 to 1.0802)  clock 1965 MHz
+sum 1024x1024x4096       lt                                8.869 us     969 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x4096       k25                              11.470 us     749 TFLOPS  time / fastest cuBLAS 1.2931 (1.2866 to 1.2935)  clock 1965 MHz
+sum 1024x1024x4096       k26                              10.645 us     807 TFLOPS  time / fastest cuBLAS 1.2002 (1.1940 to 1.2020)  clock 1965 MHz
+sum 1024x1024x4096       k26:sg1                          10.482 us     820 TFLOPS  time / fastest cuBLAS 1.1818 (1.1757 to 1.1821)  clock 1965 MHz
+sum 1024x1024x4096       k26:tc128                        14.581 us     589 TFLOPS  time / fastest cuBLAS 1.6440 (1.6410 to 1.6444)  clock 1965 MHz
+sum 1024x1024x4096       k26:sg1:tc128                    13.395 us     641 TFLOPS  time / fastest cuBLAS 1.5094 (1.5024 to 1.5138)  clock 1965 MHz
+check after 1024x1024x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check after 1024x1024x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check after 1024x1024x4096 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check after 1024x1024x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+check after 1024x1024x4096 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.48e-06
+ALL CHECKS PASSED
+exit 0 (nn 512x1024x512,512x512x2048,2048x2048x2048,1024x1024x4096 blas,lt,k25,k26,k26:sg1,k26:tc128,k26:sg1:tc128) at 24 s
+plan 4096x512x4096 k26: tiles 16 x 16 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4, stagger 146 pause 342
+plan 4096x512x4096 k26:sg1: tiles 32 x 16 of 128 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 148 of 148 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 192 MB, stores 64 MB, most items 4, stagger 220 pause 513
+plan 4096x512x4096 k26:tc128: tiles 16 x 32 of 256 x 128, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 28.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 141 MB, stores 64 MB, most items 7, stagger 146 pause 342
+plan 4096x512x4096 k26:sg1:tc128: tiles 32 x 32 of 128 x 128, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 148 of 148 clusters, busiest 28.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 256 MB, stores 64 MB, most items 7, stagger 220 pause 513
+check before 4096x512x4096 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check before 4096x512x4096 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check before 4096x512x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check before 4096x512x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check before 4096x512x4096 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check before 4096x512x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check before 4096x512x4096 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+sum 4096x512x4096        blas                             20.521 us     837 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1912 MHz
+sum 4096x512x4096        lt                               20.861 us     824 TFLOPS  time / fastest cuBLAS 1.0046 (1.0013 to 1.0166)  clock 1815 MHz
+sum 4096x512x4096        k25                              22.621 us     759 TFLOPS  time / fastest cuBLAS 1.0979 (1.0831 to 1.1164)  clock 1912 MHz
+sum 4096x512x4096        k26                              21.697 us     792 TFLOPS  time / fastest cuBLAS 1.0708 (1.0216 to 1.0777)  clock 1905 MHz
+sum 4096x512x4096        k26:sg1                          23.115 us     743 TFLOPS  time / fastest cuBLAS 1.1354 (1.1008 to 1.1440)  clock 1935 MHz
+sum 4096x512x4096        k26:tc128                        28.078 us     612 TFLOPS  time / fastest cuBLAS 1.3645 (1.3371 to 1.4145)  clock 1950 MHz
+sum 4096x512x4096        k26:sg1:tc128                    30.011 us     572 TFLOPS  time / fastest cuBLAS 1.4812 (1.4594 to 1.4908)  clock 1950 MHz
+check after 4096x512x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check after 4096x512x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check after 4096x512x4096 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check after 4096x512x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+check after 4096x512x4096 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.28e-06
+plan 2048x256x8192 k26: tiles 8 x 32 of 256 x 256, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 74 of 74 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 53 MB, stores 64 MB, most items 4, stagger 73 pause 171
+plan 2048x256x8192 k26:sg1: tiles 16 x 32 of 128 x 256, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 148 of 148 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 96 MB, stores 64 MB, most items 4, stagger 110 pause 256
+plan 2048x256x8192 k26:tc128: tiles 8 x 64 of 256 x 128, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 74 of 74 clusters, busiest 14.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 69 MB, stores 64 MB, most items 7, stagger 73 pause 171
+plan 2048x256x8192 k26:sg1:tc128: tiles 16 x 64 of 128 x 128, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 148 of 148 clusters, busiest 14.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 128 MB, stores 64 MB, most items 7, stagger 110 pause 256
+check before 2048x256x8192 blas: 2 launches, 0 with errors, 0 elements off, max rel error 6.66e-07
+check before 2048x256x8192 lt: 2 launches, 0 with errors, 0 elements off, max rel error 6.66e-07
+check before 2048x256x8192 k25: 2 launches, 0 with errors, 0 elements off, max rel error 6.81e-07
+check before 2048x256x8192 k26: 2 launches, 0 with errors, 0 elements off, max rel error 6.81e-07
+check before 2048x256x8192 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 6.66e-07
+check before 2048x256x8192 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.81e-07
+check before 2048x256x8192 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.66e-07
+sum 2048x256x8192        blas                             16.624 us     517 TFLOPS  time / fastest cuBLAS 1.0128 (1.0125 to 1.0133)  clock 1965 MHz
+sum 2048x256x8192        lt                               16.412 us     523 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 2048x256x8192        k25                              18.676 us     460 TFLOPS  time / fastest cuBLAS 1.1380 (1.1372 to 1.1382)  clock 1965 MHz
+sum 2048x256x8192        k26                              18.124 us     474 TFLOPS  time / fastest cuBLAS 1.1043 (1.1039 to 1.1044)  clock 1965 MHz
+sum 2048x256x8192        k26:sg1                          18.848 us     456 TFLOPS  time / fastest cuBLAS 1.1484 (1.1478 to 1.1489)  clock 1965 MHz
+sum 2048x256x8192        k26:tc128                        24.979 us     344 TFLOPS  time / fastest cuBLAS 1.5220 (1.5212 to 1.5224)  clock 1965 MHz
+sum 2048x256x8192        k26:sg1:tc128                    25.001 us     344 TFLOPS  time / fastest cuBLAS 1.5235 (1.5224 to 1.5239)  clock 1965 MHz
+check after 2048x256x8192 k25: 2 launches, 0 with errors, 0 elements off, max rel error 6.81e-07
+check after 2048x256x8192 k26: 2 launches, 0 with errors, 0 elements off, max rel error 6.81e-07
+check after 2048x256x8192 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 6.66e-07
+check after 2048x256x8192 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.81e-07
+check after 2048x256x8192 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.66e-07
+plan 300x200x520 k26: tiles 2 x 3 of 256 x 256, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 6 of 74 clusters, busiest 4.0 steps (mean 3.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 1 MB, stores 1 MB, most items 1, stagger 73 pause 171
+plan 300x200x520 k26:sg1: tiles 3 x 3 of 128 x 256, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 9 of 148 clusters, busiest 4.0 steps (mean 3.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1, stagger 110 pause 256
+plan 300x200x520 k26:tc128: tiles 2 x 5 of 256 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 10 of 74 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1, stagger 73 pause 171
+plan 300x200x520 k26:sg1:tc128: tiles 3 x 5 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 15 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1, stagger 110 pause 256
+check before 300x200x520 blas: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check before 300x200x520 lt: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check before 300x200x520 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check before 300x200x520 k26: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check before 300x200x520 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check before 300x200x520 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check before 300x200x520 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 300x200x520          blas                              4.464 us      14 TFLOPS  time / fastest cuBLAS 1.2100 (1.2097 to 1.2138)  clock 1965 MHz
+sum 300x200x520          lt                                3.690 us      17 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k25                               7.800 us       8 TFLOPS  time / fastest cuBLAS 2.1136 (2.1133 to 2.1187)  clock 1965 MHz
+sum 300x200x520          k26                               6.921 us       9 TFLOPS  time / fastest cuBLAS 1.8754 (1.8750 to 1.8800)  clock 1965 MHz
+sum 300x200x520          k26:sg1                           7.202 us       9 TFLOPS  time / fastest cuBLAS 1.9513 (1.9500 to 1.9564)  clock 1965 MHz
+sum 300x200x520          k26:tc128                         5.513 us      11 TFLOPS  time / fastest cuBLAS 1.4939 (1.4936 to 1.4975)  clock 1965 MHz
+sum 300x200x520          k26:sg1:tc128                     5.533 us      11 TFLOPS  time / fastest cuBLAS 1.4991 (1.4990 to 1.5030)  clock 1965 MHz
+check after 300x200x520 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+plan 257x72x264 k26: tiles 2 x 2 of 256 x 256, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 4 of 74 clusters, busiest 2.0 steps (mean 1.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 36 pause 85
+plan 257x72x264 k26:sg1: tiles 3 x 2 of 128 x 256, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 6 of 148 clusters, busiest 2.0 steps (mean 1.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 55 pause 128
+plan 257x72x264 k26:tc128: tiles 2 x 3 of 256 x 128, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 6 of 74 clusters, busiest 1.0 steps (mean 1.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 1 MB, stores 0 MB, most items 1, stagger 36 pause 85
+plan 257x72x264 k26:sg1:tc128: tiles 3 x 3 of 128 x 128, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 9 of 148 clusters, busiest 1.0 steps (mean 1.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 1 MB, stores 0 MB, most items 1, stagger 55 pause 128
+check before 257x72x264 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check before 257x72x264 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check before 257x72x264 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check before 257x72x264 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check before 257x72x264 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check before 257x72x264 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check before 257x72x264 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+sum 257x72x264           blas                              4.474 us       2 TFLOPS  time / fastest cuBLAS 1.2020 (1.1992 to 1.2046)  clock 1965 MHz
+sum 257x72x264           lt                                3.722 us       3 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 257x72x264           k25                               6.666 us       1 TFLOPS  time / fastest cuBLAS 1.7908 (1.7651 to 1.7921)  clock 1965 MHz
+sum 257x72x264           k26                               6.013 us       2 TFLOPS  time / fastest cuBLAS 1.6154 (1.5922 to 1.6163)  clock 1965 MHz
+sum 257x72x264           k26:sg1                           6.056 us       2 TFLOPS  time / fastest cuBLAS 1.6270 (1.6040 to 1.6279)  clock 1965 MHz
+sum 257x72x264           k26:tc128                         4.883 us       2 TFLOPS  time / fastest cuBLAS 1.3116 (1.2929 to 1.3125)  clock 1965 MHz
+sum 257x72x264           k26:sg1:tc128                     4.628 us       2 TFLOPS  time / fastest cuBLAS 1.2436 (1.2224 to 1.2441)  clock 1965 MHz
+check after 257x72x264 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check after 257x72x264 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check after 257x72x264 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check after 257x72x264 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+check after 257x72x264 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.78e-07
+plan 129x64x1032 k26: tiles 1 x 5 of 256 x 256, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 5 of 74 clusters, busiest 1.0 steps (mean 0.9), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 1 MB, most items 1, stagger 18 pause 42
+plan 129x64x1032 k26:sg1: tiles 2 x 5 of 128 x 256, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 10 of 148 clusters, busiest 1.0 steps (mean 0.9), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 1 MB, most items 1, stagger 27 pause 64
+plan 129x64x1032 k26:tc128: tiles 1 x 9 of 256 x 128, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 9 of 74 clusters, busiest 0.5 steps (mean 0.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 1 MB, most items 1, stagger 18 pause 42
+plan 129x64x1032 k26:sg1:tc128: tiles 2 x 9 of 128 x 128, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 18 of 148 clusters, busiest 0.5 steps (mean 0.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 1 MB, stores 1 MB, most items 1, stagger 27 pause 64
+check before 129x64x1032 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check before 129x64x1032 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check before 129x64x1032 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check before 129x64x1032 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check before 129x64x1032 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check before 129x64x1032 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check before 129x64x1032 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+sum 129x64x1032          blas                              4.491 us       4 TFLOPS  time / fastest cuBLAS 1.2048 (1.1998 to 1.2094)  clock 1965 MHz
+sum 129x64x1032          lt                                3.723 us       5 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 129x64x1032          k25                               6.401 us       3 TFLOPS  time / fastest cuBLAS 1.7193 (1.7085 to 1.7241)  clock 1965 MHz
+sum 129x64x1032          k26                               5.635 us       3 TFLOPS  time / fastest cuBLAS 1.5136 (1.5042 to 1.5180)  clock 1965 MHz
+sum 129x64x1032          k26:sg1                           5.577 us       3 TFLOPS  time / fastest cuBLAS 1.4984 (1.4885 to 1.5016)  clock 1965 MHz
+sum 129x64x1032          k26:tc128                         4.642 us       4 TFLOPS  time / fastest cuBLAS 1.2467 (1.2390 to 1.2497)  clock 1965 MHz
+sum 129x64x1032          k26:sg1:tc128                     4.380 us       4 TFLOPS  time / fastest cuBLAS 1.1764 (1.1692 to 1.1781)  clock 1965 MHz
+check after 129x64x1032 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check after 129x64x1032 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check after 129x64x1032 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check after 129x64x1032 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+check after 129x64x1032 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.34e-07
+ALL CHECKS PASSED
+exit 0 (nn 4096x512x4096,2048x256x8192,300x200x520,257x72x264,129x64x1032 blas,lt,k25,k26,k26:sg1,k26:tc128,k26:sg1:tc128) at 33 s
+plan 128x2048x7168 k26: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+plan 128x2048x7168 k26:tc128: tiles 1 x 56 of 128 x 128, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 112 of 148 clusters, busiest 8.0 steps (mean 8.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 56 MB, stores 7 MB, most items 1, stagger 320 pause 1300
+check before 128x2048x7168 blas: 2 launches, 0 with errors, 0 elements off, max rel error 5.5e-06
+check before 128x2048x7168 lt: 2 launches, 0 with errors, 0 elements off, max rel error 5.5e-06
+check before 128x2048x7168 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.5e-06
+check before 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+check before 128x2048x7168 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.22e-06
+sum 128x2048x7168        blas                              6.535 us     575 TFLOPS  time / fastest cuBLAS 1.0591 (1.0588 to 1.0609)  clock 1965 MHz
+sum 128x2048x7168        lt                                6.169 us     609 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x2048x7168        k25                              15.486 us     243 TFLOPS  time / fastest cuBLAS 2.5102 (2.5094 to 2.5120)  clock 1965 MHz
+sum 128x2048x7168        k26                              11.669 us     322 TFLOPS  time / fastest cuBLAS 1.8912 (1.8907 to 1.8918)  clock 1965 MHz
+sum 128x2048x7168        k26:tc128                         9.475 us     397 TFLOPS  time / fastest cuBLAS 1.5357 (1.5356 to 1.5370)  clock 1965 MHz
+check after 128x2048x7168 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.5e-06
+check after 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+check after 128x2048x7168 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.22e-06
+plan 128x7168x4096 k26: tiles 1 x 16 of 128 x 256, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 144 of 148 clusters, busiest 13.0 steps (mean 12.4), 16 cut tiles in 144 pieces, 0% of the steps shared, copies 84 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+plan 128x7168x4096 k26:tc128: tiles 1 x 32 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 14.0 steps (mean 14.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 112 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+check before 128x7168x4096 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.92e-05
+check before 128x7168x4096 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.92e-05
+check before 128x7168x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 4.93e-06
+check before 128x7168x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.68e-06
+check before 128x7168x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+sum 128x7168x4096        blas                             10.036 us     749 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x4096        lt                               10.038 us     749 TFLOPS  time / fastest cuBLAS 1.0000 (0.9999 to 1.0007)  clock 1965 MHz
+sum 128x7168x4096        k25                              17.477 us     430 TFLOPS  time / fastest cuBLAS 1.7411 (1.7380 to 1.7425)  clock 1965 MHz
+sum 128x7168x4096        k26                              15.250 us     493 TFLOPS  time / fastest cuBLAS 1.5196 (1.5183 to 1.5198)  clock 1965 MHz
+sum 128x7168x4096        k26:tc128                        13.258 us     567 TFLOPS  time / fastest cuBLAS 1.3215 (1.3208 to 1.3225)  clock 1965 MHz
+check after 128x7168x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 4.92e-06
+check after 128x7168x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.68e-06
+check after 128x7168x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+plan 100x512x104 k26: tiles 1 x 1 of 128 x 256, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 4 of 148 clusters, busiest 1.0 steps (mean 1.0), 1 cut tiles in 4 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 220 pause 513
+plan 100x512x104 k26:tc128: tiles 1 x 1 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 4 of 148 clusters, busiest 1.0 steps (mean 1.0), 1 cut tiles in 4 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 220 pause 513
+check before 100x512x104 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.09e-06
+check before 100x512x104 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.09e-06
+check before 100x512x104 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.09e-06
+check before 100x512x104 k26: 2 launches, 0 with errors, 0 elements off, max rel error 3.04e-07
+check before 100x512x104 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 3.18e-07
+sum 100x512x104          blas                              4.256 us       3 TFLOPS  time / fastest cuBLAS 1.2165 (1.2161 to 1.2459)  clock 1965 MHz
+sum 100x512x104          lt                                3.495 us       3 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 100x512x104          k25                               6.568 us       2 TFLOPS  time / fastest cuBLAS 1.8791 (1.8767 to 1.8794)  clock 1965 MHz
+sum 100x512x104          k26                               5.603 us       2 TFLOPS  time / fastest cuBLAS 1.6027 (1.6009 to 1.6034)  clock 1965 MHz
+sum 100x512x104          k26:tc128                         5.712 us       2 TFLOPS  time / fastest cuBLAS 1.6344 (1.6322 to 1.6346)  clock 1965 MHz
+check after 100x512x104 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.09e-06
+check after 100x512x104 k26: 2 launches, 0 with errors, 0 elements off, max rel error 3.18e-07
+check after 100x512x104 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 3.18e-07
+plan 64x4096x4096 k26: tiles 1 x 16 of 128 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 16 cut tiles in 128 pieces, 0% of the steps shared, copies 48 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 64x4096x4096 k26:tc128: tiles 1 x 32 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 64 MB, stores 4 MB, most items 1, stagger 320 pause 1300
+check before 64x4096x4096 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.31e-05
+check before 64x4096x4096 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.31e-05
+check before 64x4096x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 3.1e-06
+check before 64x4096x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 9.68e-07
+check before 64x4096x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.05e-06
+sum 64x4096x4096         blas                              6.249 us     344 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0003)  clock 1965 MHz
+sum 64x4096x4096         lt                                6.248 us     344 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 64x4096x4096         k25                              12.234 us     176 TFLOPS  time / fastest cuBLAS 1.9577 (1.9569 to 1.9581)  clock 1965 MHz
+sum 64x4096x4096         k26                               8.634 us     249 TFLOPS  time / fastest cuBLAS 1.3816 (1.3810 to 1.3820)  clock 1965 MHz
+sum 64x4096x4096         k26:tc128                         8.094 us     265 TFLOPS  time / fastest cuBLAS 1.2953 (1.2940 to 1.2954)  clock 1965 MHz
+check after 64x4096x4096 k25: 2 launches, 0 with errors, 0 elements off, max rel error 3.1e-06
+check after 64x4096x4096 k26: 2 launches, 0 with errors, 0 elements off, max rel error 9.72e-07
+check after 64x4096x4096 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.05e-06
+plan 8x8x8 k26: tiles 1 x 1 of 128 x 256, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 1 of 148 clusters, busiest 0.5 steps (mean 0.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 27 pause 64
+plan 8x8x8 k26:tc128: tiles 1 x 1 of 128 x 128, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 1 of 148 clusters, busiest 0.5 steps (mean 0.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 27 pause 64
+check before 8x8x8 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+check before 8x8x8 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+check before 8x8x8 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+check before 8x8x8 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+check before 8x8x8 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+sum 8x8x8                blas                              3.488 us       0 TFLOPS  time / fastest cuBLAS 1.2653 (1.2443 to 1.2683)  clock 1965 MHz
+sum 8x8x8                lt                                2.778 us       0 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 8x8x8                k25                               4.333 us       0 TFLOPS  time / fastest cuBLAS 1.5596 (1.5459 to 1.6276)  clock 1965 MHz
+sum 8x8x8                k26                               2.893 us       0 TFLOPS  time / fastest cuBLAS 1.0394 (1.0321 to 1.0872)  clock 1965 MHz
+sum 8x8x8                k26:tc128                         2.893 us       0 TFLOPS  time / fastest cuBLAS 1.0420 (1.0303 to 1.0864)  clock 1965 MHz
+check after 8x8x8 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+check after 8x8x8 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+check after 8x8x8 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.03e-07
+ALL CHECKS PASSED
+exit 0 (nn 128x2048x7168,128x7168x4096,100x512x104,64x4096x4096,8x8x8 blas,lt,k25,k26,k26:tc128) at 39 s
+plan 128x2048x7168 k26: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+plan 128x2048x7168 k26:tc128: tiles 1 x 56 of 128 x 128, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 112 of 148 clusters, busiest 8.0 steps (mean 8.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 56 MB, stores 7 MB, most items 1, stagger 320 pause 1300
+check before 128x2048x7168 blas: 2 launches, 0 with errors, 0 elements off, max rel error 5.49e-06
+check before 128x2048x7168 lt: 2 launches, 0 with errors, 0 elements off, max rel error 5.49e-06
+check before 128x2048x7168 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.49e-06
+check before 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.35e-07
+check before 128x2048x7168 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.21e-06
+sum 128x2048x7168        blas                              6.111 us     615 TFLOPS  time / fastest cuBLAS 1.0410 (1.0405 to 1.0419)  clock 1965 MHz
+sum 128x2048x7168        lt                                5.871 us     640 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x2048x7168        k25                              15.472 us     243 TFLOPS  time / fastest cuBLAS 2.6349 (2.6349 to 2.6359)  clock 1965 MHz
+sum 128x2048x7168        k26                              11.881 us     316 TFLOPS  time / fastest cuBLAS 2.0237 (2.0207 to 2.0238)  clock 1965 MHz
+sum 128x2048x7168        k26:tc128                         9.445 us     398 TFLOPS  time / fastest cuBLAS 1.6084 (1.6080 to 1.6088)  clock 1965 MHz
+check after 128x2048x7168 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.49e-06
+check after 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.37e-07
+check after 128x2048x7168 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.21e-06
+plan 128x7168x2112 k26: tiles 1 x 9 of 128 x 256, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 144 of 148 clusters, busiest 7.0 steps (mean 6.6), 9 cut tiles in 144 pieces, 0% of the steps shared, copies 46 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+plan 128x7168x2112 k26:tc128: tiles 1 x 17 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 136 of 148 clusters, busiest 7.0 steps (mean 7.0), 17 cut tiles in 136 pieces, 0% of the steps shared, copies 60 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+check before 128x7168x2112 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.91e-05
+check before 128x7168x2112 lt: 2 launches, 0 with errors, 0 elements off, max rel error 4.41e-06
+check before 128x7168x2112 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.93e-06
+check before 128x7168x2112 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.76e-07
+check before 128x7168x2112 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.82e-06
+sum 128x7168x2112        blas                             10.079 us     385 TFLOPS  time / fastest cuBLAS 1.2632 (1.2623 to 1.2638)  clock 1965 MHz
+sum 128x7168x2112        lt                                7.981 us     486 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x2112        k25                              13.728 us     282 TFLOPS  time / fastest cuBLAS 1.7215 (1.7101 to 1.7302)  clock 1965 MHz
+sum 128x7168x2112        k26                              12.059 us     321 TFLOPS  time / fastest cuBLAS 1.5105 (1.5103 to 1.5121)  clock 1965 MHz
+sum 128x7168x2112        k26:tc128                         9.377 us     413 TFLOPS  time / fastest cuBLAS 1.1757 (1.1744 to 1.1780)  clock 1965 MHz
+check after 128x7168x2112 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.91e-06
+check after 128x7168x2112 k26: 2 launches, 0 with errors, 0 elements off, max rel error 9.13e-07
+check after 128x7168x2112 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.8e-06
+plan 128x512x32768 k26: tiles 1 x 128 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1, stagger 220 pause 513
+plan 128x512x32768 k26:tc128: tiles 1 x 256 of 128 x 128, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 148 of 148 clusters, busiest 8.0 steps (mean 6.9), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 2, stagger 220 pause 513
+check before 128x512x32768 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.19e-06
+check before 128x512x32768 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.19e-06
+check before 128x512x32768 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check before 128x512x32768 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.19e-06
+check before 128x512x32768 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.19e-06
+sum 128x512x32768        blas                              8.133 us     528 TFLOPS  time / fastest cuBLAS 1.0895 (1.0887 to 1.0901)  clock 1965 MHz
+sum 128x512x32768        lt                                7.465 us     575 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x512x32768        k25                              14.483 us     297 TFLOPS  time / fastest cuBLAS 1.9401 (1.9399 to 1.9404)  clock 1965 MHz
+sum 128x512x32768        k26                               8.082 us     531 TFLOPS  time / fastest cuBLAS 1.0826 (1.0826 to 1.0831)  clock 1965 MHz
+sum 128x512x32768        k26:tc128                        10.037 us     428 TFLOPS  time / fastest cuBLAS 1.3451 (1.3424 to 1.3459)  clock 1965 MHz
+check after 128x512x32768 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 128x512x32768 k26: 2 launches, 0 with errors, 0 elements off, max rel error 1.19e-06
+check after 128x512x32768 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 1.19e-06
+plan 128x7168x576 k26: tiles 1 x 3 of 128 x 256, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 84 of 148 clusters, busiest 4.0 steps (mean 3.3), 3 cut tiles in 84 pieces, 0% of the steps shared, copies 14 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 128x7168x576 k26:tc128: tiles 1 x 5 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 140 of 148 clusters, busiest 2.0 steps (mean 2.0), 5 cut tiles in 140 pieces, 0% of the steps shared, copies 18 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+check before 128x7168x576 blas: 2 launches, 0 with errors, 0 elements off, max rel error 6.86e-06
+check before 128x7168x576 lt: 2 launches, 0 with errors, 0 elements off, max rel error 4.36e-06
+check before 128x7168x576 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.88e-06
+check before 128x7168x576 k26: 2 launches, 0 with errors, 0 elements off, max rel error 6.25e-07
+check before 128x7168x576 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.25e-07
+sum 128x7168x576         blas                              7.250 us     146 TFLOPS  time / fastest cuBLAS 1.1491 (1.1475 to 1.1491)  clock 1965 MHz
+sum 128x7168x576         lt                                6.310 us     167 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k25                              12.331 us      86 TFLOPS  time / fastest cuBLAS 1.9537 (1.9520 to 1.9601)  clock 1965 MHz
+sum 128x7168x576         k26                               8.801 us     120 TFLOPS  time / fastest cuBLAS 1.3944 (1.3936 to 1.3947)  clock 1965 MHz
+sum 128x7168x576         k26:tc128                         7.019 us     151 TFLOPS  time / fastest cuBLAS 1.1121 (1.1111 to 1.1126)  clock 1965 MHz
+check after 128x7168x576 k25: 2 launches, 0 with errors, 0 elements off, max rel error 1.89e-06
+check after 128x7168x576 k26: 2 launches, 0 with errors, 0 elements off, max rel error 6.47e-07
+check after 128x7168x576 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 6.29e-07
+plan 300x200x520 k26: tiles 2 x 3 of 256 x 256, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 6 of 74 clusters, busiest 4.0 steps (mean 3.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 1 MB, stores 1 MB, most items 1, stagger 73 pause 171
+plan 300x200x520 k26:tc128: tiles 2 x 5 of 256 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 10 of 74 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1, stagger 73 pause 171
+check before 300x200x520 blas: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+check before 300x200x520 lt: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+check before 300x200x520 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+check before 300x200x520 k26: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+check before 300x200x520 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+sum 300x200x520          blas                              4.467 us      14 TFLOPS  time / fastest cuBLAS 1.2031 (1.1925 to 1.4300)  clock 1965 MHz
+sum 300x200x520          lt                                3.713 us      17 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k25                               7.896 us       8 TFLOPS  time / fastest cuBLAS 2.1268 (2.1248 to 2.5219)  clock 1965 MHz
+sum 300x200x520          k26                               7.047 us       9 TFLOPS  time / fastest cuBLAS 1.8981 (1.8960 to 2.2504)  clock 1965 MHz
+sum 300x200x520          k26:tc128                         5.472 us      11 TFLOPS  time / fastest cuBLAS 1.4737 (1.4723 to 1.7473)  clock 1965 MHz
+check after 300x200x520 k25: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+check after 300x200x520 k26: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+check after 300x200x520 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 5.17e-07
+ALL CHECKS PASSED
+exit 0 (nt 128x2048x7168,128x7168x2112,128x512x32768,128x7168x576,300x200x520 blas,lt,k25,k26,k26:tc128) at 45 s
+plan 4096x7168x576 k26: tiles 16 x 3 of 256 x 256, 112 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 48 of 74 clusters, busiest 112.0 steps (mean 93.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 308 MB, stores 9 MB, most items 1, stagger 320 pause 1300
+plan 4096x7168x576 k26:sg1: tiles 32 x 3 of 128 x 256, 112 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 96 of 148 clusters, busiest 112.0 steps (mean 93.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 448 MB, stores 9 MB, most items 1, stagger 320 pause 1300
+plan 4096x7168x576 k26:tc128: tiles 16 x 5 of 256 x 128, 112 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 84.0 steps (mean 60.5), 6 cut tiles in 12 pieces, 15% of the steps shared, copies 399 MB, stores 10 MB, most items 2, stagger 320 pause 1300
+plan 4096x7168x576 k26:sg1:tc128: tiles 32 x 5 of 128 x 128, 112 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 148 of 148 clusters, busiest 84.0 steps (mean 60.5), 12 cut tiles in 24 pieces, 0% of the steps shared, copies 560 MB, stores 10 MB, most items 2, stagger 320 pause 1300
+check before 4096x7168x576 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check before 4096x7168x576 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check before 4096x7168x576 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check before 4096x7168x576 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check before 4096x7168x576 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check before 4096x7168x576 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check before 4096x7168x576 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+sum 4096x7168x576        blas                             24.648 us    1372 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1912 MHz
+sum 4096x7168x576        lt                               25.083 us    1348 TFLOPS  time / fastest cuBLAS 0.9755 (0.9630 to 1.0534)  clock 1792 MHz
+sum 4096x7168x576        k25                              41.100 us     823 TFLOPS  time / fastest cuBLAS 1.6675 (1.6634 to 1.7765)  clock 1875 MHz
+sum 4096x7168x576        k26                              42.708 us     792 TFLOPS  time / fastest cuBLAS 1.7608 (1.4948 to 1.7835)  clock 1792 MHz
+sum 4096x7168x576        k26:sg1                          37.152 us     910 TFLOPS  time / fastest cuBLAS 1.5073 (1.4444 to 1.5667)  clock 1927 MHz
+sum 4096x7168x576        k26:tc128                        49.240 us     687 TFLOPS  time / fastest cuBLAS 2.0564 (1.9131 to 2.1321)  clock 1965 MHz
+sum 4096x7168x576        k26:sg1:tc128                    46.823 us     722 TFLOPS  time / fastest cuBLAS 1.9433 (1.8997 to 1.9588)  clock 1875 MHz
+check after 4096x7168x576 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check after 4096x7168x576 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check after 4096x7168x576 k26:sg1: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check after 4096x7168x576 k26:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+check after 4096x7168x576 k26:sg1:tc128: 2 launches, 0 with errors, 0 elements off, max rel error 2.93e-05
+ALL CHECKS PASSED
+exit 0 (nt 4096x7168x576 blas,lt,k25,k26,k26:sg1,k26:tc128,k26:sg1:tc128) at 47 s
+probe 0: latency of a warm line, ns per read: fastest 28, slowest 64
+probe 1: latency of a warm line, ns per read: fastest 26, slowest 84
+probe 2: latency of a warm line, ns per read: fastest 28, slowest 78
+layout: 2 lists of clusters, of 35 and 39
+plan 4096x4096x4096 k26:g2: tiles 16 x 16 of 256 x 256, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 809 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+check before 4096x4096x4096 blas: 2 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+check before 4096x4096x4096 lt: 2 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+check before 4096x4096x4096 k25:g2: 2 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+check before 4096x4096x4096 k26:g2: 2 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+sum 4096x4096x4096       blas                            102.055 us    1347 TFLOPS  time / fastest cuBLAS 1.0074 (0.9960 to 1.0092)  clock 1522 MHz
+sum 4096x4096x4096       lt                              101.307 us    1357 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1537 MHz
+sum 4096x4096x4096       k25:g2                           93.733 us    1466 TFLOPS  time / fastest cuBLAS 0.9466 (0.9252 to 0.9478)  clock 1537 MHz
+sum 4096x4096x4096       k26:g2                           92.532 us    1485 TFLOPS  time / fastest cuBLAS 0.9097 (0.9030 to 0.9134)  clock 1530 MHz
+check after 4096x4096x4096 k25:g2: 2 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+check after 4096x4096x4096 k26:g2: 2 launches, 0 with errors, 0 elements off, max rel error 1.34e-05
+ALL CHECKS PASSED
+exit 0 (nn 4096x4096x4096 blas,lt,k25:g2,k26:g2) at 49 s
+plan 4096x7168x2112 k26: tiles 16 x 9 of 256 x 256, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 787 MB, stores 33 MB, most items 2, stagger 320 pause 1300
+check before 4096x7168x2112 blas: 2 launches, 0 with errors, 0 elements off, max rel error 2.95e-05
+check before 4096x7168x2112 lt: 2 launches, 0 with errors, 0 elements off, max rel error 2.95e-05
+check before 4096x7168x2112 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.95e-05
+check before 4096x7168x2112 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.95e-05
+sum 4096x7168x2112       blas                             89.127 us    1391 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1537 MHz
+sum 4096x7168x2112       lt                               92.570 us    1340 TFLOPS  time / fastest cuBLAS 1.0519 (1.0157 to 1.0772)  clock 1507 MHz
+sum 4096x7168x2112       k25                              95.415 us    1300 TFLOPS  time / fastest cuBLAS 1.0842 (0.9599 to 1.0860)  clock 1515 MHz
+sum 4096x7168x2112       k26                              92.830 us    1336 TFLOPS  time / fastest cuBLAS 1.0549 (1.0130 to 1.0579)  clock 1537 MHz
+check after 4096x7168x2112 k25: 2 launches, 0 with errors, 0 elements off, max rel error 2.95e-05
+check after 4096x7168x2112 k26: 2 launches, 0 with errors, 0 elements off, max rel error 2.95e-05
+ALL CHECKS PASSED
+exit 0 (nt 4096x7168x2112 blas,lt,k25,k26) at 50 s
+plan 256x4096x256 k26: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:zm16: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+plan 256x4096x256 k26:zm3: tiles 1 x 1 of 256 x 256, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 32 of 74 clusters, busiest 2.0 steps (mean 2.0), 1 cut tiles in 32 pieces, 0% of the steps shared, copies 4 MB, stores 8 MB, most items 1, stagger 320 pause 1300
+check before 256x4096x256 k26: 2 launches, 0 with errors, 0 elements off, max rel error 4.67e-07
+check before 256x4096x256 k26:zm16: 2 launches, 0 with errors, 0 elements off, max rel error 5.13e-07
+check before 256x4096x256 k26:zm3: 2 launches, 0 with errors, 0 elements off, max rel error 4.71e-07
+sum 256x4096x256         k26                               8.221 us      65 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 256x4096x256         k26:zm16                          8.561 us      63 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 256x4096x256         k26:zm3                           9.637 us      56 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 256x4096x256 k26: 2 launches, 0 with errors, 0 elements off, max rel error 4.75e-07
+check after 256x4096x256 k26:zm16: 2 launches, 0 with errors, 0 elements off, max rel error 4.89e-07
+check after 256x4096x256 k26:zm3: 2 launches, 0 with errors, 0 elements off, max rel error 4.54e-07
+plan 128x2048x7168 k26: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+plan 128x2048x7168 k26:zm16: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+plan 128x2048x7168 k26:zm3: tiles 1 x 28 of 128 x 256, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 140 of 148 clusters, busiest 7.0 steps (mean 6.4), 28 cut tiles in 140 pieces, 0% of the steps shared, copies 42 MB, stores 18 MB, most items 1, stagger 320 pause 1300
+check before 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+check before 128x2048x7168 k26:zm16: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+check before 128x2048x7168 k26:zm3: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+sum 128x2048x7168        k26                              11.053 us     340 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x2048x7168        k26:zm16                         11.643 us     323 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+sum 128x2048x7168        k26:zm3                          11.041 us     340 TFLOPS  time / fastest cuBLAS 0.0000 (0.0000 to 0.0000)  clock 1965 MHz
+check after 128x2048x7168 k26: 2 launches, 0 with errors, 0 elements off, max rel error 8.39e-07
+check after 128x2048x7168 k26:zm16: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+check after 128x2048x7168 k26:zm3: 2 launches, 0 with errors, 0 elements off, max rel error 8.67e-07
+ALL CHECKS PASSED
+exit 0 (nn 256x4096x256,128x2048x7168 k26,k26:zm16,k26:zm3) at 52 s
+run c finished at 52 s
+[mrun] exit 0 after 52.5 s

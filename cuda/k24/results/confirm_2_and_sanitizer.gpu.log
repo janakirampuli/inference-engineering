@@ -1,0 +1,81 @@
+NVIDIA B200, 1000.00 W, 193.38 W, 39.06
+== random
+L2: 132644864 bytes, at most 82903040 bytes for lines that stay, 24870912 set aside now
+probe: latency of a warm line, ns per read: fastest 192, slowest 402
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+layout: group of each cluster: 00001110100011101000111010001110100011101001110100111010011101001110100100
+plan e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500: stream steps 9736 of 16384, most steps of items in a cluster 224, longest stream 180
+plan e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: stream steps 9512 of 16384, most steps of items in a cluster 224, longest stream 148
+Lt heuristic index 0 of 8
+us 0 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 91.5069
+us 0 lt 100.9386
+us 0 k23 94.9138
+us 0 blas 102.0416
+us 0 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 91.7324
+us 1 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.5726
+us 1 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.5961
+us 1 k23 95.6345
+us 1 lt 102.1817
+us 1 blas 100.8012
+us 2 blas 100.8125
+us 2 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.7676
+us 2 k23 94.7106
+us 2 lt 102.6423
+us 2 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 91.4599
+us 3 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.4962
+us 3 lt 101.0857
+us 3 blas 100.6749
+us 3 k23 94.8481
+us 3 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 93.6384
+us 4 k23 94.9871
+us 4 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 93.0188
+us 4 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.4736
+us 4 blas 101.5274
+us 4 lt 101.4812
+us 5 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.0337
+us 5 blas 101.6193
+us 5 lt 101.1696
+us 5 k23 96.4782
+us 5 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 94.9761
+us 6 lt 100.5517
+us 6 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.1839
+us 6 k23 96.2947
+us 6 blas 102.9136
+us 6 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.3381
+us 7 k23 95.5871
+us 7 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 93.1332
+us 7 blas 101.0215
+us 7 lt 101.6064
+us 7 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.2889
+us 8 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.5944
+us 8 k23 96.3483
+us 8 blas 103.7188
+us 8 lt 100.4922
+us 8 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 93.0893
+summary mode 0 rounds 9 launches 2000: median us, paired median ratio to blas and to k23
+sum blas                                101.527  blas 1.0000  k23 1.0644  min 100.675 max 103.719  clock 1530 MHz   155.3 thousand cycles
+sum lt                                  101.170  blas 0.9995  k23 1.0635  min 100.492 max 102.642  clock 1530 MHz   154.8 thousand cycles
+sum k23                                  95.587  blas 0.9395  k23 1.0000  min 94.711 max 96.478  clock 1432 MHz   136.9 thousand cycles
+sum e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500   92.768  blas 0.9184  k23 0.9735  min 91.732 max 94.976  clock 1507 MHz   139.8 thousand cycles
+sum e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy   92.289  blas 0.9072  k23 0.9655  min 91.460 max 93.019  clock 1507 MHz   139.1 thousand cycles
+check after k23: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (must be 0), max rel error 1.34e-05
+check after e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max rel error 1.34e-05
+check after e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max rel error 1.34e-05
+layout at the end: block 0 on SM 142, same as at the start
+ALL CHECKS PASSED
+== loop without the sanitizer
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+loop e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 1 launches done in 0.099 ms
+== sanitizer memcheck
+========= COMPUTE-SANITIZER
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+loop e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 1 launches done in 0.591 ms
+========= ERROR SUMMARY: 0 errors
+exit 0
+== sanitizer racecheck
+========= COMPUTE-SANITIZER
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+loop e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 1 launches done in 4.019 ms
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+exit 0
+[mrun] exit 0 after 16.9 s

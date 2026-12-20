@@ -1,0 +1,44 @@
+diff --git a/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh b/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh
+index 067ae36..486fb42 100644
+--- a/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh
++++ b/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh
+@@ -55,15 +55,21 @@ sm100_store_cd_swap_ab(smem_t& smem, uint32_t& tma_stage_idx,
+                      ((kIsFP8Output or cute::is_same_v<cd_dtype_t, cutlass::bfloat16_t>) and not kWithAccumulation),
+                      "Stochastic rounding only supports direct BF16 or FP8 output");
+ 
++    // An FP32 atom has 32 columns. Each warp owns all rows of its atom at every stage.
++    constexpr bool kWarpStore = kGemmType == GemmType::Normal and not kWithAccumulation and
++        cute::is_same_v<cd_dtype_t, float> and cute::is_same_v<epilogue_operator_t, operators::Identity> and
++        cute::is_same_v<decltype(smem.a[0][0]), cutlass::bfloat16_t&> and kNumOverlappedTmemCols == 0;
++    static_assert(not kWarpStore or STORE_BLOCK_N_ATOM == 32);
+     // Iterate over M blocks. The scheduler skips empty blocks and aligns dynamic effective M to STORE_BLOCK_M.
+     const auto num_stores = effective_m / STORE_BLOCK_M;
+     #pragma unroll
+     for (uint32_t s = 0; s < num_stores; ++ s) {
+         const auto store_idx = reverse_store_order ? num_stores - 1 - s : s;
+         // Wait shared memory to be released
+-        if (epilogue_warp_idx == 0)
++        if (kWarpStore or epilogue_warp_idx == 0)
+             cute::tma_store_wait<kNumTMAStoreStages - 1>();
+-        cutlass::arch::NamedBarrier::sync(kNumUMMAStoreThreads, 0);
++        if constexpr (kWarpStore) __syncwarp();
++        else cutlass::arch::NamedBarrier::sync(kNumUMMAStoreThreads, 0);
+ 
+         // Warps cooperatively write an atomic block to shared memory.
+         DG_STATIC_ASSERT(STORE_BLOCK_N_ATOM % 32 == 0, "Invalid block sizes");
+@@ -192,10 +198,12 @@ sm100_store_cd_swap_ab(smem_t& smem, uint32_t& tma_stage_idx,
+ 
+         // Synchronize all threads and issue TMA
+         cute::tma_store_fence();
+-        cutlass::arch::NamedBarrier::sync(kNumUMMAStoreThreads, 0);
+-        if (epilogue_warp_idx == 0 and cute::elect_one_sync()) {
++        if constexpr (kWarpStore) __syncwarp();
++        else cutlass::arch::NamedBarrier::sync(kNumUMMAStoreThreads, 0);
++        if ((kWarpStore or epilogue_warp_idx == 0) and cute::elect_one_sync()) {
+             #pragma unroll
+-            for (uint32_t i = 0; i < STORE_BLOCK_N / STORE_BLOCK_N_ATOM; ++ i) {
++            for (uint32_t j = 0; j < (kWarpStore ? 1 : STORE_BLOCK_N / STORE_BLOCK_N_ATOM); ++ j) {
++                const auto i = kWarpStore ? epilogue_warp_idx : j;
+                 auto smem_ptr = smem.cd[tma_stage_idx] + i * STORE_BLOCK_M * STORE_BLOCK_N_ATOM;
+                 uint32_t m_idx = base_m_idx + store_idx * STORE_BLOCK_M;
+                 uint32_t n_idx = base_n_idx + i * STORE_BLOCK_N_ATOM;

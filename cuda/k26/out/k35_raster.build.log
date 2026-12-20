@@ -1,0 +1,10 @@
+cuda/k35/raster.cuh(28): error: "c" has already been declared in the current scope
+      int r=tile/8, c=tile%8;
+                    ^
+
+cuda/k35/raster.cuh(134): error: operand types are incompatible ("const CUtensorMap *" and "int *")
+              if (!lane) tma_store(half ? &tail : &c,col+x+(y/rows)*bw,row+y%rows,mem+box*4096,l2_evict_first());
+                                                ^
+
+2 errors detected in the compilation of "cuda/k35/trial.cu".
+[mrun] exit 2 after 1.7 s

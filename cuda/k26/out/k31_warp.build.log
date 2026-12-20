@@ -1,0 +1,202 @@
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=16, N=16, Steps=2, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=16, N=16, Steps=2, Full=true]" at line 115
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=16, N=16]" at line 15 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=16, N=16, Steps=4, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=16, N=16, Steps=4, Full=true]" at line 116
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=16, N=16]" at line 15 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=16, N=16, Steps=8, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=16, N=16, Steps=8, Full=true]" at line 117
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=16, N=16]" at line 15 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=16, N=16, Steps=1, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=16, N=16, Steps=1, Full=false]" at line 119
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=16, N=16]" at line 15 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=16, N=16, Steps=4, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=16, N=16, Steps=4, Full=false]" at line 120
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=16, N=16]" at line 15 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=16, Steps=2, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=16, Steps=2, Full=true]" at line 115
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=16]" at line 16 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=16, Steps=4, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=16, Steps=4, Full=true]" at line 116
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=16]" at line 16 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=16, Steps=8, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=16, Steps=8, Full=true]" at line 117
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=16]" at line 16 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=16, Steps=1, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=16, Steps=1, Full=false]" at line 119
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=16]" at line 16 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=16, Steps=4, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=16, Steps=4, Full=false]" at line 120
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=16]" at line 16 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=32, Steps=2, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=32, Steps=2, Full=true]" at line 115
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=32]" at line 17 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=32, Steps=4, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=32, Steps=4, Full=true]" at line 116
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=32]" at line 17 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=32, Steps=8, Full=true]" at line 102
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=32, Steps=8, Full=true]" at line 117
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=32]" at line 17 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=32, Steps=1, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=32, Steps=1, Full=false]" at line 119
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=32]" at line 17 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=32, N=32, Steps=4, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=32, N=32, Steps=4, Full=false]" at line 120
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=32, N=32]" at line 17 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=32, Steps=2, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=32, Steps=2, Full=true]" at line 115
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=32]" at line 18 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=32, Steps=4, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=32, Steps=4, Full=true]" at line 116
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=32]" at line 18 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=32, Steps=8, Full=true]" at line 102
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=32, Steps=8, Full=true]" at line 117
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=32]" at line 18 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=32, Steps=1, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=32, Steps=1, Full=false]" at line 119
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=32]" at line 18 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=32, Steps=4, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=32, Steps=4, Full=false]" at line 120
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=32]" at line 18 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=64, Steps=2, Full=true]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=64, Steps=2, Full=true]" at line 115
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=64]" at line 19 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=64, Steps=4, Full=true]" at line 102
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=64, Steps=4, Full=true]" at line 116
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=64]" at line 19 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=64, Steps=8, Full=true]" at line 102
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=64, Steps=8, Full=true]" at line 117
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=64]" at line 19 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=64, Steps=1, Full=false]" at line 106
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=64, Steps=1, Full=false]" at line 119
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=64]" at line 19 of cuda/k31/test.cu
+
+cuda/k31/warp.cuh(58): error: an asm operand must be an integral constant expression.
+          asm volatile("cp.async.wait_group %0;" :: "n"(Steps-1-s) : "memory");
+                                                    ^
+          detected during:
+            instantiation of "void k31::warp_tile<M,N,Steps,Full>(const k31::BF *, const k31::BF *, float *, int, int, int) [with M=64, N=64, Steps=4, Full=false]" at line 102
+            instantiation of "__nv_bool k31::bind<M,N,Steps,Full>(k31::Warp &) [with M=64, N=64, Steps=4, Full=false]" at line 120
+            instantiation of "__nv_bool k31::try_warp<M,N>(k31::Warp &) [with M=64, N=64]" at line 19 of cuda/k31/test.cu
+
+25 errors detected in the compilation of "cuda/k31/test.cu".
+[mrun] exit 1 after 3.6 s

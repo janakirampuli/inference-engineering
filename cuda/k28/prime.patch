@@ -1,0 +1,16 @@
+diff --git a/deep_gemm/impls/sm100_bf16_gemm.cuh b/deep_gemm/impls/sm100_bf16_gemm.cuh
+index 237f5fd..ed644ec 100644
+--- a/deep_gemm/impls/sm100_bf16_gemm.cuh
++++ b/deep_gemm/impls/sm100_bf16_gemm.cuh
+@@ -177,8 +177,9 @@ sm100_bf16_gemm_impl(int* grouped_layout,
+             // For k-grouped layout, the number of block K is variable
+             const auto num_total_k_blocks = cute::max(1u, math::ceil_div(scheduler.current_shape_k, BLOCK_K));
+             for (uint32_t k_block_idx = 0; k_block_idx < num_total_k_blocks; advance_pipeline(k_block_idx)) {
+-                // Wait consumer release
+-                smem.empty_barriers[stage_idx].wait(phase ^ 1);
++                // The first traversal of the ring has no previous consumer.
++                if (kGemmType != GemmType::Normal or scheduler.current_iter != 0 or k_block_idx >= kNumStages)
++                    smem.empty_barriers[stage_idx].wait(phase ^ 1);
+ 
+                 // Compute offsets
+                 // NOTES: the group is always concatenated with the outer dimension

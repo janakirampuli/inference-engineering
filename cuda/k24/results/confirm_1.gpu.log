@@ -1,0 +1,157 @@
+NVIDIA B200, 1000.00 W, 190.10 W, 32.44
+== random
+L2: 132644864 bytes, at most 82903040 bytes for lines that stay, 24870912 set aside now
+probe: latency of a warm line, ns per read: fastest 192, slowest 402
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+layout: group of each cluster: 00001110100011101000111010001110100011101001110100111010011101001110100100
+plan e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500: stream steps 9736 of 16384, most steps of items in a cluster 224, longest stream 180
+plan e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: stream steps 9512 of 16384, most steps of items in a cluster 224, longest stream 148
+Lt heuristic index 3 of 8
+us 0 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 91.9926
+us 0 lt 102.0116
+us 0 k23 95.9773
+us 0 blas 102.7249
+us 0 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 91.9748
+us 1 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.3519
+us 1 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 91.9303
+us 1 k23 95.4409
+us 1 lt 101.1966
+us 1 blas 102.7374
+us 2 blas 100.9144
+us 2 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.1640
+us 2 k23 96.4586
+us 2 lt 101.1606
+us 2 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.0131
+us 3 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.0448
+us 3 lt 101.4801
+us 3 blas 102.7811
+us 3 k23 95.4289
+us 3 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.5952
+us 4 k23 95.0867
+us 4 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.6504
+us 4 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.1636
+us 4 blas 101.3790
+us 4 lt 100.9228
+us 5 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 93.8274
+us 5 blas 100.9015
+us 5 lt 101.4120
+us 5 k23 95.9772
+us 5 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.4247
+us 6 lt 99.9289
+us 6 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 94.1893
+us 6 k23 95.8251
+us 6 blas 102.1927
+us 6 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.0292
+us 7 k23 95.8242
+us 7 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 92.5227
+us 7 blas 101.1268
+us 7 lt 101.6754
+us 7 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 92.4631
+us 8 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 91.8934
+us 8 k23 95.9824
+us 8 blas 102.6950
+us 8 lt 100.2495
+us 8 e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500 93.3301
+summary mode 0 rounds 9 launches 2000: median us, paired median ratio to blas and to k23
+sum blas                                102.193  blas 1.0000  k23 1.0665  min 100.902 max 102.781  clock 1560 MHz   159.4 thousand cycles
+sum lt                                  101.197  blas 0.9931  k23 1.0603  min 99.929 max 102.012  clock 1432 MHz   144.9 thousand cycles
+sum k23                                  95.825  blas 0.9377  k23 1.0000  min 95.087 max 96.459  clock 1432 MHz   137.2 thousand cycles
+sum e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500   92.352  blas 0.9088  k23 0.9655  min 91.975 max 93.330  clock 1515 MHz   139.9 thousand cycles
+sum e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy   92.045  blas 0.9118  k23 0.9645  min 91.893 max 94.189  clock 1522 MHz   140.1 thousand cycles
+check after k23: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (must be 0), max rel error 1.34e-05
+check after e2:chunk:ov:gap20:ru0:ga0:nc:g2:st175:pc1500: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max rel error 1.34e-05
+check after e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max rel error 1.34e-05
+layout at the end: block 0 on SM 142, same as at the start
+ALL CHECKS PASSED
+== signed
+L2: 132644864 bytes, at most 82903040 bytes for lines that stay, 24870912 set aside now
+probe: latency of a warm line, ns per read: fastest 192, slowest 402
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+layout: group of each cluster: 00001110100011101000111010001110100011101001110100111010011101001110100100
+plan e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: stream steps 9512 of 16384, most steps of items in a cluster 224, longest stream 148
+Lt heuristic index 3 of 8
+us 0 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 99.1540
+us 0 lt 106.4087
+us 0 blas 109.7328
+us 0 k23 102.3180
+us 1 k23 103.7201
+us 1 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 99.1974
+us 1 lt 107.9586
+us 1 blas 110.1225
+us 2 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 98.0429
+us 2 blas 109.7266
+us 2 lt 108.1974
+us 2 k23 104.5099
+us 3 lt 108.4557
+us 3 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 99.8605
+us 3 blas 108.5755
+us 3 k23 102.9038
+us 4 blas 109.0378
+us 4 k23 101.4431
+us 4 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 100.2015
+us 4 lt 108.3331
+summary mode 1 rounds 5 launches 2000: median us, paired median ratio to blas and to k23
+sum blas                                109.727  blas 1.0000  k23 1.0617  min 108.576 max 110.122  clock 1462 MHz   160.4 thousand cycles
+sum lt                                  108.197  blas 0.9861  k23 1.0409  min 106.409 max 108.456  clock 1342 MHz   145.2 thousand cycles
+sum k23                                 102.904  blas 0.9419  k23 1.0000  min 101.443 max 104.510  clock 1342 MHz   138.1 thousand cycles
+sum e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy   99.197  blas 0.9036  k23 0.9691  min 98.043 max 100.202  clock 1425 MHz   141.4 thousand cycles
+check after k23: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (must be 0), max abs error 0.000592
+check after e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max abs error 0.000614
+layout at the end: block 0 on SM 142, same as at the start
+ALL CHECKS PASSED
+== zeros
+L2: 132644864 bytes, at most 82903040 bytes for lines that stay, 24870912 set aside now
+probe: latency of a warm line, ns per read: fastest 192, slowest 402
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+layout: group of each cluster: 00001110100011101000111010001110100011101001110100111010011101001110100100
+plan e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: stream steps 9512 of 16384, most steps of items in a cluster 224, longest stream 148
+Lt heuristic index 3 of 8
+us 0 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 70.3758
+us 0 lt 73.8239
+us 0 blas 78.0242
+us 0 k23 69.6534
+us 1 k23 69.6638
+us 1 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 70.3782
+us 1 lt 73.8164
+us 1 blas 78.0178
+us 2 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 70.3799
+us 2 blas 78.1152
+us 2 lt 73.8200
+us 2 k23 69.6587
+us 3 lt 73.8157
+us 3 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 70.3745
+us 3 blas 78.0035
+us 3 k23 69.6565
+us 4 blas 78.0079
+us 4 k23 69.6582
+us 4 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy 70.3797
+us 4 lt 73.8164
+summary mode 3 rounds 5 launches 2000: median us, paired median ratio to blas and to k23
+sum blas                                 78.018  blas 1.0000  k23 1.1199  min 78.003 max 78.115  clock 1965 MHz   153.3 thousand cycles
+sum lt                                   73.816  blas 0.9462  k23 1.0597  min 73.816 max 73.824  clock 1965 MHz   145.0 thousand cycles
+sum k23                                  69.658  blas 0.8929  k23 1.0000  min 69.653 max 69.664  clock 1965 MHz   136.9 thousand cycles
+sum e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy   70.378  blas 0.9021  k23 1.0104  min 70.375 max 70.380  clock 1965 MHz   138.3 thousand cycles
+check after k23: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (must be 0), max abs error 0
+check after e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max abs error 0
+layout at the end: block 0 on SM 142, same as at the start
+ALL CHECKS PASSED
+== long, random
+L2: 132644864 bytes, at most 82903040 bytes for lines that stay, 24870912 set aside now
+probe: latency of a warm line, ns per read: fastest 192, slowest 402
+layout: block 0 on SM 142, block 6 on SM 0, groups of 37 and 37 clusters, clusters across groups 0
+layout: group of each cluster: 00001110100011101000111010001110100011101001110100111010011101001110100100
+plan e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: stream steps 9512 of 16384, most steps of items in a cluster 224, longest stream 148
+Lt heuristic index 0 of 8
+long 0 blas                                101.241 us   100.54 mJ per GEMM     993 W  clock 1537 MHz
+long 0 lt                                  101.420 us   100.67 mJ per GEMM     993 W  clock 1537 MHz
+long 0 k23                                  95.979 us    95.91 mJ per GEMM     999 W  clock 1440 MHz
+long 0 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy   92.495 us    91.62 mJ per GEMM     991 W  clock 1507 MHz
+long 1 blas                                101.608 us   100.74 mJ per GEMM     991 W  clock 1522 MHz
+long 1 lt                                  101.575 us   100.63 mJ per GEMM     991 W  clock 1530 MHz
+long 1 k23                                  96.157 us    96.30 mJ per GEMM    1001 W  clock 1440 MHz
+long 1 e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy   92.842 us    91.64 mJ per GEMM     987 W  clock 1500 MHz
+check after k23: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (must be 0), max rel error 1.34e-05
+check after e2:chunk:ov:gap20:ru0:ga0:g2:st320:pc1300:df2:cy: 40 launches, 0 with errors, 0 elements off, 0 elements with other bits than k22 (not compared), max rel error 1.34e-05
+layout at the end: block 0 on SM 142, same as at the start
+ALL CHECKS PASSED
+[mrun] exit 0 after 77.1 s

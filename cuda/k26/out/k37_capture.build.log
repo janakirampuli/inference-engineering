@@ -1,0 +1,9 @@
+/usr/bin/ld: warning: libcuda.so.1, needed by /root/runs/k26/bin/libk26.so, not found (try using -rpath or -rpath-link)
+/usr/bin/ld: warning: libnvidia-ml.so.1, needed by /root/runs/k26/bin/libk26.so, not found (try using -rpath or -rpath-link)
+/usr/bin/ld: /root/runs/k26/bin/libk26.so: undefined reference to `nvmlDeviceGetClockInfo'
+/usr/bin/ld: /root/runs/k26/bin/libk26.so: undefined reference to `nvmlDeviceGetHandleByIndex_v2'
+/usr/bin/ld: /root/runs/k26/bin/libk26.so: undefined reference to `nvmlDeviceGetPowerUsage'
+/usr/bin/ld: /root/runs/k26/bin/libk26.so: undefined reference to `nvmlInit_v2'
+/usr/bin/ld: /root/runs/k26/bin/libk26.so: undefined reference to `cuTensorMapEncodeTiled'
+collect2: error: ld returned 1 exit status
+[mrun] exit 1 after 0.8 s

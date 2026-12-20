@@ -1,0 +1,28 @@
+134308 plans made, 0 failed
+== bench
+_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+== bench_p0
+_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+== bench_a2
+_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+== bench_p2
+_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+== bench_p2a2
+_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 2 barriers, 1440 bytes smem
+_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE	    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads	Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 1440 bytes smem
+built bench bench_trace bench_p0 bench_trace_p0 bench_a2 bench_trace_a2 bench_p2 bench_trace_p2 bench_p2a2 bench_trace_p2a2 bench_tracef and probe from cuda/k26
+[mrun] exit 0 after 124.3 s

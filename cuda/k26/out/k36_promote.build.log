@@ -1,0 +1,10 @@
+cuda/k36/../k31/warp.cuh(138): error: static assertion failed
+      static_assert(bytes<=48*1024);
+      ^
+cuda/k36/../k31/warp.cuh(138): note #3453-D: the final comparison was 65536 <= 49152
+      static_assert(bytes<=48*1024);
+                         ^
+          detected during instantiation of "void k31::launch_warp<M,N,K>(const k31::Warp &, cudaStream_t) [with M=64, N=64, K=200]" at line 49 of cuda/k36/trial.cu
+
+1 error detected in the compilation of "cuda/k36/trial.cu".
+[mrun] exit 1 after 3.8 s

@@ -1,0 +1,48 @@
+diff --git a/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh b/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh
+index 067ae36..d7815ed 100644
+--- a/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh
++++ b/deep_gemm/epilogue/sm100_store_cd_swap_ab.cuh
+@@ -60,6 +60,18 @@ sm100_store_cd_swap_ab(smem_t& smem, uint32_t& tma_stage_idx,
+     #pragma unroll
+     for (uint32_t s = 0; s < num_stores; ++ s) {
+         const auto store_idx = reverse_store_order ? num_stores - 1 - s : s;
++        // One TMEM read covers both 8-row fragments. Issue it before waiting
++        // for TMA to finish reading the shared-memory buffer.
++        constexpr bool kReadAhead = kGemmType == GemmType::Normal and not kWithAccumulation and
++            cute::is_same_v<cd_dtype_t, float> and cute::is_same_v<epilogue_operator_t, operators::Identity> and
++            cute::is_same_v<decltype(smem.a[0][0]), cutlass::bfloat16_t&> and
++            STORE_BLOCK_M == 16 and kNumOverlappedTmemCols == 0;
++        uint32_t fragment[16];
++        if constexpr (kReadAhead) {
++            [&]<size_t... Is>(cute::index_sequence<Is...>) {
++                cute::SM100_TMEM_LOAD_32dp32b16x::copy(tmem_base_addr + store_idx * 16, fragment[Is]...);
++            }(cute::make_index_sequence<16>{});
++        }
+         // Wait shared memory to be released
+         if (epilogue_warp_idx == 0)
+             cute::tma_store_wait<kNumTMAStoreStages - 1>();
+@@ -89,7 +101,13 @@ sm100_store_cd_swap_ab(smem_t& smem, uint32_t& tma_stage_idx,
+             // Read from tensor memory into registers
+             // NOTES: empty groups also read the accumulator (safe, as at least one UMMA is
+             //        issued) and select zeros afterwards, keeping the loads branchless
+-            if constexpr (cute::is_same_v<cd_dtype_t, float>) {
++            if constexpr (kReadAhead) {
++                if (load_iter_idx == 0)
++                    cutlass::arch::fence_view_async_tmem_load();
++                #pragma unroll
++                for (uint32_t j = 0; j < 8; ++ j)
++                    values[j] = fragment[8 * load_idx + j];
++            } else if constexpr (cute::is_same_v<cd_dtype_t, float>) {
+                 // NOTES: the FP32 store does not use STSM, so the plain `.32x32b` layout works
+                 cute::SM100_TMEM_LOAD_32dp32b8x::copy(tmem_addr, values[0], values[1], values[2], values[3],
+                                                                  values[4], values[5], values[6], values[7]);
+@@ -104,7 +122,8 @@ sm100_store_cd_swap_ab(smem_t& smem, uint32_t& tma_stage_idx,
+                 cute::SM100_TMEM_LOAD_16dp256b1x::copy(tmem_addr | 0x00100000,
+                                                        values[4], values[5], values[6], values[7]);
+             }
+-            cutlass::arch::fence_view_async_tmem_load();
++            if constexpr (not kReadAhead)
++                cutlass::arch::fence_view_async_tmem_load();
+             epilogue_operator.template apply_values<true>(values, 0);
+             #pragma unroll
+             for (uint32_t value_idx = 0; value_idx < kNumSwizzleAtomRows; ++ value_idx)

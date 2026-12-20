@@ -1,0 +1,40 @@
+device: NVIDIA B200, 148 SMs
+
+== part c: cycles for one instruction of a kind in warp 8 of a block of 11 warps, medians of the blocks and of 6
+   launches. The other warps are gone, test a barrier in a loop, or sleep in a wait with a time limit. "after" is
+   the cycles from the completion of their barrier until warp 9 goes on
+instruction                                    n others |  lane 0:           arrived | elected:           arrived |  after
+                                                        |  1 block 148 blks 148 blks |  1 block 148 blks 148 blks |       
+try_wait on a complete barrier                32 gone   |    124.9    124.9     3998 |    124.9    124.9     3998 |      0
+try_wait on a complete barrier                32 loop   |    124.9    124.9     3998 |    125.2    125.2     4009 |    133
+try_wait on a complete barrier                32 sleep  |    125.2    125.2     4009 |    125.7    125.7     4024 |    169
+test_wait on a complete barrier, 1024 B       32 gone   |     26.7     26.7      857 |     26.7     26.7      857 |      0
+test_wait on a complete barrier, 1024 B       32 loop   |     26.7     26.7      857 |     26.7     26.7      857 |    135
+test_wait on a complete barrier, 1024 B       32 sleep  |     26.7     26.7      857 |     26.7     26.7      857 |    174
+test_wait on a barrier that is not complete, 1024 B  32 gone   |     26.8     26.8      860 |     26.8     26.8      860 |      0
+test_wait on a barrier that is not complete, 1024 B  32 loop   |     26.8     26.8      860 |     26.8     26.8      860 |    135
+test_wait on a barrier that is not complete, 1024 B  32 sleep  |     26.8     26.8      860 |     26.8     26.8      860 |    174
+
+== part d: one warp issues several TMA copies of 1 KB in each turn of its loop. Cycles for a turn and for a copy,
+   medians of the blocks and of 6 launches
+copies                                         in a |  lane 0:                            | elected:                           
+                                               turn |  1 block          148 blks          |  1 block          148 blks         
+                                                    |     turn     copy     turn     copy |     turn     copy     turn     copy
+one tensor map, the next columns each time        1 |     92.9     92.9     92.9     92.9 |    128.4    128.4    128.4    128.4
+one tensor map, the next columns each time        2 |    146.7     73.3    146.7     73.3 |    182.4     91.2    182.4     91.2
+one tensor map, the next columns each time        4 |    248.2     62.0    248.2     62.0 |    284.7     71.2    284.7     71.2
+one tensor map, the next columns each time        8 |    457.3     57.2    457.3     57.2 |    491.8     61.5    491.8     61.5
+two tensor maps in turn                           1 |    100.6    100.6    100.6    100.6 |    136.4    136.4    136.4    136.4
+two tensor maps in turn                           2 |    150.9     75.5    150.9     75.5 |    186.9     93.5    186.9     93.5
+two tensor maps in turn                           4 |    252.2     63.0    252.2     63.0 |    287.9     72.0    287.9     72.0
+two tensor maps in turn                           8 |    461.3     57.7    461.3     57.7 |    495.8     62.0    495.8     62.0
+the same operands every time                      1 |     87.4     87.4     87.4     87.4 |    120.9    120.9    120.9    120.9
+the same operands every time                      2 |    131.4     65.7    131.4     65.7 |    164.4     82.2    164.4     82.2
+the same operands every time                      4 |    219.4     54.8    219.4     54.8 |    252.1     63.0    252.1     63.0
+the same operands every time                      8 |    395.4     49.4    395.4     49.4 |    428.1     53.5    428.1     53.5
+128 bytes without a tensor map                    1 |    107.2    107.2    107.2    107.2 |    143.5    143.5    143.5    143.5
+128 bytes without a tensor map                    2 |    175.2     87.6    175.2     87.6 |    211.7    105.8    211.7    105.8
+128 bytes without a tensor map                    4 |    305.0     76.2    305.0     76.2 |    341.5     85.4    341.5     85.4
+128 bytes without a tensor map                    8 |    572.8     71.6    572.8     71.6 |    605.8     75.7    605.8     75.7
+probe finished
+[mrun] exit 0 after 1.4 s

@@ -19,7 +19,7 @@ __device__ __forceinline__ uint32_t pack_bf16(__nv_bfloat16 lo, __nv_bfloat16 hi
     return (uint32_t)__bfloat16_as_ushort(lo) | ((uint32_t)__bfloat16_as_ushort(hi) << 16);
 }
 
-__global__ void tc_1(const __nv_bfloat16* A, const __nv_bfloat16* B, float* C, int M, int K, int N){
+__global__ void bf16gemm_12(const __nv_bfloat16* A, const __nv_bfloat16* B, float* C, int M, int K, int N){
     // each warp computes one 16 x 8 tile of C
     int tile_row = (blockIdx.y * WARPS + threadIdx.y) * 16;
     int tile_col = blockIdx.x * 8;
@@ -102,7 +102,7 @@ int main(){
     // warmup: run for at least 0.5 s so the GPU clock reaches its maximum
     auto warmup_start = std::chrono::steady_clock::now();
     do {
-        tc_1<<<gridDim, blockDim>>>(d_A, d_B, d_C, M, K, N);
+        bf16gemm_12<<<gridDim, blockDim>>>(d_A, d_B, d_C, M, K, N);
         CUDA_CHECK(cudaDeviceSynchronize());
     } while(std::chrono::steady_clock::now() - warmup_start < std::chrono::milliseconds(500));
     CUDA_CHECK(cudaGetLastError());
@@ -115,7 +115,7 @@ int main(){
     CUDA_CHECK(cudaEventRecord(start));
 
     for(int iter = 0; iter < num_iterations; iter++) {
-        tc_1<<<gridDim, blockDim>>>(d_A, d_B, d_C, M, K, N);
+        bf16gemm_12<<<gridDim, blockDim>>>(d_A, d_B, d_C, M, K, N);
     }
 
     CUDA_CHECK(cudaEventRecord(stop));
@@ -167,7 +167,7 @@ int main(){
 }
 /*
 
-$ nvcc -O3 -arch=sm_100 cuda/tc_1.cu -o tc_1 && ./tc_1      (B200, CUDA 13.5)
+$ nvcc -O3 -arch=sm_100 cuda/bf16gemm_12.cu -o bf16gemm_12 && ./bf16gemm_12      (B200, CUDA 13.5)
 average time: 10.286818 ms
 achieved compute: 13.360687 TFLOPS
 theoretical max compute: 2250.00 TFLOPS (dense BF16 tensor cores)

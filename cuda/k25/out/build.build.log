@@ -1,0 +1,14 @@
+82776 plans made, 0 failed
+_ZN3k254gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 1 barriers, 144 bytes smem
+_ZN3k254gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_4ArgsE	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 1 barriers, 144 bytes smem
+_Z11bf16gemm_24ILi12ELi2ELi0ELi0EEv14CUtensorMap_stS0_S0_Pj6Plan24iiiS1_ii	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 168 registers, used 1 barriers, 144 bytes smem
+_Z9probe_latPKhPKjiPj	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 32 registers, used 0 barriers
+_Z9mma_probePjiiii	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 32 registers, used 1 barriers, 2080 bytes smem
+_Z11bf16gemm_2314CUtensorMap_stS_S_Pj	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 80 registers, used 1 barriers, 144 bytes smem
+_Z11bf16gemm_2214CUtensorMap_stS_S_iiiPji5Sched	    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads	Used 80 registers, used 1 barriers, 144 bytes smem
+built bench from cuda/k25
+17473
+        /*0fa0*/                   UTCHMMA.2CTA gdesc[UR8], gdesc[UR10], tmem[UR16], tmem[UR4], idesc[UR5], UP0 ;     /* 0x00ff040a080075ea */
+        /*1020*/                   UTCHMMA.2CTA gdesc[UR12], gdesc[UR18], tmem[UR16], tmem[UR4], idesc[UR5], UPT ;    /* 0x00ff04120c0075ea */
+        /*10a0*/                   UTCHMMA.2CTA gdesc[UR12], gdesc[UR18], tmem[UR16], tmem[UR4], idesc[UR5], UPT ;    /* 0x00ff04120c0075ea */
+[mrun] exit 0 after 87.1 s

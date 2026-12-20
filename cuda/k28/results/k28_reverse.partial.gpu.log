@@ -1,0 +1,35 @@
+K28 route 4096x4096x4096/0 0
+route 4096x4096x4096/0 0 groups 35 39
+case periodic
+k28 outside 0 nonfinite 0 max 0.0003800326958298683 mean 3.5064373136113955e-05 max vs K28 0.0
+repeat max 0.0
+k27 outside 16777216 nonfinite 16777216 max nan mean nan max vs K28 nan
+first 0 0 nan 31.05461449874565
+k26 outside 16777216 nonfinite 16777216 max nan mean nan max vs K28 nan
+first 0 0 nan 31.05461449874565
+blas outside 0 nonfinite 0 max 0.0003593862056732178 mean 3.779516767991648e-05 max vs K28 0.0002884864807128906
+lt outside 0 nonfinite 0 max 0.0003593862056732178 mean 3.779516767991648e-05 max vs K28 0.0002884864807128906
+case random
+k28 outside 0 nonfinite 0 max 0.0006148340180516243 mean 6.009709013202738e-05 max vs K28 0.0
+repeat max 0.0
+k27 outside 16777216 nonfinite 16777216 max nan mean nan max vs K28 nan
+first 0 0 nan 9.958075933158398
+k26 outside 16777216 nonfinite 16777216 max nan mean nan max vs K28 nan
+first 0 0 nan 9.958075933158398
+blas outside 0 nonfinite 0 max 0.0006148340180516243 mean 6.460003016123549e-05 max vs K28 0.00046539306640625
+lt outside 0 nonfinite 0 max 0.0006148340180516243 mean 6.460003016123549e-05 max vs K28 0.00046539306640625
+case integer
+k28 outside 0 nonfinite 0 max 0.0 mean 0.0 max vs K28 0.0
+repeat max 0.0
+k27 outside 16777216 nonfinite 16777216 max nan mean nan max vs K28 nan
+first 0 0 nan -527.0
+k26 outside 16777216 nonfinite 16777216 max nan mean nan max vs K28 nan
+first 0 0 nan -527.0
+blas outside 0 nonfinite 0 max 0.0 mean 0.0 max vs K28 0.0
+lt outside 0 nonfinite 0 max 0.0 mean 0.0 max vs K28 0.0
+Traceback (most recent call last):
+  File "/root/cuda/k28/accuracy.py", line 57, in <module>
+    assert not failed_exact
+           ^^^^^^^^^^^^^^^^
+AssertionError
+[mrun] exit 1 after 4.5 s

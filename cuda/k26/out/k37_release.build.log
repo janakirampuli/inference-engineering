@@ -1,0 +1,65 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3k366streamILi16ELi8ELi2ELi1536EEEv14CUtensorMap_stS1_S1_S1_N3k274GridEi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k366streamILi16ELi8ELi2ELi1536EEEv14CUtensorMap_stS1_S1_S1_N3k274GridEi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 100.914 ms
+ptxas info    : Compiling entry function '_ZN3k374lineILi64ELi112EEEv14CUtensorMap_stS1_S1_S1_' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k374lineILi64ELi112EEEv14CUtensorMap_stS1_S1_S1_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 48.348 ms
+ptxas info    : Compiling entry function '_ZN3k374lineILi112ELi32EEEv14CUtensorMap_stS1_S1_S1_' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k374lineILi112ELi32EEEv14CUtensorMap_stS1_S1_S1_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 21.920 ms
+ptxas info    : Compiling entry function '_ZN3k376linearE14CUtensorMap_stS0_S0_S0_' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k376linearE14CUtensorMap_stS0_S0_S0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 36.953 ms
+ptxas info    : Compiling entry function '_ZN3k374wideE14CUtensorMap_stS0_S0_S0_' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k374wideE14CUtensorMap_stS0_S0_S0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 55.211 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 105.105 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 120.350 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 149.515 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 168.728 ms
+ptxas info    : Compiling entry function '_ZN3k2613probe_latencyEPKhPKjiPj' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k2613probe_latencyEPKhPKjiPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 5.135 ms
+7 of 9 kernel encodings unchanged from /root/runs/k37/before.sass
+changed or removed _ZN3k374lineILi64ELi112EEEv14CUtensorMap_stS1_S1_S1_
+changed or removed _ZN3k374wideE14CUtensorMap_stS0_S0_S0_
+_ZN3k366streamILi16ELi8ELi2ELi1536EEEv14CUtensorMap_stS1_S1_S1_N3k274GridEi 2088 ATOMS.AND=2 ATOMS.OR=4 ATOMS.XOR=2 BRA=174 BRA.U=22 BRA.U.ANY=8 ELECT=15 FENCE.VIEW.ASYNC.S=9 LDS=5 LDTM.x32=8 REDUX=2 STAS=1 STS=2 STS.128=64 STS.64=1 STS.U8=1 SYNCS.ARRIVE.TRANS64.A1T0=1 SYNCS.ARRIVE.TRANS64.RED=12 SYNCS.ARRIVE.TRANS64.RED.A1T0=2 SYNCS.ARRIVE.TRANS64.RED.OPTOUT.A1T0=1 SYNCS.CCTL.IVALL=1 SYNCS.PHASECHK.TRANS64=2 SYNCS.PHASECHK.TRANS64.TRYWAIT=56 UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN=2 UTCATOMSWS.AND=1 UTCBAR.2CTA.MULTICAST=12 UTCHMMA.2CTA=44 UTMACCTL.PF=3 UTMACMDFLUSH=8 UTMALDG.2D.2CTA=22 UTMASTG.2D=8 WARPSYNC.ALL=13
+prefix UTMACCTL UTMACCTL UTMACCTL STS SYNCS SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG
+_ZN3k374lineILi64ELi112EEEv14CUtensorMap_stS1_S1_S1_ 1104 ATOMS.AND=2 ATOMS.OR=4 ATOMS.XOR=2 BRA=74 BRA.U=13 BRA.U.ANY=1 ELECT=13 FENCE.VIEW.ASYNC.S=2 LDS=5 LDTM.x32=1 REDUX=2 STAS=1 STS=2 STS.128=8 STS.64=1 STS.U8=1 SYNCS.ARRIVE.TRANS64.A1T0=1 SYNCS.ARRIVE.TRANS64.RED=10 SYNCS.ARRIVE.TRANS64.RED.A1T0=1 SYNCS.ARRIVE.TRANS64.RED.OPTOUT.A1T0=1 SYNCS.CCTL.IVALL=1 SYNCS.PHASECHK.TRANS64=2 SYNCS.PHASECHK.TRANS64.TRYWAIT=38 UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN=2 UTCATOMSWS.AND=1 UTCBAR.2CTA.MULTICAST=10 UTCHMMA.2CTA=72 UTMACCTL.PF=3 UTMACMDFLUSH=1 UTMALDG.2D.2CTA=36 UTMASTG.2D=1 WARPSYNC.ALL=5
+prefix UTMACCTL UTMACCTL UTMACCTL STS SYNCS UTCATOMSWS UTCATOMSWS SYNCS SYNCS SYNCS STS SYNCS SYNCS STS SYNCS STS SYNCS SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCBAR SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA
+_ZN3k374lineILi112ELi32EEEv14CUtensorMap_stS1_S1_S1_ 632 ATOMS.AND=2 ATOMS.OR=4 ATOMS.XOR=2 BRA=43 BRA.U=6 BRA.U.ANY=4 ELECT=6 FENCE.VIEW.ASYNC.S=5 LDS=5 LDTM.x16=3 LDTM.x8=1 REDUX=2 STAS=1 STS=2 STS.128=14 STS.64=1 STS.U8=1 SYNCS.ARRIVE.TRANS64.A1T0=1 SYNCS.ARRIVE.TRANS64.RED=3 SYNCS.ARRIVE.TRANS64.RED.A1T0=1 SYNCS.ARRIVE.TRANS64.RED.OPTOUT.A1T0=1 SYNCS.CCTL.IVALL=1 SYNCS.PHASECHK.TRANS64=2 SYNCS.PHASECHK.TRANS64.TRYWAIT=18 UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN=2 UTCATOMSWS.AND=1 UTCBAR.2CTA.MULTICAST=3 UTCHMMA.2CTA=16 UTMACCTL.PF=3 UTMACMDFLUSH=4 UTMALDG.2D.2CTA=8 UTMASTG.2D=4 WARPSYNC.ALL=5
+prefix UTMACCTL UTMACCTL UTMACCTL STS SYNCS UTCATOMSWS UTCATOMSWS SYNCS SYNCS SYNCS STS SYNCS SYNCS STS SYNCS STS SYNCS SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCBAR SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCHMMA
+_ZN3k376linearE14CUtensorMap_stS0_S0_S0_ 960 ATOMS.AND=2 ATOMS.OR=2 BAR.SYNC.DEFER_BLOCKING=1 BRA=64 BRA.U=9 BRA.U.ANY=6 ELECT=10 FENCE.VIEW.ASYNC.S=8 LDS=2 LDTM.x32=5 LDTM.x8=1 REDUX=2 STS=1 STS.128=42 STS.64=1 STS.U8=1 SYNCS.ARRIVE.TRANS64=6 SYNCS.ARRIVE.TRANS64.A1T0=1 SYNCS.CCTL.IVALL=1 SYNCS.PHASECHK.TRANS64.TRYWAIT=29 UTCATOMSWS.AND=1 UTCATOMSWS.FIND_AND_SET.ALIGN=2 UTCBAR=8 UTCHMMA=36 UTMACCTL.PF=2 UTMACMDFLUSH=6 UTMALDG.2D=12 UTMASTG.2D=6 WARPSYNC.ALL=4
+prefix UTMACCTL UTMACCTL STS SYNCS BAR UTCATOMSWS UTCATOMSWS STS STS SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCBAR SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCBAR SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCBAR SYNCS UTCHMMA UTCHMMA UTCHMMA UTCHMMA UTCBAR SYNCS UTCHMMA UTCHMMA
+_ZN3k374wideE14CUtensorMap_stS0_S0_S0_ 1424 ATOMS.AND=2 ATOMS.OR=2 BAR.SYNC.DEFER_BLOCKING=1 BRA=90 BRA.U=2 BRA.U.ANY=31 ELECT=37 FENCE.VIEW.ASYNC.S=9 LDS=2 LDTM.x32=7 REDUX=2 STS=1 STS.128=56 STS.64=1 STS.U8=1 SYNCS.ARRIVE.TRANS64=16 SYNCS.ARRIVE.TRANS64.A1T0=1 SYNCS.CCTL.IVALL=1 SYNCS.PHASECHK.TRANS64.TRYWAIT=44 UTCATOMSWS.AND=1 UTCATOMSWS.FIND_AND_SET.ALIGN=2 UTCBAR=13 UTCHMMA=64 UTMACCTL.PF=3 UTMACMDFLUSH=7 UTMALDG.2D=24 UTMASTG.2D=7 WARPSYNC.ALL=4
+prefix UTMACCTL UTMACCTL UTMACCTL STS SYNCS BAR SYNCS UTMALDG UTMALDG SYNCS UTMALDG UTMALDG SYNCS UTMALDG UTMALDG SYNCS UTMALDG UTMALDG SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG UTMALDG SYNCS SYNCS UTMALDG
+[mrun] exit 0 after 7.3 s

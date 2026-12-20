@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kernel 25 and cuBLAS on a B200</title>
+<meta name="claude:search" content="A benchmark page that compares a hand-written matrix multiply kernel for NVIDIA B200 tensor cores (kernel 25, BF16 inputs and FP32 output) with cuBLAS over many matrix sizes. It has a bar for every size that shows how much faster or slower the kernel is, a line chart of throughput on cubes, and a table with all the numbers.">
+<style>
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface-1: #ffffff; --text-primary: #191919; --text-secondary: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --faster: #257de0; --slower: #ec4647; --cublas: #f47230; --wash: rgba(11,11,11,0.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+    --faster: #338ced; --slower: #eb6263; --cublas: #e76624; --wash: rgba(255,255,255,0.05);
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+  --faster: #338ced; --slower: #eb6263; --cublas: #e76624; --wash: rgba(255,255,255,0.05);
+}
+html, body { margin: 0; }
+.viz-root { background: var(--page); color: var(--text-primary); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 24px 16px 48px; min-height: 100vh; box-sizing: border-box; }
+.wrap { max-width: 920px; margin: 0 auto; }
+h1 { font-size: 22px; font-weight: 600; margin: 0 0 6px; }
+h2 { font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+p { margin: 0 0 10px; }
+.sub { color: var(--text-secondary); }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 18px 18px 12px; margin: 16px 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 16px 0 0; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.tile .v { font-size: 24px; font-weight: 600; }
+.tile .l { color: var(--text-secondary); font-size: 13px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--text-secondary); font-size: 13px; margin: 6px 0 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 14px; height: 10px; border-radius: 2px; display: inline-block; }
+.ring { width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--text-secondary); display: inline-block; box-sizing: border-box; }
+.whisk { width: 16px; height: 2px; background: var(--text-primary); display: inline-block; }
+.key { width: 16px; height: 2px; display: inline-block; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font: 12px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--text-secondary); font-variant-numeric: tabular-nums; }
+svg text.name { fill: var(--text-primary); }
+svg text.val { fill: var(--text-primary); }
+svg text.fam { fill: var(--text-primary); font-weight: 600; font-size: 13px; }
+.hit { fill: transparent; cursor: default; }
+.hit:hover, .hit:focus { fill: var(--wash); outline: none; }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.16); padding: 8px 10px; font-size: 13px; display: none; max-width: 340px; z-index: 5;
+  font-variant-numeric: tabular-nums; }
+#tip b { font-weight: 600; }
+#tip .r { display: flex; justify-content: space-between; gap: 16px; }
+#tip .r span:first-child { color: var(--text-secondary); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 5px 6px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--text-secondary); font-weight: 500; position: sticky; top: 0; background: var(--surface-1); }
+tr.famrow td { font-weight: 600; text-align: left; padding-top: 14px; }
+.scroll { overflow-x: auto; }
+details summary { cursor: pointer; color: var(--text-secondary); margin: 4px 0 10px; }
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+<h1>Kernel 25 and cuBLAS on one B200</h1>
+<p class="sub" id="lede"></p>
+<div class="tiles" id="tiles"></div>
+
+<div class="card">
+  <h2>Speed of kernel 25 against cuBLAS, for every size</h2>
+  <p class="sub">A bar to the right of the line means kernel 25 is faster. The value is the speed of kernel 25 divided by the speed of the faster cuBLAS call, minus one. <span id="cutnote"></span></p>
+  <div class="legend">
+    <span><i class="sw" style="background:var(--faster)"></i>kernel 25 is faster</span>
+    <span><i class="sw" style="background:var(--slower)"></i>kernel 25 is slower</span>
+    <span><i class="whisk"></i>lowest and highest round</span>
+    <span><i class="ring"></i>kernel 25 without the probe of the L2 cache</span>
+  </div>
+  <svg id="bars" role="img" aria-label="Speed of kernel 25 against cuBLAS for every size. The table below has the same numbers."></svg>
+</div>
+
+<div class="card">
+  <h2>Throughput on cubes</h2>
+  <p class="sub">Trillions of floating point operations per second (2 M N K divided by the time of a launch), for M = K = N. The sizes are on a log scale.</p>
+  <div class="legend">
+    <span><i class="key" style="background:var(--faster)"></i>kernel 25</span>
+    <span><i class="key" style="background:var(--cublas)"></i>cuBLAS, the faster call</span>
+  </div>
+  <svg id="lines" role="img" aria-label="Throughput of kernel 25 and cuBLAS on cubes. The table below has the same numbers."></svg>
+</div>
+
+<div class="card">
+  <h2>The numbers</h2>
+  <p class="sub">Times are medians over the rounds, in microseconds for one launch. Speed against cuBLAS is in percent, and positive means faster than cuBLAS.</p>
+  <div class="scroll"><table id="table"></table></div>
+</div>
+<p class="sub" id="foot"></p>
+</div>
+<div id="tip" role="status"></div>
+</div>
+<script>
+// ?theme=light or ?theme=dark shows the page in that theme, whatever the system is set to
+const wanted = new URLSearchParams(location.search).get("theme");
+if (wanted === "light" || wanted === "dark") document.documentElement.dataset.theme = wanted;
+const ROWS = [{"fam": 0, "layout": "nn", "M": 1024, "K": 1024, "N": 1024, "label": "1024 x 1024 x 1024", "cublas_us": 5.9771, "cublas_call": "cublasLtMatmul", "cublas_tflops": 359.3, "ours_us": 10.9891, "ours_tflops": 195.4, "gain": -45.6019148125986, "gain_lo": -45.652173913043484, "gain_hi": -44.693324484265254, "clock": 1965.0, "watts": 458.0, "plain_us": 10.9894, "plain_gain": -45.60783247212401, "k22_us": 10.0601, "k22_gain": -40.58582377755332}, {"fam": 0, "layout": "nn", "M": 1536, "K": 1536, "N": 1536, "label": "1536 x 1536 x 1536", "cublas_us": 7.0518, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1027.8, "ours_us": 13.488, "ours_tflops": 537.3, "gain": -47.67685223943072, "gain_lo": -47.88137801636525, "gain_hi": -47.6467200670122, "clock": 1965.0, "watts": 776.0, "plain_us": 13.5662, "plain_gain": -48.07622410301677, "k22_us": 12.5451, "k22_gain": -43.78864530635188}, {"fam": 0, "layout": "nn", "M": 2048, "K": 2048, "N": 2048, "label": "2048 x 2048 x 2048", "cublas_us": 14.858, "cublas_call": "cublasGemmEx", "cublas_tflops": 1156.3, "ours_us": 16.141, "ours_tflops": 1064.4, "gain": -8.206352120433259, "gain_lo": -9.288824383164007, "gain_hi": -7.458819174532671, "clock": 1961.0, "watts": 978.0, "plain_us": 16.1918, "plain_gain": -8.58396562757109, "k22_us": 15.4801, "k22_gain": -4.287901990811638}, {"fam": 0, "layout": "nn", "M": 2560, "K": 2560, "N": 2560, "label": "2560 x 2560 x 2560", "cublas_us": 25.5675, "cublas_call": "cublasGemmEx", "cublas_tflops": 1312.4, "ours_us": 30.5588, "ours_tflops": 1098.0, "gain": -16.33199464524766, "gain_lo": -20.716720843574098, "gain_hi": -14.661204983785625, "clock": 1954.0, "watts": 968.0, "plain_us": 30.7134, "plain_gain": -16.35299038059389, "k22_us": 27.4916, "k22_gain": -6.794668655047065}, {"fam": 0, "layout": "nn", "M": 3072, "K": 3072, "N": 3072, "label": "3072 x 3072 x 3072", "cublas_us": 41.433, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1399.4, "ours_us": 41.2131, "ours_tflops": 1406.9, "gain": 0.6542526421741357, "gain_lo": -1.3417521704814583, "gain_hi": 1.2350678274954507, "clock": 1684.0, "watts": 979.0, "plain_us": 42.239, "plain_gain": -2.210052806571483, "k22_us": 41.4734, "k22_gain": -0.009999000099991662}, {"fam": 0, "layout": "nn", "M": 4096, "K": 4096, "N": 4096, "label": "4096 x 4096 x 4096", "cublas_us": 101.7987, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1350.1, "ours_us": 93.3411, "ours_tflops": 1472.4, "gain": 8.143181572401858, "gain_lo": 4.986876640419946, "gain_hi": 9.170305676855882, "clock": 1518.0, "watts": 988.0, "plain_us": 95.862, "plain_gain": 5.474106106950738, "k22_us": 97.4713, "k22_gain": 3.7236801161705246}, {"fam": 0, "layout": "nn", "M": 5120, "K": 5120, "N": 5120, "label": "5120 x 5120 x 5120", "cublas_us": 196.7868, "cublas_call": "cublasGemmEx", "cublas_tflops": 1364.1, "ours_us": 180.4604, "ours_tflops": 1487.5, "gain": 8.96807235480004, "gain_lo": 6.089539571398261, "gain_hi": 10.668437361664452, "clock": 1478.0, "watts": 984.0, "plain_us": 191.3837, "plain_gain": 1.5744032503808958, "k22_us": 191.4493, "k22_gain": 2.75380189066996}, {"fam": 0, "layout": "nn", "M": 6144, "K": 6144, "N": 6144, "label": "6144 x 6144 x 6144", "cublas_us": 322.8084, "cublas_call": "cublasGemmEx", "cublas_tflops": 1436.9, "ours_us": 315.1001, "ours_tflops": 1472.1, "gain": 2.1554806415364114, "gain_lo": 0.5126143330987931, "gain_hi": 4.11244143675169, "clock": 1424.0, "watts": 997.0, "plain_us": 320.9025, "plain_gain": 0.351229302558953, "k22_us": 327.9743, "k22_gain": -1.8453082057322323}, {"fam": 0, "layout": "nn", "M": 7168, "K": 7168, "N": 7168, "label": "7168 x 7168 x 7168", "cublas_us": 510.2656, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1443.5, "ours_us": 511.0142, "ours_tflops": 1441.4, "gain": -0.009999000099991662, "gain_lo": -0.28916143184762877, "gain_hi": 0.6036217303822866, "clock": 1391.0, "watts": 991.0, "plain_us": 518.6028, "plain_gain": -1.671583087512285, "k22_us": 525.1277, "k22_gain": -2.8843352432747493}, {"fam": 0, "layout": "nn", "M": 8192, "K": 8192, "N": 8192, "label": "8192 x 8192 x 8192", "cublas_us": 750.7787, "cublas_call": "cublasGemmEx", "cublas_tflops": 1464.5, "ours_us": 749.1412, "ours_tflops": 1467.7, "gain": 0.2204850671477132, "gain_lo": -1.671583087512285, "gain_hi": 0.684655658477662, "clock": 1380.0, "watts": 990.0, "plain_us": 756.4762, "plain_gain": -0.8133306883554847, "k22_us": 773.5574, "k22_gain": -3.0725986236309066}, {"fam": 0, "layout": "nn", "M": 10240, "K": 10240, "N": 10240, "label": "10240 x 10240 x 10240", "cublas_us": 1436.7966, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1494.6, "ours_us": 1488.9796, "ours_tflops": 1442.3, "gain": -3.2507739938080538, "gain_lo": -6.305631031574999, "gain_hi": -2.496099843993771, "clock": 1361.0, "watts": 990.0, "plain_us": 1472.3907, "plain_gain": -2.4199843871974935, "k22_us": 1537.2082, "k22_gain": -6.26171728533933}, {"fam": 0, "layout": "nn", "M": 12288, "K": 12288, "N": 12288, "label": "12288 x 12288 x 12288", "cublas_us": 2458.2247, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1509.6, "ours_us": 2509.578, "ours_tflops": 1478.7, "gain": -2.047213243216761, "gain_lo": -3.993855606758845, "gain_hi": 1.440454453235951, "clock": 1376.0, "watts": 992.0, "plain_us": 2533.5369, "plain_gain": -1.9703950593079167, "k22_us": 2701.433, "k22_gain": -8.617380974138722}, {"fam": 0, "layout": "nn", "M": 16384, "K": 16384, "N": 16384, "label": "16384 x 16384 x 16384", "cublas_us": 5864.2721, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1499.9, "ours_us": 5853.8353, "ours_tflops": 1502.6, "gain": 0.3109639883639215, "gain_lo": -2.591077342684589, "gain_hi": 5.596620908130956, "clock": 1380.0, "watts": 976.0, "plain_us": 6000.7142, "plain_gain": -3.4376207029741312, "k22_us": 7156.8489, "k22_gain": -18.56677524429967}, {"fam": 1, "layout": "nn", "M": 4096, "K": 64, "N": 4096, "label": "4096 x 64 x 4096", "cublas_us": 13.7472, "cublas_call": "cublasGemmEx", "cublas_tflops": 156.2, "ours_us": 15.7667, "ours_tflops": 136.2, "gain": -12.800837111963725, "gain_lo": -12.831241283124129, "gain_hi": -12.778020061055395, "clock": 1965.0, "watts": 735.0, "plain_us": 15.7801, "plain_gain": -12.884397595609364, "k22_us": 13.5485, "k22_gain": 1.4816318246397397}, {"fam": 1, "layout": "nn", "M": 4096, "K": 128, "N": 4096, "label": "4096 x 128 x 4096", "cublas_us": 14.4682, "cublas_call": "cublasLtMatmul", "cublas_tflops": 296.9, "ours_us": 17.0148, "ours_tflops": 252.4, "gain": -14.958754996173141, "gain_lo": -15.016571768505148, "gain_hi": -14.922579547388127, "clock": 1965.0, "watts": 798.0, "plain_us": 17.0023, "plain_gain": -14.900859501319042, "k22_us": 17.2454, "k22_gain": -16.086263321305694}, {"fam": 1, "layout": "nn", "M": 4096, "K": 256, "N": 4096, "label": "4096 x 256 x 4096", "cublas_us": 16.0484, "cublas_call": "cublasLtMatmul", "cublas_tflops": 535.3, "ours_us": 18.6258, "ours_tflops": 461.2, "gain": -13.845093478073577, "gain_lo": -13.852515506547213, "gain_hi": -13.822819717338852, "clock": 1965.0, "watts": 907.0, "plain_us": 18.6179, "plain_gain": -13.800534436686485, "k22_us": 19.2489, "k22_gain": -16.63192997082118}, {"fam": 1, "layout": "nn", "M": 4096, "K": 512, "N": 4096, "label": "4096 x 512 x 4096", "cublas_us": 21.2019, "cublas_call": "cublasGemmEx", "cublas_tflops": 810.3, "ours_us": 22.448, "ours_tflops": 765.3, "gain": -5.598036439157927, "gain_lo": -6.068006763103517, "gain_hi": -5.015197568389052, "clock": 1938.0, "watts": 982.0, "plain_us": 22.6078, "plain_gain": -6.164961996809614, "k22_us": 22.8779, "k22_gain": -7.295819041438767}, {"fam": 1, "layout": "nn", "M": 4096, "K": 768, "N": 4096, "label": "4096 x 768 x 4096", "cublas_us": 26.2912, "cublas_call": "cublasGemmEx", "cublas_tflops": 980.2, "ours_us": 27.3046, "ours_tflops": 943.8, "gain": -3.892359442575688, "gain_lo": -4.0307101727447225, "gain_hi": -3.605166763061507, "clock": 1818.0, "watts": 982.0, "plain_us": 27.5339, "plain_gain": -4.6892870758673215, "k22_us": 27.8256, "k22_gain": -5.571293673276667}, {"fam": 1, "layout": "nn", "M": 4096, "K": 1024, "N": 4096, "label": "4096 x 1024 x 4096", "cublas_us": 31.5303, "cublas_call": "cublasGemmEx", "cublas_tflops": 1089.7, "ours_us": 32.0961, "ours_tflops": 1070.5, "gain": -1.7874680809271237, "gain_lo": -2.3532858119324263, "gain_hi": -1.4487040504582605, "clock": 1732.0, "watts": 982.0, "plain_us": 32.6232, "plain_gain": -3.325599381283839, "k22_us": 32.5788, "k22_gain": -3.3069038870624623}, {"fam": 1, "layout": "nn", "M": 4096, "K": 1536, "N": 4096, "label": "4096 x 1536 x 4096", "cublas_us": 41.8038, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1232.9, "ours_us": 42.038, "ours_tflops": 1226.0, "gain": -0.7345642247369555, "gain_lo": -4.150292341608353, "gain_hi": 0.6137438374081983, "clock": 1665.0, "watts": 980.0, "plain_us": 43.2323, "plain_gain": -3.5586845404571243, "k22_us": 41.8826, "k22_gain": -0.15974440894569453}, {"fam": 1, "layout": "nn", "M": 4096, "K": 2048, "N": 4096, "label": "4096 x 2048 x 4096", "cublas_us": 54.9572, "cublas_call": "cublasGemmEx", "cublas_tflops": 1250.4, "ours_us": 53.1679, "ours_tflops": 1292.5, "gain": 2.923013585837797, "gain_lo": -1.903080243280364, "gain_hi": 4.188372577620347, "clock": 1635.0, "watts": 980.0, "plain_us": 54.8686, "plain_gain": -1.0586722073810173, "k22_us": 52.8511, "k22_gain": 3.2737787875658286}, {"fam": 1, "layout": "nn", "M": 4096, "K": 2560, "N": 4096, "label": "4096 x 2560 x 4096", "cublas_us": 66.4768, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1292.2, "ours_us": 65.5641, "ours_tflops": 1310.2, "gain": 1.2248203259439316, "gain_lo": -5.258171482709628, "gain_hi": 2.113754722761163, "clock": 1620.0, "watts": 971.0, "plain_us": 67.0772, "plain_gain": -1.4875381735789506, "k22_us": 63.8925, "k22_gain": 3.508953524479863}, {"fam": 1, "layout": "nn", "M": 4096, "K": 3072, "N": 4096, "label": "4096 x 3072 x 4096", "cublas_us": 77.8923, "cublas_call": "cublasGemmEx", "cublas_tflops": 1323.4, "ours_us": 74.5447, "ours_tflops": 1382.8, "gain": 4.405930256838597, "gain_lo": 4.210087536473539, "gain_hi": 4.52597470471412, "clock": 1567.0, "watts": 977.0, "plain_us": 75.6662, "plain_gain": 2.806620746376076, "k22_us": 74.7679, "k22_gain": 4.155817102385173}, {"fam": 1, "layout": "nn", "M": 4096, "K": 6144, "N": 4096, "label": "4096 x 6144 x 4096", "cublas_us": 155.1751, "cublas_call": "cublasGemmEx", "cublas_tflops": 1328.6, "ours_us": 136.4308, "ours_tflops": 1511.1, "gain": 12.561909049977494, "gain_lo": 11.457868925546144, "gain_hi": 13.288773082587513, "clock": 1500.0, "watts": 984.0, "plain_us": 144.5226, "plain_gain": 6.632544252505879, "k22_us": 148.1795, "k22_gain": 4.06910188365075}, {"fam": 1, "layout": "nn", "M": 4096, "K": 8192, "N": 4096, "label": "4096 x 8192 x 4096", "cublas_us": 213.6663, "cublas_call": "cublasGemmEx", "cublas_tflops": 1286.5, "ours_us": 189.2548, "ours_tflops": 1452.4, "gain": 12.561909049977494, "gain_lo": 9.063147562438644, "gain_hi": 17.02750146284375, "clock": 1402.0, "watts": 983.0, "plain_us": 193.8725, "plain_gain": 10.253583241455333, "k22_us": 200.4873, "k22_gain": 6.564364876385342}, {"fam": 2, "layout": "nn", "M": 256, "K": 4096, "N": 256, "label": "256 x 4096 x 256", "cublas_us": 7.0343, "cublas_call": "cublasLtMatmul", "cublas_tflops": 76.3, "ours_us": 12.816, "ours_tflops": 41.9, "gain": -45.112245458038316, "gain_lo": -45.70234022913612, "gain_hi": -44.83671668137688, "clock": 1965.0, "watts": 297.0, "plain_us": 12.4347, "plain_gain": -43.429314929003795, "k22_us": 23.2463, "k22_gain": -69.74006717705088}, {"fam": 2, "layout": "nn", "M": 1024, "K": 256, "N": 1896, "label": "1024 x 256 x 1896", "cublas_us": 6.9691, "cublas_call": "cublasLtMatmul", "cublas_tflops": 142.6, "ours_us": 7.9385, "ours_tflops": 125.2, "gain": -12.211394960934074, "gain_lo": -12.480308069315605, "gain_hi": -11.197939792203183, "clock": 1965.0, "watts": 412.0, "plain_us": 7.7686, "plain_gain": -10.265613783201733, "k22_us": 6.9629, "k22_gain": 0.09008107296566426}, {"fam": 2, "layout": "nn", "M": 1000, "K": 512, "N": 1896, "label": "1000 x 512 x 1896", "cublas_us": 7.0692, "cublas_call": "cublasLtMatmul", "cublas_tflops": 274.6, "ours_us": 9.0175, "ours_tflops": 215.3, "gain": -21.60551897146441, "gain_lo": -23.26580724370779, "gain_hi": -20.36314406307239, "clock": 1965.0, "watts": 469.0, "plain_us": 8.9688, "plain_gain": -21.179159769843146, "k22_us": 8.1123, "k22_gain": -12.8616242593238}, {"fam": 2, "layout": "nn", "M": 1001, "K": 1008, "N": 1000, "label": "1001 x 1008 x 1000", "cublas_us": 7.233, "cublas_call": "cublasLtMatmul", "cublas_tflops": 279.0, "ours_us": 12.2303, "ours_tflops": 165.0, "gain": -40.877379685467666, "gain_lo": -41.873982794698904, "gain_hi": -38.81172367374411, "clock": 1965.0, "watts": 441.0, "plain_us": 12.2609, "plain_gain": -41.04816365029771, "k22_us": 11.3091, "k22_gain": -36.0613810741688}, {"fam": 2, "layout": "nn", "M": 512, "K": 8192, "N": 512, "label": "512 x 8192 x 512", "cublas_us": 10.1117, "cublas_call": "cublasGemmEx", "cublas_tflops": 424.8, "ours_us": 12.877, "ours_tflops": 333.5, "gain": -21.494740147589887, "gain_lo": -21.51938471197614, "gain_hi": -21.414538310412567, "clock": 1965.0, "watts": 576.0, "plain_us": 12.826, "plain_gain": -21.14808389843873, "k22_us": 41.0898, "k22_gain": -75.39127866916036}, {"fam": 2, "layout": "nn", "M": 2048, "K": 512, "N": 2048, "label": "2048 x 512 x 2048", "cublas_us": 7.1924, "cublas_call": "cublasLtMatmul", "cublas_tflops": 597.2, "ours_us": 9.105, "ours_tflops": 471.7, "gain": -21.04847623559134, "gain_lo": -21.37128479320648, "gain_hi": -16.784555213447618, "clock": 1965.0, "watts": 676.0, "plain_us": 9.1203, "plain_gain": -21.110760492268852, "k22_us": 8.0812, "k22_gain": -10.929010421305785}, {"fam": 2, "layout": "nn", "M": 4096, "K": 4096, "N": 136, "label": "4096 x 4096 x 136", "cublas_us": 10.8455, "cublas_call": "cublasLtMatmul", "cublas_tflops": 420.8, "ours_us": 13.1441, "ours_tflops": 347.2, "gain": -17.484941001732814, "gain_lo": -17.525773195876283, "gain_hi": -17.444068356311405, "clock": 1965.0, "watts": 705.0, "plain_us": 13.2012, "plain_gain": -17.830731306491376, "k22_us": 22.9639, "k22_gain": -52.77226787569661}, {"fam": 2, "layout": "nn", "M": 1024, "K": 4096, "N": 1024, "label": "1024 x 4096 x 1024", "cublas_us": 8.5115, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1009.2, "ours_us": 13.8643, "ours_tflops": 619.6, "gain": -38.608877156363185, "gain_lo": -38.65407030243544, "gain_hi": -38.52207057666298, "clock": 1965.0, "watts": 792.0, "plain_us": 13.8222, "plain_gain": -38.45775124623054, "k22_us": 23.3854, "k22_gain": -63.61651810078224}, {"fam": 2, "layout": "nn", "M": 1024, "K": 8192, "N": 1024, "label": "1024 x 8192 x 1024", "cublas_us": 14.7961, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1161.1, "ours_us": 18.7163, "ours_tflops": 917.9, "gain": -20.91110408098703, "gain_lo": -22.287845819086105, "gain_hi": -20.26154214177498, "clock": 1965.0, "watts": 898.0, "plain_us": 18.8207, "plain_gain": -21.266042043933552, "k22_us": 41.2621, "k22_gain": -64.15256667622597}, {"fam": 2, "layout": "nn", "M": 16384, "K": 512, "N": 1024, "label": "16384 x 512 x 1024", "cublas_us": 21.8694, "cublas_call": "cublasGemmEx", "cublas_tflops": 785.6, "ours_us": 22.2492, "ours_tflops": 772.2, "gain": -1.758522448177624, "gain_lo": -3.5214664737096, "gain_hi": -1.6425690960952033, "clock": 1965.0, "watts": 979.0, "plain_us": 22.5042, "plain_gain": -2.8088249586937453, "k22_us": 22.7467, "k22_gain": -4.122722914669219}, {"fam": 2, "layout": "nn", "M": 1024, "K": 512, "N": 16384, "label": "1024 x 512 x 16384", "cublas_us": 21.6077, "cublas_call": "cublasLtMatmul", "cublas_tflops": 795.1, "ours_us": 22.2786, "ours_tflops": 771.1, "gain": -3.2601335010157717, "gain_lo": -3.7258111100413993, "gain_hi": -2.2960429897410872, "clock": 1961.0, "watts": 984.0, "plain_us": 22.5763, "plain_gain": -4.324531190202818, "k22_us": 22.621, "k22_gain": -4.434250764525993}, {"fam": 2, "layout": "nn", "M": 2048, "K": 4096, "N": 2048, "label": "2048 x 4096 x 2048", "cublas_us": 25.3941, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1353.1, "ours_us": 27.1253, "ours_tflops": 1266.7, "gain": -6.419614448811528, "gain_lo": -6.550789645827493, "gain_hi": -5.838041431261775, "clock": 1822.0, "watts": 988.0, "plain_us": 27.2837, "plain_gain": -7.019990701999057, "k22_us": 26.4485, "k22_gain": -3.993855606758845}, {"fam": 2, "layout": "nn", "M": 2048, "K": 1024, "N": 8192, "label": "2048 x 1024 x 8192", "cublas_us": 31.3442, "cublas_call": "cublasGemmEx", "cublas_tflops": 1096.2, "ours_us": 31.1983, "ours_tflops": 1101.3, "gain": 0.5631536604987941, "gain_lo": -1.7102417928052005, "gain_hi": 1.781170483460559, "clock": 1784.0, "watts": 978.0, "plain_us": 32.1967, "plain_gain": -2.591077342684589, "k22_us": 31.8504, "k22_gain": -1.7102417928052005}, {"fam": 2, "layout": "nn", "M": 8192, "K": 1024, "N": 2048, "label": "8192 x 1024 x 2048", "cublas_us": 31.5405, "cublas_call": "cublasGemmEx", "cublas_tflops": 1089.4, "ours_us": 30.9851, "ours_tflops": 1108.9, "gain": 1.988781234064252, "gain_lo": -1.2833168805527984, "gain_hi": 3.434009102192803, "clock": 1770.0, "watts": 978.0, "plain_us": 32.1605, "plain_gain": -1.7874680809271237, "k22_us": 31.8502, "k22_gain": -1.1857707509881465}, {"fam": 2, "layout": "nn", "M": 4000, "K": 4096, "N": 4104, "label": "4000 x 4096 x 4104", "cublas_us": 112.0149, "cublas_call": "cublasGemmEx", "cublas_tflops": 1200.6, "ours_us": 104.1278, "ours_tflops": 1291.5, "gain": 7.330685843082541, "gain_lo": 5.1967178624027, "gain_hi": 7.793467715856428, "clock": 1541.0, "watts": 982.0, "plain_us": 109.5233, "plain_gain": 2.375102375102367, "k22_us": 108.1119, "k22_gain": 3.6376826614156865}, {"fam": 2, "layout": "nn", "M": 8192, "K": 2048, "N": 4096, "label": "8192 x 2048 x 4096", "cublas_us": 98.2108, "cublas_call": "cublasGemmEx", "cublas_tflops": 1399.4, "ours_us": 95.4377, "ours_tflops": 1440.1, "gain": 2.923013585837797, "gain_lo": 2.52204223908139, "gain_hi": 3.6162055745518673, "clock": 1508.0, "watts": 987.0, "plain_us": 97.8277, "plain_gain": 0.3814495081309044, "k22_us": 99.9921, "k22_gain": -1.7681728880157177}, {"fam": 2, "layout": "nn", "M": 4096, "K": 2048, "N": 8192, "label": "4096 x 2048 x 8192", "cublas_us": 99.5415, "cublas_call": "cublasGemmEx", "cublas_tflops": 1380.7, "ours_us": 95.5794, "ours_tflops": 1438.0, "gain": 4.416831993317327, "gain_lo": 3.605470368835473, "gain_hi": 6.123315292369735, "clock": 1500.0, "watts": 986.0, "plain_us": 97.3765, "plain_gain": 2.280863250485843, "k22_us": 99.6617, "k22_gain": -0.23942537909017458}, {"fam": 2, "layout": "nn", "M": 8192, "K": 1024, "N": 8192, "label": "8192 x 1024 x 8192", "cublas_us": 115.4409, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1190.6, "ours_us": 115.1013, "ours_tflops": 1194.1, "gain": 0.09008107296566426, "gain_lo": -1.254073269477629, "gain_hi": 4.264414555312279, "clock": 1440.0, "watts": 978.0, "plain_us": 115.4466, "plain_gain": -0.21951706246258196, "k22_us": 119.5401, "k22_gain": -3.633034595740592}, {"fam": 2, "layout": "nn", "M": 5000, "K": 3000, "N": 6000, "label": "5000 x 3000 x 6000", "cublas_us": 153.0192, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1176.3, "ours_us": 139.7531, "ours_tflops": 1288.0, "gain": 9.385254867643834, "gain_lo": 9.229929000546155, "gain_hi": 12.208258527827653, "clock": 1548.0, "watts": 990.0, "plain_us": 143.5072, "plain_gain": 6.643915964594216, "k22_us": 152.6143, "k22_gain": 0.371374084111209}, {"fam": 2, "layout": "nn", "M": 16384, "K": 1024, "N": 16384, "label": "16384 x 1024 x 16384", "cublas_us": 451.1894, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1218.5, "ours_us": 451.9397, "ours_tflops": 1216.4, "gain": -0.48761070753308156, "gain_lo": -3.7443449802675888, "gain_hi": 2.1241830065359624, "clock": 1466.0, "watts": 984.0, "plain_us": 459.5661, "plain_gain": -1.7102417928052005, "k22_us": 492.2553, "k22_gain": -8.917023408324997}, {"fam": 2, "layout": "nn", "M": 2048, "K": 16384, "N": 16384, "label": "2048 x 16384 x 16384", "cublas_us": 752.3211, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1461.5, "ours_us": 737.8691, "ours_tflops": 1490.1, "gain": 1.8641132728939525, "gain_lo": 0.3814495081309044, "gain_hi": 2.3227258774173754, "clock": 1398.0, "watts": 982.0, "plain_us": 747.8249, "plain_gain": 0.684655658477662, "k22_us": 759.4505, "k22_gain": -1.254073269477629}, {"fam": 2, "layout": "nn", "M": 16384, "K": 16384, "N": 2048, "label": "16384 x 16384 x 2048", "cublas_us": 763.8998, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1439.3, "ours_us": 742.9145, "ours_tflops": 1480.0, "gain": 2.8277634961439535, "gain_lo": -0.3686360466274796, "gain_hi": 11.383381599465348, "clock": 1384.0, "watts": 984.0, "plain_us": 734.4696, "plain_gain": 4.416831993317327, "k22_us": 781.8197, "k22_gain": -2.0184205369390473}, {"fam": 3, "layout": "nt", "M": 4096, "K": 7168, "N": 576, "label": "4096 x 7168 x 576", "cublas_us": 26.268, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1287.6, "ours_us": 38.7757, "ours_tflops": 872.3, "gain": -33.49295025272679, "gain_lo": -34.60633010724561, "gain_hi": -31.077262388862092, "clock": 1958.0, "watts": 952.0, "plain_us": 41.0455, "plain_gain": -37.166195413132264, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 2048, "N": 7168, "label": "4096 x 2048 x 7168", "cublas_us": 88.7426, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1355.1, "ours_us": 92.8459, "ours_tflops": 1295.3, "gain": -3.5400790971351404, "gain_lo": -10.64248056473952, "gain_hi": -1.2345679012345623, "clock": 1590.0, "watts": 964.0, "plain_us": 101.2996, "plain_gain": -11.512255552605977, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 7168, "N": 2112, "label": "4096 x 7168 x 2112", "cublas_us": 91.2618, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1358.9, "ours_us": 91.8504, "ours_tflops": 1350.2, "gain": 0.5631536604987941, "gain_lo": -6.881460098705661, "gain_hi": 1.2555690562980892, "clock": 1537.0, "watts": 978.0, "plain_us": 92.7486, "plain_gain": -2.4009369510052614, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 512, "N": 32768, "label": "4096 x 512 x 32768", "cublas_us": 161.3508, "cublas_call": "cublasGemmEx", "cublas_tflops": 851.8, "ours_us": 155.0344, "ours_tflops": 886.5, "gain": 4.036620890553477, "gain_lo": 3.3591731266149782, "gain_hi": 4.799832320268282, "clock": 1560.0, "watts": 990.0, "plain_us": 157.685, "plain_gain": 2.3227258774173754, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 7168, "N": 4096, "label": "4096 x 7168 x 4096", "cublas_us": 179.2969, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1341.5, "ours_us": 165.1438, "ours_tflops": 1456.4, "gain": 9.469074986316372, "gain_lo": 7.2846261130779855, "gain_hi": 12.905046855594438, "clock": 1417.0, "watts": 997.0, "plain_us": 168.7835, "plain_gain": 6.258633513973, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 1536, "N": 24576, "label": "4096 x 1536 x 24576", "cublas_us": 229.7798, "cublas_call": "cublasGemmEx", "cublas_tflops": 1345.8, "ours_us": 227.9237, "ours_tflops": 1356.8, "gain": 0.06003602161297472, "gain_lo": -2.9879705083430297, "gain_hi": 3.993344425956735, "clock": 1424.0, "watts": 984.0, "plain_us": 230.7836, "plain_gain": -1.3320177602368144, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 16384, "N": 7168, "label": "4096 x 16384 x 7168", "cublas_us": 698.4622, "cublas_call": "cublasLtMatmul", "cublas_tflops": 1377.4, "ours_us": 667.703, "ours_tflops": 1440.9, "gain": 4.482290251802334, "gain_lo": 3.4019232757729334, "gain_hi": 5.652403592181732, "clock": 1432.0, "watts": 990.0, "plain_us": 665.5908, "plain_gain": 5.075128717032684, "k22_us": null, "k22_gain": null}, {"fam": 3, "layout": "nt", "M": 4096, "K": 7168, "N": 129280, "label": "4096 x 7168 x 129280", "cublas_us": 5072.0831, "cublas_call": "cublasGemmEx", "cublas_tflops": 1496.7, "ours_us": 5190.156, "ours_tflops": 1462.6, "gain": -2.5436117337491515, "gain_lo": -4.039919393532287, "gain_hi": -0.35870864886409226, "clock": 1357.0, "watts": 992.0, "plain_us": 5176.8271, "plain_gain": -2.524612535334836, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 7168, "N": 576, "label": "128 x 7168 x 576", "cublas_us": 9.6911, "cublas_call": "cublasLtMatmul", "cublas_tflops": 109.1, "ours_us": 12.4329, "ours_tflops": 85.0, "gain": -21.813917122752148, "gain_lo": -23.792104862063713, "gain_hi": -14.777569456280892, "clock": 1965.0, "watts": 393.0, "plain_us": 12.4339, "plain_gain": -22.069825436408973, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 2048, "N": 7168, "label": "128 x 2048 x 7168", "cublas_us": 6.9748, "cublas_call": "cublasLtMatmul", "cublas_tflops": 538.8, "ours_us": 15.5985, "ours_tflops": 240.9, "gain": -55.3491694945526, "gain_lo": -58.698166198579216, "gain_hi": -45.972229726079206, "clock": 1965.0, "watts": 627.0, "plain_us": 15.4582, "plain_gain": -54.92653024429821, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 7168, "N": 2112, "label": "128 x 7168 x 2112", "cublas_us": 9.5404, "cublas_call": "cublasLtMatmul", "cublas_tflops": 406.2, "ours_us": 13.548, "ours_tflops": 286.1, "gain": -29.49305506592399, "gain_lo": -30.570020134694154, "gain_hi": -27.129636376885525, "clock": 1965.0, "watts": 678.0, "plain_us": 12.8839, "plain_gain": -26.035502958579883, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 512, "N": 32768, "label": "128 x 512 x 32768", "cublas_us": 7.7273, "cublas_call": "cublasLtMatmul", "cublas_tflops": 555.8, "ours_us": 14.5004, "ours_tflops": 296.2, "gain": -46.712138974741556, "gain_lo": -46.72065640151314, "gain_hi": -46.68372787374706, "clock": 1965.0, "watts": 731.0, "plain_us": 14.4497, "plain_gain": -46.51834420793668, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 7168, "N": 4096, "label": "128 x 7168 x 4096", "cublas_us": 9.9739, "cublas_call": "cublasLtMatmul", "cublas_tflops": 753.6, "ours_us": 17.4333, "ours_tflops": 431.1, "gain": -42.795034609004055, "gain_lo": -42.80485014870739, "gain_hi": -42.77866788738842, "clock": 1965.0, "watts": 884.0, "plain_us": 17.4469, "plain_gain": -42.84081166047442, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 1536, "N": 24576, "label": "128 x 1536 x 24576", "cublas_us": 11.4171, "cublas_call": "cublasLtMatmul", "cublas_tflops": 846.4, "ours_us": 22.1739, "ours_tflops": 435.8, "gain": -48.631016592181645, "gain_lo": -48.68110438263369, "gain_hi": -48.154292824554126, "clock": 1965.0, "watts": 862.0, "plain_us": 22.0064, "plain_gain": -48.183843722472666, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 16384, "N": 7168, "label": "128 x 16384 x 7168", "cublas_us": 48.292, "cublas_call": "cublasLtMatmul", "cublas_tflops": 622.6, "ours_us": 61.2845, "ours_tflops": 490.6, "gain": -21.222624862139593, "gain_lo": -22.1305092664694, "gain_hi": -20.217009733524815, "clock": 1605.0, "watts": 986.0, "plain_us": 61.8101, "plain_gain": -22.185043965450156, "k22_us": null, "k22_gain": null}, {"fam": 4, "layout": "nt", "M": 128, "K": 7168, "N": 129280, "label": "128 x 7168 x 129280", "cublas_us": 317.4203, "cublas_call": "cublasLtMatmul", "cublas_tflops": 747.4, "ours_us": 381.7824, "ours_tflops": 621.4, "gain": -16.812245237501035, "gain_lo": -18.086500655308, "gain_hi": -15.61181434599157, "clock": 1304.0, "watts": 992.0, "plain_us": 387.2779, "plain_gain": -18.36734693877552, "k22_us": null, "k22_gain": null}, {"fam": 5, "layout": "nt", "M": 1000, "K": 1024, "N": 2052, "label": "1000 x 1024 x 2052", "cublas_us": 28.4956, "cublas_call": "cublasLtMatmul", "cublas_tflops": 147.5, "ours_us": 11.6144, "ours_tflops": 361.8, "gain": 145.33856722276738, "gain_lo": 145.27839097375522, "gain_hi": 145.33856722276738, "clock": 1965.0, "watts": 591.0, "plain_us": 11.499, "plain_gain": 147.7700693756194, "k22_us": null, "k22_gain": null}, {"fam": 5, "layout": "nt", "M": 4096, "K": 4096, "N": 4100, "label": "4096 x 4096 x 4100", "cublas_us": 469.3014, "cublas_call": "cublasGemmEx", "cublas_tflops": 293.1, "ours_us": 102.677, "ours_tflops": 1339.9, "gain": 354.7521600727603, "gain_lo": 337.82837127845886, "gain_hi": 364.6840148698884, "clock": 1544.0, "watts": 899.0, "plain_us": 104.8897, "plain_gain": 345.23597506678544, "k22_us": null, "k22_gain": null}, {"fam": 5, "layout": "nt", "M": 5000, "K": 3000, "N": 6004, "label": "5000 x 3000 x 6004", "cublas_us": 805.774, "cublas_call": "cublasGemmEx", "cublas_tflops": 223.5, "ours_us": 149.4777, "ours_tflops": 1205.0, "gain": 434.75935828877004, "gain_lo": 416.52892561983475, "gain_hi": 451.2679162072767, "clock": 1594.0, "watts": 875.0, "plain_us": 153.8948, "plain_gain": 422.7391531625718, "k22_us": null, "k22_gain": null}];
+const FAMILIES = [["Cubes, M = K = N", "B is K x N"], ["4096 x K x 4096", "B is K x N"], ["Other shapes", "B is K x N"], ["Sizes of a linear layer with 4096 rows of A", "B is N x K, the sizes that DeepGEMM tests"], ["Sizes of a linear layer with 128 rows of A", "B is N x K, the sizes that DeepGEMM tests"], ["Sizes with N a multiple of 4 and not of 8", "B is N x K"]];
+const NOTE = {"lede": "C = A B with A and B in BF16 and C in FP32, on one NVIDIA B200. Kernel 25 is one kernel for every size with K a multiple of 8 and N a multiple of 8. N may be a multiple of 4 when B is stored as N x K. Every result was checked against a product in FP64 over all of C.", "foot": "How it was measured: a sample is the launches of 120 ms in a row, after 40 ms of the same method. In each round every method of a size is sampled once, in a random order, and a method is compared with cuBLAS in the same round. The bars use kernel 25 with the two lists of clusters that a probe of the L2 cache gives. The B200 holds its power at 1000 W by lowering the SM clock, so at large sizes all methods run below the highest clock."};
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs, parent, text) => {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+};
+const pct = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1) + "%";
+const us = v => v >= 100 ? v.toFixed(1) : v.toFixed(2);
+const tip = document.getElementById("tip");
+function showTip(ev, lines, title) {
+  tip.textContent = "";
+  const b = document.createElement("b");
+  b.textContent = title;
+  tip.appendChild(b);
+  for (const [k, v] of lines) {
+    const r = document.createElement("div");
+    r.className = "r";
+    const a = document.createElement("span"), c = document.createElement("span");
+    a.textContent = k; c.textContent = v;
+    r.appendChild(a); r.appendChild(c);
+    tip.appendChild(r);
+  }
+  tip.style.display = "block";
+  const box = ev.target.getBoundingClientRect();
+  const x = ev.clientX !== undefined && ev.clientX ? ev.clientX : box.left + box.width / 2;
+  const y = ev.clientY !== undefined && ev.clientY ? ev.clientY : box.top;
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(window.innerWidth - w - 8, x + 14)) + "px";
+  tip.style.top = Math.max(8, Math.min(window.innerHeight - h - 8, y + 14)) + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+function hover(node, title, lines) {
+  node.setAttribute("tabindex", "0");
+  node.addEventListener("pointermove", ev => showTip(ev, lines, title));
+  node.addEventListener("pointerleave", hideTip);
+  node.addEventListener("focus", ev => showTip(ev, lines, title));
+  node.addEventListener("blur", hideTip);
+}
+function rowLines(r) {
+  const out = [["kernel 25", us(r.ours_us) + " µs, " + pct(r.gain)], [r.cublas_call, us(r.cublas_us) + " µs"],
+               ["range over the rounds", pct(r.gain_lo) + " to " + pct(r.gain_hi)]];
+  if (r.plain_us !== null) out.push(["kernel 25 without the probe", us(r.plain_us) + " µs, " + pct(r.plain_gain)]);
+  if (r.k22_us !== null) out.push(["kernel 22", us(r.k22_us) + " µs, " + pct(r.k22_gain)]);
+  out.push(["SM clock, power", Math.round(r.clock) + " MHz, " + Math.round(r.watts) + " W"]);
+  return out;
+}
+
+// ---- figure 1: one bar for every size
+(function () {
+  const svg = document.getElementById("bars");
+  const W = 880, left = 190, right = 64, rowH = 22, barH = 12, famH = 38;
+  // The axis covers every size but those above LIMIT percent. Their bars are cut off at the edge of the plot
+  const LIMIT = 100;
+  let lo = 0, hi = 0, cut = 0;
+  for (const r of ROWS) {
+    lo = Math.min(lo, r.gain_lo, r.plain_gain === null ? 0 : r.plain_gain);
+    if (r.gain > LIMIT) { cut++; continue; }
+    hi = Math.max(hi, r.gain_hi, r.plain_gain === null ? 0 : r.plain_gain);
+  }
+  const step = (hi - lo) > 80 ? 20 : 10;
+  lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
+  if (hi < 10) hi = 10;
+  // room for the value of the longest bar to the left, so that it does not run into the names of the sizes
+  const lowest = Math.min(...ROWS.map(r => Math.min(r.gain_lo, r.plain_gain === null ? 0 : r.plain_gain)));
+  while ((lowest - lo) / (hi - lo) * (W - left - right) < 64) lo -= step;
+  const x = v => left + (Math.min(v, hi) - lo) / (hi - lo) * (W - left - right);
+  if (cut) document.getElementById("cutnote").textContent = "A bar that would leave the plot is cut off at its edge, and its label gives the full value.";
+  let y = 8;
+  const fams = [...new Set(ROWS.map(r => r.fam))];
+  const place = [];
+  for (const f of fams) {
+    place.push({fam: f, y});
+    y += famH;
+    for (const r of ROWS) if (r.fam === f) { place.push({row: r, y}); y += rowH; }
+    y += 6;
+  }
+  const H = y + 26;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  for (let v = lo; v <= hi + 1e-9; v += step) {
+    el("line", {x1: x(v), x2: x(v), y1: 8, y2: H - 24, stroke: v === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1}, svg);
+    el("text", {x: x(v), y: H - 8, "text-anchor": "middle"}, svg, v === 0 ? "0%" : pct(v).replace(".0", ""));
+  }
+  for (const p of place) {
+    if (p.row === undefined) {
+      el("text", {x: 0, y: p.y + 18, class: "fam"}, svg, FAMILIES[p.fam][0]);
+      el("text", {x: 0, y: p.y + 33}, svg, FAMILIES[p.fam][1]);
+      continue;
+    }
+    const r = p.row, cy = p.y + rowH / 2;
+    el("text", {x: left - 12, y: cy + 4, "text-anchor": "end", class: "name"}, svg, r.label);
+    const x0 = x(0), x1 = x(r.gain), w = Math.max(1, Math.abs(x1 - x0)), pos = r.gain >= 0;
+    // rounded at the data end, square at the baseline
+    const rr = Math.min(4, w), top = cy - barH / 2, bot = cy + barH / 2;
+    const d = pos ? `M${x0},${top} H${x1 - rr} Q${x1},${top} ${x1},${top + rr} V${bot - rr} Q${x1},${bot} ${x1 - rr},${bot} H${x0} Z`
+                  : `M${x0},${top} H${x1 + rr} Q${x1},${top} ${x1},${top + rr} V${bot - rr} Q${x1},${bot} ${x1 + rr},${bot} H${x0} Z`;
+    el("path", {d, fill: pos ? "var(--faster)" : "var(--slower)"}, svg);
+    const off = r.gain > hi; // the bar is cut off: two gaps near its end say so, and the range is left out
+    if (off) {
+      for (const dx of [10, 16])
+        el("line", {x1: x1 - dx - 3, x2: x1 - dx + 3, y1: bot + 2, y2: top - 2, stroke: "var(--surface-1)", "stroke-width": 2.5}, svg);
+    } else {
+      el("line", {x1: x(r.gain_lo), x2: x(r.gain_hi), y1: cy, y2: cy, stroke: "var(--text-primary)", "stroke-width": 1.5}, svg);
+    }
+    const ring = r.plain_gain !== null && r.plain_gain <= hi;
+    if (ring)
+      el("circle", {cx: x(r.plain_gain), cy, r: 4, fill: "var(--surface-1)", stroke: "var(--text-secondary)", "stroke-width": 2}, svg);
+    const far = pos ? Math.max(x1, off ? 0 : x(r.gain_hi), ring ? x(r.plain_gain) + 4 : 0) + 6
+                    : Math.min(x1, x(r.gain_lo), ring ? x(r.plain_gain) - 4 : W) - 6;
+    el("text", {x: far, y: cy + 4, "text-anchor": pos ? "start" : "end", class: "val"}, svg, pct(r.gain));
+    const hit = el("rect", {x: 0, y: p.y, width: W, height: rowH, class: "hit", "aria-label": r.label + ": " + pct(r.gain)}, svg);
+    hover(hit, r.label + (r.layout === "nt" ? ", B is N x K" : ""), rowLines(r));
+  }
+})();
+
+// ---- figure 2: throughput on cubes
+(function () {
+  const svg = document.getElementById("lines");
+  const pts = ROWS.filter(r => r.fam === 0);
+  if (pts.length < 2) { svg.parentNode.style.display = "none"; return; }
+  const W = 880, H = 320, left = 52, right = 120, top = 14, bottom = 34;
+  const xs = pts.map(r => r.M), xmin = Math.min(...xs), xmax = Math.max(...xs);
+  let ymax = 0;
+  for (const r of pts) ymax = Math.max(ymax, r.ours_tflops, r.cublas_tflops);
+  const ystep = ymax > 1000 ? 250 : 100;
+  ymax = Math.ceil(ymax / ystep) * ystep;
+  const x = v => left + Math.log(v / xmin) / Math.log(xmax / xmin) * (W - left - right), y = v => H - bottom - v / ymax * (H - top - bottom);
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  for (let v = 0; v <= ymax; v += ystep) {
+    el("line", {x1: left, x2: W - right, y1: y(v), y2: y(v), stroke: v === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1}, svg);
+    el("text", {x: left - 8, y: y(v) + 4, "text-anchor": "end"}, svg, v.toLocaleString("en-US"));
+  }
+  // the names of the sizes, from the largest down. A name that would touch the one after it is left out
+  let free = Infinity;
+  for (const r of [...pts].reverse()) {
+    if (x(r.M) + 18 > free) continue;
+    el("text", {x: x(r.M), y: H - 12, "text-anchor": "middle"}, svg, String(r.M));
+    free = x(r.M) - 18;
+  }
+  const series = [["cuBLAS", "cublas_tflops", "var(--cublas)"], ["kernel 25", "ours_tflops", "var(--faster)"]];
+  const ends = [];
+  for (const [name, key, color] of series) {
+    el("path", {d: pts.map((r, i) => (i ? "L" : "M") + x(r.M) + "," + y(r[key])).join(" "), fill: "none", stroke: color, "stroke-width": 2,
+                "stroke-linejoin": "round", "stroke-linecap": "round"}, svg);
+    for (const r of pts) el("circle", {cx: x(r.M), cy: y(r[key]), r: 4, fill: color, stroke: "var(--surface-1)", "stroke-width": 2}, svg);
+    const last = pts[pts.length - 1];
+    ends.push({name, v: last[key], y: y(last[key])});
+  }
+  // the names at the ends of the lines, moved apart if they would touch
+  ends.sort((a, b) => a.y - b.y);
+  if (ends[1].y - ends[0].y < 16) { const mid = (ends[0].y + ends[1].y) / 2; ends[0].y = mid - 8; ends[1].y = mid + 8; }
+  for (const e of ends) el("text", {x: W - right + 10, y: e.y + 4, class: "name"}, svg, e.name + " " + Math.round(e.v).toLocaleString("en-US"));
+  const cross = el("line", {y1: top, y2: H - bottom, stroke: "var(--axis)", "stroke-width": 1, visibility: "hidden"}, svg);
+  const band = (W - left - right) / (pts.length - 1);
+  pts.forEach((r, i) => {
+    const x0 = i === 0 ? left - 10 : (x(pts[i - 1].M) + x(r.M)) / 2, x1 = i === pts.length - 1 ? W - right + 10 : (x(r.M) + x(pts[i + 1].M)) / 2;
+    const hit = el("rect", {x: x0, y: top, width: x1 - x0, height: H - top - bottom, fill: "transparent", "aria-label": r.label}, svg);
+    const lines = [["kernel 25", Math.round(r.ours_tflops).toLocaleString("en-US") + " TFLOPS"],
+                   ["cuBLAS", Math.round(r.cublas_tflops).toLocaleString("en-US") + " TFLOPS"], ["kernel 25 against cuBLAS", pct(r.gain)],
+                   ["SM clock, power", Math.round(r.clock) + " MHz, " + Math.round(r.watts) + " W"]];
+    hover(hit, r.label, lines);
+    const on = () => { cross.setAttribute("x1", x(r.M)); cross.setAttribute("x2", x(r.M)); cross.setAttribute("visibility", "visible"); };
+    const off = () => cross.setAttribute("visibility", "hidden");
+    hit.addEventListener("pointermove", on); hit.addEventListener("focus", on);
+    hit.addEventListener("pointerleave", off); hit.addEventListener("blur", off);
+  });
+  void band;
+})();
+
+// ---- the table and the tiles
+(function () {
+  const t = document.getElementById("table");
+  const head = ["Size, M x K x N", "cuBLAS µs", "kernel 25 µs", "against cuBLAS", "range over the rounds", "without probe µs", "kernel 22 µs", "clock MHz"];
+  const tr = document.createElement("tr");
+  for (const h of head) { const th = document.createElement("th"); th.textContent = h; tr.appendChild(th); }
+  t.appendChild(tr);
+  let fam = -1;
+  for (const r of ROWS) {
+    if (r.fam !== fam) {
+      fam = r.fam;
+      const f = document.createElement("tr");
+      f.className = "famrow";
+      const td = document.createElement("td");
+      td.colSpan = head.length;
+      td.textContent = FAMILIES[fam][0] + " (" + FAMILIES[fam][1] + ")";
+      f.appendChild(td);
+      t.appendChild(f);
+    }
+    const row = document.createElement("tr");
+    const cells = [r.label, us(r.cublas_us), us(r.ours_us), pct(r.gain), pct(r.gain_lo) + " to " + pct(r.gain_hi),
+                   r.plain_us === null ? "" : us(r.plain_us), r.k22_us === null ? "" : us(r.k22_us), Math.round(r.clock)];
+    for (const c of cells) { const td = document.createElement("td"); td.textContent = c; row.appendChild(td); }
+    t.appendChild(row);
+  }
+  const faster = ROWS.filter(r => r.gain > 0).length, big = ROWS.filter(r => r.fam === 0 && r.M === 4096)[0];
+  const grid = ROWS.filter(r => r.N % 8 === 0);
+  const best = grid.reduce((a, b) => (b.gain > a.gain ? b : a)), worst = ROWS.reduce((a, b) => (b.gain < a.gain ? b : a));
+  const tiles = [[faster + " of " + ROWS.length, "sizes where kernel 25 is faster than cuBLAS"]];
+  if (big) tiles.push([pct(big.gain), "at 4096 x 4096 x 4096"]);
+  tiles.push([pct(best.gain), "largest gain with N a multiple of 8, at " + best.label]);
+  tiles.push([pct(worst.gain), "largest loss, at " + worst.label]);
+  const box = document.getElementById("tiles");
+  for (const [v, l] of tiles) {
+    const d = document.createElement("div");
+    d.className = "tile";
+    const a = document.createElement("div"), b = document.createElement("div");
+    a.className = "v"; b.className = "l";
+    a.textContent = v; b.textContent = l;
+    d.appendChild(a); d.appendChild(b);
+    box.appendChild(d);
+  }
+  document.getElementById("lede").textContent = NOTE.lede;
+  document.getElementById("foot").textContent = NOTE.foot;
+})();
+</script>
+</body>
+</html>

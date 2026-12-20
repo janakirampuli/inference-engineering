@@ -1,0 +1,222 @@
+NVIDIA B200, 1000.00 W, 30.16
+device: NVIDIA B200, 148 SMs
+
+== part 1: TMA stores of 128 KB from one block. Cycles from the first store, medians of 8 launches
+boxes                                      | 1 block:                   | 148 blks:                  
+rows x cols, bytes, who issues        kind |   issued     read     in C |   issued     read     in C
+ 32 x  32,   4096 B x 32, 8 warps    store |     3425     4483     4489 |     3496     4554     4560
+ 32 x  32,   4096 B x 32, 1 thread   store |     5793     5913     5919 |     5822     5942     5948
+ 64 x  32,   8192 B x 16, 8 warps    store |     2390     4477     4484 |     2457     4533     4540
+128 x  32,  16384 B x  8, 8 warps    store |      340     4469     4476 |      366     4522     4529
+128 x  32,  16384 B x  8, 1 thread   store |     1846     4440     4446 |     1892     4501     4507
+ 32 x  64,   8192 B x 16, 8 warps    store |     2390     4477     4484 |     2457     4533     4540
+ 32 x 128,  16384 B x  8, 8 warps    store |      340     4469     4476 |      366     4538     4545
+ 64 x 128,  32768 B x  4, 8 warps    store |      312     4440     4446 |      338     4520     4526
+128 x 128,  65536 B x  2, 8 warps    store |      308     4434     4440 |      338     4522     4528
+128 x 256, 131072 B x  1, 8 warps    store |      306     4433     4439 |      335     4754     4760
+  8 x 128,   4096 B x 32, 8 warps    store |     3425     4483     4489 |     3526     4642     4648
+  4 x 256,   4096 B x 32, 8 warps    store |     3425     4483     4489 |     3586     4737     4743
+ 32 x  32,   4096 B x 32, 8 warps      add |     4163     5489     5495 |     4235     5561     5567
+128 x  32,  16384 B x  8, 8 warps      add |      334     5473     5479 |      362     5537     5543
+ 32 x 128,  16384 B x  8, 8 warps      add |      334     5473     5479 |      362     5660     5666
+128 x 256, 131072 B x  1, 8 warps      add |      295     5443     5449 |      329     6025     6031
+
+== part 2: cycles of the steps around a flag, lane 0 of 8 warps, medians
+blocks, stores before    16 loads      fence        issue  fence after    wait done fence+release
+   1 blocks, 0 stores       4445        628           81          143            9          409
+   1 blocks, 1 stores       4818        622          220          707          418         1389
+   1 blocks, 4 stores       4803        626         2708         1054          718         1684
+   8 blocks, 0 stores       4522        625           82          143            9          409
+   8 blocks, 1 stores       4928        625          222          727          423         1336
+   8 blocks, 4 stores       4831        620         2701         1127          631         1405
+ 148 blocks, 0 stores       7574        503           42          141            8          409
+ 148 blocks, 1 stores       7537        405          182          758          390         1475
+ 148 blocks, 4 stores       7486        408         2742         1430          366         1668
+
+== part 3: a kernel that does next to nothing. us from launch to launch in a row of 20000, and on the timer of the device
+kernel                                                       period     host | runs ns  gap ns |    copy barrier    tmem
+no clusters  , 148 blocks,  64 threads,      0 B,             3.305    3.305 |     192    3264 |       1     146      11
+no clusters  , 148 blocks, 320 threads,      0 B,             3.312    3.312 |     224    3072 |       1     146      12
+no clusters  , 148 blocks, 320 threads, 230400 B,             3.322    3.322 |     224    3200 |       1     146      12
+no clusters  , 148 blocks, 320 threads, 230400 B, copy        3.364    3.364 |     192    3008 |       1     146      12
+no clusters  , 148 blocks, 320 threads, 230400 B, copy barrier     3.387    3.387 |     224    3008 |       1     164      14
+no clusters  , 148 blocks, 320 threads, 230400 B, copy barrier tmem    3.324    3.324 |     480    2752 |       1     164     536
+no clusters  ,   2 blocks, 320 threads, 230400 B, copy barrier tmem    3.328    3.327 |     416    2976 |       1     140     536
+no clusters  ,  64 blocks, 320 threads, 230400 B, copy barrier tmem    3.347    3.347 |     480    2912 |       1     149     536
+clusters of 2, 148 blocks,  64 threads,      0 B,             3.366    3.366 |     256    2720 |       1      84      20
+clusters of 2, 148 blocks, 320 threads,      0 B,             3.352    3.352 |     256    2944 |       1      72      23
+clusters of 2, 148 blocks, 320 threads, 230400 B,             3.364    3.364 |     256    3200 |       1      72      23
+clusters of 2, 148 blocks, 320 threads, 230400 B, copy        3.346    3.346 |     256    2912 |       1      72      23
+clusters of 2, 148 blocks, 320 threads, 230400 B, copy barrier     3.378    3.378 |     448    3040 |       1     433      23
+clusters of 2, 148 blocks, 320 threads, 230400 B, copy barrier tmem    3.339    3.339 |     864    2400 |       1     433     882
+clusters of 2,   2 blocks, 320 threads, 230400 B, copy barrier tmem    3.385    3.385 |     736    2432 |       1     416     883
+clusters of 2,  64 blocks, 320 threads, 230400 B, copy barrier tmem    3.369    3.369 |     832    2720 |       1     429     787
+probe finished
+exit 0 (probe)
+== where the cycles go
+plan 2048x512x2048 k26: tiles 8 x 8, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 64 of 74 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 32 MB, stores 16 MB, most items 1, stagger 146 pause 342
+trace 2048x512x2048 k26: 9.637 us per launch in a row of 2000, 128 blocks
+trace stores mark 14: cycles min     668  median     769  max     878  (768 values)
+trace stores mark 15: cycles min     824  median     932  max    1040  (768 values)
+trace stores mark  0: cycles min    1344  median    2021  max    2351  (768 values)
+trace stores mark 16: cycles min    1773  median    2533  max    2987  (768 values)
+trace stores mark  1: cycles min    1428  median    2105  max    2434  (768 values)
+trace stores mark 17: cycles min    1931  median    2608  max    2941  (768 values)
+trace stores mark  3: cycles min    2522  median    3376  max    3947  (384 values)
+trace stores mark  2: cycles min    4100  median    5005  max    5583  (768 values)
+trace stores mark  4: cycles min    6330  median    7184  max    7759  (384 values)
+trace stores mark  5: cycles min    6954  median    7811  max    8380  (768 values)
+trace stores mark 18: cycles min    7033  median    7890  max    8463  (768 values)
+trace stores mark  6: cycles min    7172  median    8029  max    8598  (768 values)
+trace stores mark 23: cycles min    7719  median    8576  max    9157  (768 values)
+trace stores mark 20: cycles min    7998  median    8862  max    9507  (768 values)
+trace stores mark 21: cycles min    8693  median    9610  max   10419  (768 values)
+trace stores mark 22: cycles min    9583  median   10520  max   11508  (768 values)
+trace stores mark  7: cycles min   10591  median   11581  max   12581  (768 values)
+trace stores mark  8: cycles min   11581  median   12570  max   13572  (768 values)
+trace stores mark  9: cycles min   11670  median   12658  max   13663  (768 values)
+trace stores mark 11: cycles min   12442  median   13314  max   13916  (768 values)
+trace launch 0: runs 7680 ns
+trace launch 1: runs 7744 ns, starts 1856 ns after the launch before it ended
+trace launch 2: runs 7712 ns, starts 1824 ns after the launch before it ended
+trace launch 3: runs 7744 ns, starts 1920 ns after the launch before it ended
+trace launch 4: runs 7744 ns, starts 1888 ns after the launch before it ended
+trace launch 5: runs 7776 ns, starts 1920 ns after the launch before it ended
+trace launch 6: runs 7776 ns, starts 1760 ns after the launch before it ended
+trace launch 7: runs 7808 ns, starts 1792 ns after the launch before it ended
+plan 256x4096x256 k26: tiles 1 x 1, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 8 of 74 clusters, busiest 9.0 steps (mean 8.0), 1 cut tiles in 8 pieces, 0% of the steps shared, copies 4 MB, stores 2 MB, most items 1, stagger 320 pause 1300
+trace 256x4096x256 k26: 12.708 us per launch in a row of 2000, 16 blocks
+trace stores mark 14: cycles min     676  median     704  max     716  (12 values)
+trace stores mark 15: cycles min     835  median     862  max     880  (12 values)
+trace stores mark  0: cycles min    1352  median    2085  max    2170  (12 values)
+trace stores mark 16: cycles min    1785  median    2544  max    2821  (12 values)
+trace stores mark  1: cycles min    1436  median    2169  max    2253  (12 values)
+trace stores mark 17: cycles min    1938  median    2669  max    2761  (12 values)
+trace stores mark  3: cycles min    2686  median    3268  max    3481  (6 values)
+trace stores mark  2: cycles min    2785  median    3516  max    3608  (12 values)
+trace stores mark  4: cycles min    4589  median    5172  max    5384  (6 values)
+trace stores mark  5: cycles min    5072  median    5660  max    5873  (12 values)
+trace stores mark 18: cycles min    5151  median    5739  max    5952  (12 values)
+trace stores mark  6: cycles min    5290  median    5878  max    6091  (12 values)
+trace stores mark 23: cycles min    5837  median    6425  max    6638  (12 values)
+trace stores mark 20: cycles min    6116  median    6704  max    6917  (12 values)
+trace stores mark 21: cycles min    6816  median    7404  max    7906  (12 values)
+trace stores mark 22: cycles min    7676  median    8304  max    8952  (12 values)
+trace stores mark  7: cycles min    8748  median    9387  max   10022  (12 values)
+trace stores mark 10: cycles min   11447  median   12174  max   12331  (12 values)
+trace stores mark  8: cycles min   11612  median   12338  max   12498  (12 values)
+trace stores mark  9: cycles min   11711  median   12429  max   12597  (12 values)
+trace stores mark 11: cycles min   12022  median   12725  max   12911  (12 values)
+trace adds   mark 14: cycles min     705  median     799  max     845  (84 values)
+trace adds   mark 15: cycles min     861  median     966  max    1010  (84 values)
+trace adds   mark  0: cycles min    1422  median    2160  max    2324  (84 values)
+trace adds   mark 16: cycles min    1863  median    2637  max    2976  (84 values)
+trace adds   mark  1: cycles min    1506  median    2247  max    2467  (84 values)
+trace adds   mark 17: cycles min    2014  median    2751  max    2979  (84 values)
+trace adds   mark  3: cycles min    2758  median    3492  max    3639  (42 values)
+trace adds   mark  2: cycles min    4441  median    5265  max    5841  (84 values)
+trace adds   mark  4: cycles min    6640  median    7453  max    7892  (42 values)
+trace adds   mark  5: cycles min    7262  median    8060  max    8566  (84 values)
+trace adds   mark 18: cycles min    7341  median    8139  max    8649  (84 values)
+trace adds   mark 19: cycles min   11900  median   12732  max   13475  (84 values)
+trace adds   mark  6: cycles min   13023  median   13887  max   14628  (84 values)
+trace adds   mark 23: cycles min   13488  median   14410  max   15163  (84 values)
+trace adds   mark 20: cycles min   13731  median   14672  max   15405  (84 values)
+trace adds   mark 21: cycles min   14392  median   15378  max   16376  (84 values)
+trace adds   mark 22: cycles min   15273  median   16671  max   17782  (84 values)
+trace adds   mark  7: cycles min   16616  median   17996  max   19101  (84 values)
+trace adds   mark  8: cycles min   17873  median   19225  max   20109  (84 values)
+trace adds   mark  9: cycles min   17961  median   19313  max   20200  (84 values)
+trace adds   mark 11: cycles min   19173  median   20030  max   20795  (84 values)
+trace launch 0: runs 10496 ns
+trace launch 1: runs 10560 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 10816 ns, starts 1856 ns after the launch before it ended
+trace launch 3: runs 11008 ns, starts 1824 ns after the launch before it ended
+trace launch 4: runs 10592 ns, starts 1792 ns after the launch before it ended
+trace launch 5: runs 10592 ns, starts 1824 ns after the launch before it ended
+trace launch 6: runs 10816 ns, starts 1824 ns after the launch before it ended
+trace launch 7: runs 10816 ns, starts 1856 ns after the launch before it ended
+plan 1024x4096x1024 k26: tiles 4 x 4, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 64 of 74 clusters, busiest 20.0 steps (mean 16.0), 16 cut tiles in 64 pieces, 0% of the steps shared, copies 64 MB, stores 16 MB, most items 1, stagger 320 pause 1300
+trace 1024x4096x1024 k26: 14.522 us per launch in a row of 2000, 128 blocks
+trace stores mark 14: cycles min     676  median     768  max     879  (192 values)
+trace stores mark 15: cycles min     834  median     931  max    1055  (192 values)
+trace stores mark  0: cycles min    1366  median    2063  max    2372  (192 values)
+trace stores mark 16: cycles min    1805  median    2552  max    3017  (192 values)
+trace stores mark  1: cycles min    1450  median    2147  max    2455  (192 values)
+trace stores mark 17: cycles min    1952  median    2650  max    2962  (192 values)
+trace stores mark  3: cycles min    2572  median    3416  max    4141  (96 values)
+trace stores mark  2: cycles min    2799  median    3497  max    3809  (192 values)
+trace stores mark  4: cycles min    4476  median    5331  max    6044  (96 values)
+trace stores mark  5: cycles min    4956  median    5817  max    6533  (192 values)
+trace stores mark 18: cycles min    5035  median    5896  max    6612  (192 values)
+trace stores mark  6: cycles min    5174  median    6036  max    6751  (192 values)
+trace stores mark 23: cycles min    5721  median    6584  max    7298  (192 values)
+trace stores mark 20: cycles min    6000  median    6863  max    7611  (192 values)
+trace stores mark 21: cycles min    6695  median    7597  max    8524  (192 values)
+trace stores mark 22: cycles min    7603  median    8582  max    9568  (192 values)
+trace stores mark  7: cycles min    8632  median    9612  max   10642  (192 values)
+trace stores mark 10: cycles min   11399  median   12275  max   13057  (192 values)
+trace stores mark  8: cycles min   11566  median   12440  max   13224  (192 values)
+trace stores mark  9: cycles min   11665  median   12534  max   13323  (192 values)
+trace stores mark 11: cycles min   11975  median   12840  max   13629  (192 values)
+trace adds   mark 14: cycles min     679  median     783  max     878  (576 values)
+trace adds   mark 15: cycles min     835  median     945  max    1038  (576 values)
+trace adds   mark  0: cycles min    1381  median    2090  max    2389  (576 values)
+trace adds   mark 16: cycles min    1811  median    2563  max    3036  (576 values)
+trace adds   mark  1: cycles min    1465  median    2181  max    2472  (576 values)
+trace adds   mark 17: cycles min    1967  median    2687  max    2985  (576 values)
+trace adds   mark  3: cycles min    2579  median    3432  max    4154  (288 values)
+trace adds   mark  2: cycles min   10299  median   11204  max   11918  (576 values)
+trace adds   mark  4: cycles min   12130  median   12991  max   13693  (288 values)
+trace adds   mark  5: cycles min   13163  median   14038  max   14762  (576 values)
+trace adds   mark 18: cycles min   13240  median   14116  max   14843  (576 values)
+trace adds   mark 19: cycles min   13864  median   14692  max   15428  (576 values)
+trace adds   mark  6: cycles min   14816  median   15690  max   16781  (576 values)
+trace adds   mark 23: cycles min   15299  median   16222  max   17304  (576 values)
+trace adds   mark 20: cycles min   15541  median   16589  max   17561  (576 values)
+trace adds   mark 21: cycles min   16210  median   17478  max   18774  (576 values)
+trace adds   mark 22: cycles min   17014  median   18790  max   20093  (576 values)
+trace adds   mark  7: cycles min   18357  median   20119  max   21380  (576 values)
+trace adds   mark  8: cycles min   19614  median   21281  max   22312  (576 values)
+trace adds   mark  9: cycles min   19702  median   21372  max   22403  (576 values)
+trace adds   mark 11: cycles min   20992  median   21882  max   22656  (576 values)
+trace launch 0: runs 12576 ns
+trace launch 1: runs 12608 ns, starts 1888 ns after the launch before it ended
+trace launch 2: runs 12576 ns, starts 1888 ns after the launch before it ended
+trace launch 3: runs 12608 ns, starts 1920 ns after the launch before it ended
+trace launch 4: runs 12576 ns, starts 1888 ns after the launch before it ended
+trace launch 5: runs 12576 ns, starts 1888 ns after the launch before it ended
+trace launch 6: runs 12640 ns, starts 1888 ns after the launch before it ended
+trace launch 7: runs 12608 ns, starts 1888 ns after the launch before it ended
+plan 128x2048x7168 k26: tiles 1 x 28, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 28 of 74 clusters, busiest 32.0 steps (mean 32.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 56 MB, stores 4 MB, most items 1, stagger 320 pause 1300
+trace 128x2048x7168 k26: 15.845 us per launch in a row of 2000, 56 blocks
+trace stores mark 14: cycles min     649  median     749  max     809  (336 values)
+trace stores mark 15: cycles min     806  median     914  max     985  (336 values)
+trace stores mark  0: cycles min    1352  median    1887  max    2259  (336 values)
+trace stores mark 16: cycles min    1783  median    2496  max    2844  (336 values)
+trace stores mark  1: cycles min    1437  median    1977  max    2343  (336 values)
+trace stores mark 17: cycles min    1869  median    2415  max    2784  (336 values)
+trace stores mark  3: cycles min    2534  median    3062  max    3479  (168 values)
+trace stores mark  2: cycles min   16361  median   16914  max   17342  (336 values)
+trace stores mark  4: cycles min   17800  median   18351  max   18736  (168 values)
+trace stores mark  5: cycles min   19292  median   19818  max   20241  (336 values)
+trace stores mark 18: cycles min   19348  median   19896  max   20322  (336 values)
+trace stores mark  6: cycles min   19520  median   20048  max   20465  (168 values)
+trace stores mark 23: cycles min   20076  median   20604  max   21021  (168 values)
+trace stores mark 20: cycles min   20385  median   21092  max   21519  (168 values)
+trace stores mark 21: cycles min   21127  median   21875  max   22305  (168 values)
+trace stores mark 22: cycles min   21962  median   22898  max   23339  (168 values)
+trace stores mark  7: cycles min   22990  median   23979  max   24414  (168 values)
+trace stores mark  8: cycles min   19567  median   23976  max   25405  (336 values)
+trace stores mark  9: cycles min   19659  median   24063  max   25494  (336 values)
+trace stores mark 11: cycles min   19904  median   24793  max   25742  (336 values)
+trace launch 0: runs 13920 ns
+trace launch 1: runs 13952 ns, starts 1856 ns after the launch before it ended
+trace launch 2: runs 14048 ns, starts 1728 ns after the launch before it ended
+trace launch 3: runs 14016 ns, starts 1792 ns after the launch before it ended
+trace launch 4: runs 14016 ns, starts 1856 ns after the launch before it ended
+trace launch 5: runs 14048 ns, starts 1856 ns after the launch before it ended
+trace launch 6: runs 14080 ns, starts 1824 ns after the launch before it ended
+trace launch 7: runs 14176 ns, starts 1760 ns after the launch before it ended
+probe run finished
+[mrun] exit 0 after 6.6 s

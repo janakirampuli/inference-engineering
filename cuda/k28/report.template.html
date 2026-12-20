@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kernel 28 on the B200 | Janaki Ram Puli</title>
+<style>
+:root{--paper:#fcfbf7;--ink:#202925;--sub:#58625e;--rule:#dcded7;--soft:#f2f2eb;--green:#08654d;--mint:#e6f3ea;--red:#aa402d;--stripe:#f7f6ef;--blue:#34559a;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{max-width:1060px;width:91%;margin:auto}
+header,nav,.row,.switch,.controls,.legend,.bartext{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.row,header,footer{justify-content:space-between}
+header{min-height:72px;border-bottom:1px solid var(--rule);font-size:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650}
+nav{gap:24px}
+a{color:var(--green);text-underline-offset:3px}
+nav a{color:var(--sub);text-decoration:none}
+nav a:hover{text-decoration:underline}
+button,select{font:inherit;font-size:14px;color:inherit;cursor:pointer;border:1px solid #cdd1c9;border-radius:7px;background:var(--paper);padding:7px 12px;max-width:100%}
+button:hover,select:hover{background:var(--soft)}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+button svg{vertical-align:-3px;margin-right:5px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;line-height:1.12}
+h1{font-size:clamp(40px,6.8vw,76px);margin:12px 0 18px}
+h2{font-size:clamp(30px,4.3vw,45px);margin:9px 0 15px}
+h3{font-size:26px;margin-bottom:12px}
+p{max-width:73ch;margin-bottom:.9em}
+.intro{padding:50px 0 24px}
+.kicker,.num,th{font:600 11px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.kicker,.num{color:var(--green)}
+.deck{font:clamp(19px,2.1vw,24px)/1.48 var(--serif);max-width:78ch}
+strong{font-weight:620}
+.hero{padding:26px 28px 22px;background:#fff;border:1px solid var(--rule);border-radius:14px}
+.hero h3{margin:0}
+.switch{gap:2px;background:var(--soft);border-radius:8px;padding:3px}
+.switch button{border:0;background:transparent;color:var(--sub);padding:6px 12px;font-weight:500}
+.switch button[aria-pressed=true]{color:white;background:var(--green);box-shadow:0 1px 3px #14281817}
+.heroGrid{display:grid;grid-template-columns:minmax(220px,27%) 1fr;gap:30px;align-items:center;margin-top:26px}
+.stat{border-right:1px solid var(--rule);padding-right:20px}
+.stat select{padding:4px 6px;font-size:13px}
+.big{font:clamp(44px,6.2vw,68px)/1.2 var(--serif);letter-spacing:-.05em;margin:4px 0 0}
+small,.note,figcaption{display:block;color:var(--sub);font-size:13px;line-height:1.55}
+#focusNumbers{margin-top:16px;font-size:15px}
+#focusNumbers b{font:600 17px/1.65 var(--mono)}
+.pos{color:var(--green)}
+.neg{color:var(--red)}
+.slate{color:var(--sub)}
+#roundChart{min-width:0}
+.rline{display:grid;grid-template-columns:104px 1fr 74px;gap:12px;align-items:center;font-size:14px}
+.rline>span:last-child{text-align:right;white-space:nowrap;font:13px var(--mono)}
+#ourLabel,#theirLabel{text-transform:none}
+.rline svg{display:block;width:100%;height:40px;overflow:visible}
+.rline.active{font-weight:650;color:var(--green)}
+.rline.ref{font-weight:600;color:var(--blue)}
+.rline .axis{position:relative;height:23px}
+.axis span{position:absolute;transform:translateX(-50%);font:11px var(--mono);top:4px;color:var(--sub)}
+.legend{color:var(--sub);font-size:12px;gap:15px;padding:8px 0 0;justify-content:center}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#9ca6a4;margin-right:5px}
+.legend i.med{width:3px;height:12px;border-radius:0;vertical-align:-2px;background:var(--ink)}
+.cap{font-size:13px;color:var(--sub);margin:12px 2px 0;max-width:86ch}
+section{padding:49px 0;border-bottom:1px solid var(--rule);scroll-margin-top:5px}
+#cube{padding-top:0}
+figure{margin-top:20px}
+.controls{margin-top:26px;gap:16px;align-items:end}
+.controls label{display:flex;flex-direction:column;gap:5px;color:var(--sub);font-size:13px}
+.controls select{color:var(--ink);min-height:39px}
+.controls button{margin-left:auto;min-height:39px}
+#summary{margin:15px 0 3px;font-weight:550}
+#basis{margin:0 0 16px;max-width:90ch}
+table{width:100%;border-collapse:collapse;text-align:right;font:13px/1.48 var(--mono)}
+th{text-align:right;padding:12px 9px;background:var(--soft);letter-spacing:.035em;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td{border-bottom:1px solid var(--rule);padding:8px 9px}
+td:first-child{white-space:nowrap}
+td small{display:inline;font-size:11px}
+td.gauge{width:28%}
+.track{position:relative;height:10px;background:var(--soft);border-radius:2px}
+.track:after{content:"";position:absolute;height:18px;width:1px;left:50%;top:-4px;background:#959f99}
+.track span{position:absolute;height:100%;border-radius:2px;background:var(--green)}
+.track .loss{background:#cc7159}
+#shapeTable tbody tr:hover{background:var(--stripe)}
+#shapeTable tr.chosen{background:var(--mint)}
+td button{display:block;font:inherit;border:0;padding:2px;background:none;white-space:nowrap}
+td button:hover{text-decoration:underline;background:none}
+td button:before{content:"+";display:inline-block;width:17px;color:var(--green)}
+td button[aria-expanded=true]:before{content:"−"}
+.info{padding:17px 20px;background:var(--stripe);text-align:left;white-space:normal!important;font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.info p{margin:0 0 8px;max-width:none}
+.info strong{display:inline-block}
+.scale{display:flex;justify-content:space-between}
+.scroller{overflow-x:auto}
+#resultNote{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:42px;row-gap:18px;margin:22px 0 0}
+.tilepanel{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:var(--soft);padding:25px;border-radius:12px;margin:25px 0}
+#cells{display:grid;grid-template-columns:repeat(19,1fr);gap:4px}
+#cells i{aspect-ratio:1;border-radius:2px;background:#d5d9ce}
+#cells i.busy{background:var(--green)}
+#cells i.extra{background:#b55d35}
+#cells i.final{background:var(--blue)}
+#tilecaption{font:12px/1.55 var(--mono);margin-top:12px}
+#tileAnswer{margin:10px 0 0;font-size:15px}
+#tileAnswer strong{font:26px/1.5 var(--serif)}
+ol,ul{padding-left:20px}
+li{margin-bottom:9px}
+code{font-size:.9em;color:var(--green);overflow-wrap:anywhere}
+details{padding:14px 0;border-top:1px solid var(--rule)}
+summary{font-weight:600;cursor:pointer}
+details[open] summary{margin-bottom:13px}
+footer{display:flex;gap:10px;flex-wrap:wrap;padding:25px 0 44px;font-size:13px;color:var(--sub)}
+#sources{line-height:1.65}
+@media(max-width:860px){
+ .heroGrid{grid-template-columns:1fr;gap:12px}
+ .stat{border-right:0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr auto;align-items:center;gap:1px 10px;padding:0 0 14px}
+ .stat label{grid-column:1/-1}
+ #focusNumbers{margin:0;grid-row:2/4;grid-column:2}
+ .two,.tilepanel{grid-template-columns:1fr;gap:18px}
+ #cells{max-width:460px}
+ nav{gap:12px}
+ .optional{display:none}
+ td.gauge{width:24%}
+}
+@media(max-width:640px){
+ header{padding:12px 0}
+ nav{width:100%;order:3;justify-content:space-between;font-size:13px}
+ .intro{padding:34px 0 12px}
+ section{padding:36px 0}
+ .hero,.tilepanel{padding:15px}
+ .rline{grid-template-columns:81px 1fr 60px;gap:7px;font-size:12px}
+ .rline>span:last-child{font-size:11px}
+ .hero h3{font-size:23px}
+ .heroGrid{margin-top:14px}
+ #focusNumbers,#focusNumbers b{font-size:13px}
+ .controls{gap:10px;display:grid;grid-template-columns:1fr 1fr}
+ .controls label{min-width:0}
+ .controls button{margin:0;grid-column:1/-1}
+ .controls select{padding:7px 4px;font-size:13px;width:100%}
+ .hideSmall{display:none}
+ th,td{padding:10px 4px;font-size:11px}
+ td.gauge{width:28%}
+ .scale{font-size:9px}
+ .track{height:9px}
+ .info{padding:12px}
+ #cells{gap:3px}
+}
+@media(max-width:400px){
+ .rline{grid-template-columns:72px 1fr 55px}
+ .scale span:nth-child(2){display:none}
+ td button{letter-spacing:-.4px}
+ .stat{display:block}
+ #focusNumbers{margin-top:8px}
+ #focusNumbers br{display:none}
+}
+@media print{
+ body{font-size:11pt;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ main,header,footer{max-width:none;width:auto}
+ nav,header button,#save,footer a{display:none}
+ .hero,figure,.tilepanel,tr,details{break-inside:avoid}
+ section{padding:20px 0}
+ .scroller{overflow:visible}
+ h1{font-size:32pt}
+ h2{font-size:22pt}
+ h2,h3{break-after:avoid}
+ th,td{font-size:9pt;padding:5px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#08654d" d="M0 0h7v7H0zm9 0h7v7H9zM0 9h7v7H0zm9 0h7v7H9zm9 0h6v7h-6zm-9 9h7v6H9zm9 0h6v6h-6z"/></svg>Janaki Ram Puli</div>
+ <nav aria-label="Report"><a href="#cube">4096³</a><a href="#sizes">All sizes</a><a href="#tiles">Tile choices</a><a href="#method">Method</a></nav>
+ <button onclick="window.print()"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 7V2h10v5M5 14H2V7h16v7h-3M5 11h10v7H5z"/></svg>Print</button>
+</header>
+<main>
+ <div class="intro">
+  <div class="kicker">16 Dec 2026 &nbsp; / &nbsp; BF16 inputs, FP32 output</div>
+  <h1>Kernel 28 on the B200</h1>
+  <p class="deck">At 4096³, kernel 28 kept kernel 27’s schedule and beat tuned cuBLASLt by 3.94% and DeepGEMM by 4.58% with the cache flushed. The new kernels improved 17 smaller products, where cuBLAS still led.</p>
+ </div>
+ <section id="cube" aria-labelledby="cubeTitle">
+  <div class="hero">
+   <div class="row">
+    <h3 id="cubeTitle">4096³ across 15 rounds</h3>
+    <div class="switch" role="group" aria-label="4096 cubed cache">
+      <button data-mode="flushed" aria-pressed="true">Flushed</button>
+      <button data-mode="warm" aria-pressed="false">Warm</button>
+    </div>
+   </div>
+   <div class="heroGrid">
+    <div class="stat">
+      <label>Kernel 28 vs <select id="vs" aria-label="4096 cubed baseline"><option value="lt">cuBLASLt</option><option value="blas">GemmEx</option><option value="dg">DeepGEMM</option><option value="k27">Kernel 27</option></select></label>
+      <div class="big" id="lead" aria-live="polite"></div>
+      <small id="wins"></small>
+      <div id="focusNumbers"></div>
+    </div>
+    <figure style="margin:0;min-width:0">
+     <div id="roundChart"></div>
+     <figcaption class="legend"><span><i></i>One round</span><span><i class="med"></i>Median</span><span>Time in µs, lower is faster</span></figcaption>
+    </figure>
+   </div>
+  </div>
+  <p class="cap">K28 calls K27 directly at 4096³. Their measured throughput differed by just 0.14% with a flush and 0.24% without one. The gains above use the median of the 15 paired time ratios.</p>
+ </section>
+
+ <section id="sizes">
+  <div class="num">01 / Benchmarks</div>
+  <h2>Where the new kernels helped</h2>
+  <p>Of the 19 shapes in the K28 run, 17 used a new kernel. All 17 beat K27 in both cache states. The median throughput gain was 7.80% with a flush and 11.04% without one.</p>
+  <p>For the wider comparison, choose K27 or K26. Each covers 64 shapes, including cubes, linear layers and the 4096 × K × 4096 sweep. Each version shows only the methods measured together in its own run.</p>
+  <div class="controls">
+   <label>Benchmark<select id="version"><option value="28">K28, 19 shapes</option><option value="27">K27, 64 shapes</option><option value="26">K26, 64 shapes</option><option value="25">K25, 66 shapes</option></select></label>
+   <label>Timing<select id="cache"></select></label>
+   <label>Shape family<select id="family"></select></label>
+   <label>Compare with<select id="baseline"></select></label>
+   <button id="save">Save CSV ↓</button>
+  </div>
+  <p id="summary" aria-live="polite"></p>
+  <small id="basis"></small>
+  <div class="scroller">
+   <table id="shapeTable" aria-label="Results for the selected shapes">
+    <thead><tr><th>M × K × N</th><th class="optional">B</th><th class="hideSmall" id="ourLabel"></th><th class="hideSmall" id="theirLabel"></th><th class="optional">TFLOPS</th><th><div class="scale" id="scale"></div></th><th>Gain</th></tr></thead>
+    <tbody id="bodyRows"></tbody>
+   </table>
+  </div>
+  <small id="resultNote">Select a shape to see timings and round counts. Green bars extend right for higher throughput. Red bars extend left for lower throughput. Positive and negative bars use the same scale.</small>
+ </section>
+
+ <section id="tiles">
+  <div class="num">02 / How it works</div>
+  <h2>Fitting the output in one wave</h2>
+  <p>Each block computes 128 rows of the output. A B200 has 148 streaming multiprocessors (SMs). With one block per SM, the grid can run in a single wave if it needs at most 148 blocks. A narrower tile can give more SMs work until it crosses that limit.</p>
+  <div class="tilepanel">
+   <div>
+    <label class="note" for="example">Matrix product</label>
+    <select id="example"><option value="0">512³, NN</option><option value="1">128 × 1536 × 24576, NT</option><option value="2">128 × 512 × 32768, NT</option></select>
+    <div class="note" style="margin:16px 0 6px">Columns per tile</div>
+    <div class="row" id="widths" role="group" aria-label="Tile width" style="justify-content:start;gap:5px"></div>
+    <p id="tileAnswer" aria-live="polite"></p>
+   </div>
+   <figure style="margin:0"><div id="cells" aria-hidden="true"></div><figcaption id="tilecaption"></figcaption></figure>
+  </div>
+  <div class="two">
+   <div><h3>Short products</h3><p>At 512³, 16 columns give 128 blocks. Each block loads just the 16 columns of B it needs. Its eight steps along K fit in separate shared memory slots, so it never waits to reuse a slot.</p><p>At 128³ and 256³, each lane can write 32 bytes directly to the output. Larger tiles still use the Tensor Memory Accelerator (TMA) to store results.</p></div>
+   <div><h3>Wide linear layers</h3><p>For 128 × 1536 × 24576, K28 uses 192 columns. A fifth input stage fits in 200 KiB. In the tuning run, this cut time from 17.10 to 16.65 µs with the cache flushed.</p><p>With 32,768 output columns, the same width would need 171 blocks. A width of 224 brings the grid down to 147 blocks and leaves room for four stages.</p></div>
+  </div>
+ </section>
+
+ <section>
+  <div class="num">03 / Experiments</div>
+  <h2>Why 4096³ kept its schedule</h2>
+  <p>Two SMs work on a 256 × 256 tile. When two tiles share A, they can read the same input once. Starting one tile later lets the first tile finish and release its tensor memory while the second keeps computing. The <a href="https://arxiv.org/html/2611.32440v1">Joule paper</a> describes a similar rotation.</p>
+  <div class="two">
+   <div><h3>Moving the queues</h3><p>Sorting work by the first panels of B reduced the CPU model's count of distinct input requests by 9.2%. The model assumed adjacent queues ran together. <a href="https://arxiv.org/html/2608.22602v1">Measurements on Blackwell</a> show why actual placement within the GPU matters.</p>
+   <p>On the B200 the new order gained 0.14% with the cache flushed. It lost all nine sustained rounds. The median rose from 92.78 to 93.16 µs, with both versions drawing about 994 W at the end of a sample.</p></div>
+   <div><h3>Splitting more tiles</h3><p>There are 16,384 steps to divide among 74 SM pairs. The busiest pair needs at least 222. The current schedule needs 224. Even perfect balance saves only two steps on that pair.</p>
+   <p>A CPU test of a <a href="https://arxiv.org/html/2301.03598v1">Stream-K hybrid</a> reached 222 steps. It would write 72 extra partial results instead of 34, adding 9.5 MiB of FP32 writes. We skipped that GPU run.</p></div>
+  </div>
+  <details><summary>Why saving one step would at least double the extra partial results</summary>
+   <p>Keep 256 × 256 tiles fixed and split only along K. Join any SM pairs that work on the same tile. Each connected group finishes a whole number of tiles.</p>
+   <p>If every pair does fewer than 224 steps, a group of p pairs must finish fewer than 3.5p tiles. Its shortfall must be at least half a tile. Across all 74 pairs the total shortfall is only 74 × 3.5 − 256 = 3 tiles. That leaves at most six groups.</p>
+   <p>Connecting 74 pairs into six groups takes at least 68 joins. A tile shared by r pairs can supply at most r − 1 joins and costs r − 1 extra partial results. The bound is therefore 68, compared with 34 in the current plan.</p>
+  </details>
+  <details><summary>What happened when we changed DeepGEMM</summary>
+   <p>We built local variants of <a href="https://github.com/deepseek-ai/DeepGEMM/blob/09e7d8e7edfb12b84042526bff814844b2c1dbbf/deep_gemm/include/deep_gemm/impls/sm100_bf16_gemm.cuh">DeepGEMM's BF16 kernel</a>. None of the changes improved 4096³ with a flush. The comparison above uses the stock deterministic library.</p>
+   <table><thead><tr><th>Experiment</th><th>vs stock</th></tr></thead><tbody>
+    <tr><td>Spread stores across warps</td><td>−2.71%</td></tr>
+    <tr><td>Skip first free-slot wait</td><td>−0.07%</td></tr>
+    <tr><td>Read more tensor memory before waiting</td><td>−0.08%</td></tr>
+    <tr><td>Evict output earlier</td><td>−0.19%</td></tr>
+   </tbody></table>
+   <small>The first experiment used different CUDA graph setup for the control. The other three used matching setup. Reading more values per instruction halved the static load count without speeding up the kernel. A <a href="https://arxiv.org/abs/2612.19167">Blackwell microbenchmark study</a> found a similar pattern in long FP8 products.</small>
+  </details>
+ </section>
+ <section id="method">
+  <div class="num">04 / Method</div>
+  <h2>How to read the numbers</h2>
+  <p>The kernels multiply A of size M × K by B of size K × N. Both inputs are BF16. The sums and output are FP32. NN means B is stored as K × N. NT means it is stored as N × K. The results exclude host setup. The peak comparison uses the B200’s listed dense BF16 throughput of 2,250 TFLOPS.</p>
+  <details open><summary>Timing and baselines</summary>
+   <p>K27 and K28 use the median time of six device calls per round, with 15 rounds in shuffled order. The flushed test reads 256 MB of other data before each call. The warm test reuses buffers without a flush. A warm run can still exceed the cache or run at a lower clock.</p>
+   <p>For each cache state the test chooses among up to eight cuBLASLt plans. The best NVIDIA comparison takes the faster of GemmEx and tuned Lt in each round. Divide that time by the kernel time, take the median across rounds, then subtract one to get the throughput gain. Dividing the two displayed medians can give a different answer.</p>
+   <p>K28 ran on one B200 with CUDA 13.5, cuBLAS build 131000 and DeepGEMM 2.9.4. DeepGEMM ran on seven of its 19 shapes. Some of the shapes also appeared in tuning. The timing results describe these workloads on this card.</p>
+  </details>
+  <details><summary>How the earlier runs differ</summary>
+   <p>K25 timed rows of calls over four rounds. It used 40 ms of warmup followed by about 120 ms of launches. K26 reports both isolated and sustained calls. For isolated calls, K26 chose one NVIDIA method per shape and cache state by its median paired time ratio. Its time columns use individual calls, while its throughput comparisons use paired rounds.</p>
+   <p>K27 compared against K26 on the same card. K28 compared against K27 in another job. Compare methods within each run. The versions cover different sets of shapes and can run at different clocks.</p>
+  </details>
+  <details><summary>Correctness and source files</summary>
+   <p>Each method timed in K28 passed two comparisons of every output element against FP64. K28 also passed signed inputs on all 19 shapes. Seven test cases changed inputs between launches on a separate stream. Compute Sanitizer found no memory errors or race hazards on the new kernels.</p>
+   <p>A benchmark bug initially let two libraries share a flag for configuring shared memory. The second library could then skip setup. Isolating the flag fixed both launch orders. Only completed comparisons contribute to the figures.</p>
+   <p>The build reads <code>cuda/k25/results/by_size.csv</code>, <code>cuda/k26/results/three_way.csv</code>, and the K27 and K28 <code>results/by_size.csv</code> files. It checks the paired ratios against <code>k27_final.gpu.log</code> and <code>k28_validated.gpu.log</code>. Queue timings come from <code>k28_place.gpu.log</code>. Run <code>python3 cuda/k28/report.py</code> to rebuild the report.</p>
+  </details>
+ </section>
+</main>
+<footer><span>Janaki Ram Puli, 16 Dec 2026</span><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="measurements"><!--BENCHMARKS--></script>
+<script>
+"use strict";
+
+const byId = id => document.getElementById(id)
+const data = JSON.parse(byId("measurements").textContent)
+const median = a => [...a].sort((x,y)=>x-y)[Math.floor(a.length/2)]
+const signed = (v,d=2) => (v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(d)+"%"
+const tone = v => v>0?"pos":v<0?"neg":"slate"
+const number = v => v.toLocaleString("en-US",{maximumFractionDigits:1})
+const flops = r => 2*r.m*r.k*r.n/r.us/1e6
+const cube = r => r.m===r.k && r.k===r.n
+const label = r => cube(r)?r.m+"³":[r.m,r.k,r.n].join(" × ")
+const method = {k28:"Kernel 28",k27:"Kernel 27",lt:"cuBLASLt",blas:"GemmEx",dg:"DeepGEMM"}
+let mode = "flushed"
+function hero(){
+  const r = data.find(d=>d.v===28 && d.cache===mode && cube(d) && d.m===4096)
+  const ref = byId("vs").value
+  const rates = r.samples[ref].map((x,i)=>100*(x/r.samples.k28[i]-1))
+  const gain = median(rates)
+  byId("lead").textContent = signed(gain)
+  byId("lead").className = "big "+tone(gain)
+  byId("wins").textContent = "K28 won "+rates.filter(x=>x>0).length+" of 15 rounds"
+  byId("focusNumbers").innerHTML = "<b>"+number(flops(r))+"</b> TFLOPS <br>"+(100*flops(r)/2250).toFixed(1)+"% of peak"
+  const host = byId("roundChart")
+  const methods = ["k28","k27","lt","blas","dg"]
+  const points = Object.values(r.samples).flat()
+  const lo = Math.floor(Math.min(...points))-0.35
+  const hi = Math.ceil(Math.max(...points))+0.35
+  const x = v => 100*(v-lo)/(hi-lo)
+  const pitch = host.clientWidth<425?4:2
+  const ticks = []
+  for(let t=Math.ceil((lo+.3)/pitch)*pitch;t<=hi-.3;t+=pitch) ticks.push(t)
+  const grid = ticks.map(t=>'<line x1="'+x(t)+'%" x2="'+x(t)+'%" y1="0" y2="40" stroke="#e6e9e3"/>').join("")
+  const rows = methods.map(key=>{
+    const times = r.samples[key], m = median(times)
+    const css = key==="k28"?"active":key===ref?"ref":""
+    const color = key==="k28"?"#08654d":key===ref?"#34559a":"#687570"
+    const line = '<line x1="0" x2="100%" y1="20" y2="20" stroke="#eef0eb"/>'
+    const dots = times.map((t,i)=>'<circle cx="'+x(t)+'%" cy="'+(8+(i*7%15)*1.74)+'" r="3.1" fill="'+color+'" fill-opacity=".5"><title>Round '+(i+1)+', '+t.toFixed(2)+' µs</title></circle>').join("")
+    const mark = '<line x1="'+x(m)+'%" x2="'+x(m)+'%" y1="4" y2="36" stroke="'+color+'" stroke-width="2.5"/>'
+    return '<div class="rline '+css+'"><span>'+method[key]+'</span><svg role="img" aria-label="Range '+Math.min(...times)+' to '+Math.max(...times)+' microseconds">'+grid+line+dots+mark+'</svg><span>'+m.toFixed(2)+' µs</span></div>'
+  })
+  host.innerHTML = rows.join("")+'<div class="rline"><span></span><div class="axis">'+ticks.map(t=>'<span style="left:'+x(t)+'%">'+t+'</span>').join("")+'</div></div>'
+}
+for(const button of document.querySelectorAll("[data-mode]")){
+  button.onclick = ()=>{
+    mode = button.dataset.mode
+    for(const b of document.querySelectorAll("[data-mode]")) b.setAttribute("aria-pressed",b===button)
+    hero()
+  }
+}
+byId("vs").onchange=hero
+new ResizeObserver(hero).observe(byId("roundChart"))
+hero()
+
+const version = byId("version"), cache = byId("cache"), baseline = byId("baseline"), family = byId("family")
+const groups = {
+  all:["All shapes",r=>true],
+  fresh:["New K28 paths",r=>r.v===28 && r.path!=="previous"],
+  cubes:["Cubes",cube],
+  sweep:["4096 × K × 4096",r=>r.m===4096&&r.n===4096&&r.layout==="nn"],
+  nt:["Linear layers, NT",r=>r.layout==="nt"],
+  short:["Short K, NN",r=>r.k<=512 && r.layout==="nn"],
+  other:["Other shapes, NN",r=>r.layout==="nn" && !cube(r) && !(r.m===4096&&r.n===4096)]
+}
+function options(control,entries,preferred){
+  control.replaceChildren(...entries.map(([value,text])=>new Option(text,value)))
+  if(entries.some(e=>e[0]===preferred)) control.value=preferred
+}
+function suite(){
+  const v = +version.value
+  const modes = [["flushed","Flushed"],["warm","Warm"],["row","Sustained"]]
+  options(cache,modes.filter(([c])=>data.some(r=>r.v===v&&r.cache===c)),cache.value)
+  const refs = [["nv","Best NVIDIA"]]
+  if(v>=27) refs.push(["prior","K"+(v-1)],["lt","cuBLASLt"],["blas","GemmEx"])
+  if(v>=26) refs.push(["dg","DeepGEMM"])
+  options(baseline,refs,v===28?"prior":"nv")
+  families()
+}
+function candidates(){
+  return data.filter(r=>r.v===+version.value && r.cache===cache.value && r[baseline.value]!=null)
+}
+function families(){
+  const list = candidates()
+  options(family,Object.entries(groups).filter(([_,g])=>list.some(g[1])).map(([k,g])=>[k,g[0]]),family.value)
+  render()
+}
+function reference(r,key){
+  if(!r.samples) return null
+  if(key==="nv") return r.samples.lt.map((v,i)=>Math.min(v,r.samples.blas[i]))
+  return r.samples[key==="prior"?"k"+(r.v-1):key]
+}
+function delta(r,key){
+  if(key==="nv") return r.gain
+  if(key==="dg" || key==="prior") return r[key+"Gain"]
+  return 100*(median(reference(r,key).map((v,i)=>v/r.samples["k"+r.v][i]))-1)
+}
+const routes = {
+  nn16:"K28, 128 × 16 output tiles", nn32:"K28, 128 × 32 output tiles",
+  nt192:"K28, 128 × 192 output tiles with five stages",nt224:"K28, 128 × 224 output tiles with four stages",
+  previous:"K28 uses the existing K27 path", original:"K27 uses the existing K26 path",
+  slim32:"K27, 128 × 32 output tiles", slim64:"K27, 128 × 64 output tiles",
+  mixed:"K27, split output columns and overlapping tiles",pair128:"K27, pairs of SMs with 128 columns",
+  nt144:"K27, pairs of SMs with 144 columns",direct:"K27, pairs of SMs with 256 columns"
+}
+let displayed = []
+function render(){
+  const key = baseline.value, v = +version.value, ref = baseline.selectedOptions[0].text
+  const baseName = key==="nv"?"the faster cuBLAS method":ref
+  displayed = candidates().filter(groups[family.value][1]).sort((a,b)=>a[key]-b[key] || a.m-b.m)
+  if(family.value==="sweep"||family.value==="cubes") displayed.sort((a,b)=>a.k-b.k)
+  const gains = displayed.map(r=>delta(r,key))
+  const n = displayed.length
+  const extent = Math.max(5,Math.ceil(Math.max(...gains.map(Math.abs))/5)*5)
+  const measure = r => r.toFixed(v<=26?3:2)
+  byId("summary").textContent = "K"+v+" beat "+baseName+" on "+gains.filter(x=>x>0).length+" of "+n+" measured shapes."
+  let basis = "Times are medians in µs. "
+  if(key==="nv"&&v>=27) basis+="The table shows the lower NVIDIA median. Gain uses the faster NVIDIA call in each round. "
+  else if(v===25) basis+="K25 used four rounds of sustained calls. "
+  else if(v===26) basis+="K26 uses one NVIDIA method per shape and cache state. "
+  else basis+="Gain uses the paired ratios across 15 rounds. "
+  if(key==="dg"&&v===28) basis+="DeepGEMM ran on seven shapes. The other 12 have no measurements."
+  byId("basis").textContent=basis
+  byId("ourLabel").textContent = "K"+v+" µs"
+  byId("theirLabel").textContent = ref+" µs"
+  byId("scale").innerHTML = "<span>−"+extent+"%</span><span>0</span><span>+"+extent+"%</span>"
+  const tbody=byId("bodyRows")
+  tbody.innerHTML=displayed.map((r,i)=>{
+    const g=gains[i], size=50*Math.abs(g)/extent
+    return '<tr><td><button aria-label="Details for '+label(r)+', '+r.layout+'" aria-expanded="false">'+label(r)+'</button></td><td class="optional">'+r.layout.toUpperCase()+'</td><td class="hideSmall">'+measure(r.us)+'</td><td class="hideSmall">'+measure(r[key])+'</td><td class="optional">'+number(flops(r))+'</td><td class="gauge"><div class="track"><span class="'+(g<0?'loss':'')+'" style="left:'+(g<0?50-size:50)+'%;width:'+size+'%"></span></div></td><td class="'+tone(g)+'">'+signed(g,v===25?1:2)+'</td></tr>'
+  }).join("")
+  tbody.querySelectorAll("button").forEach((button,i)=>{
+    button.onclick = ()=>{
+      const r=displayed[i], tr=button.closest("tr")
+      const open=button.getAttribute("aria-expanded")==="true"
+      button.setAttribute("aria-expanded",String(!open))
+      tr.classList.toggle("chosen",!open)
+      if(open){tr.nextElementSibling.remove();return}
+      const times = [["K"+v,r.us],["K"+(v-1),r.prior],["cuBLASLt",r.lt],["GemmEx",r.blas],["DeepGEMM",r.dg]]
+      if(v===25) times.push(["Best NVIDIA",r.nv])
+      const values=times.filter(p=>p[1]!=null).map(([name,value])=>name+" "+measure(value)+" µs")
+      let explanation = (routes[r.path]||"K"+v+" benchmark")+". B is stored as "+(r.layout==="nt"?"N × K":"K × N")+"."
+      const target=reference(r,key)
+      if(target){
+        const wins=target.filter((v,i)=>v>r.samples["k"+r.v][i]).length
+        explanation+=" K"+v+" won "+wins+" of 15 rounds against "+baseName+"."
+      }
+      const detail = document.createElement("tr")
+      detail.innerHTML='<td class="info" colspan="7"><p>'+explanation+'</p><strong>'+values.join(" &nbsp; / &nbsp; ")+'</strong><br>'+number(flops(r))+' TFLOPS'+(v===28&&r.dg==null?". DeepGEMM was not timed for this shape.":"")+'</td>'
+      tr.after(detail)
+    }
+  })
+}
+version.onchange=suite
+baseline.onchange=families
+family.onchange=cache.onchange=render
+suite()
+byId("save").onclick=()=>{
+  const key=baseline.value
+  const csv=[["kernel","cache","layout","M","K","N","kernel_us","reference","reference_us","gain_pct","TFLOPS","path","lt_us","gemmex_us","deepgemm_us","previous_us"]]
+  for(const r of displayed) csv.push([r.v,r.cache,r.layout,r.m,r.k,r.n,r.us,baseline.selectedOptions[0].text,r[key],delta(r,key).toFixed(2),flops(r).toFixed(2),r.path,r.lt,r.blas,r.dg,r.prior])
+  const blob=new Blob([csv.map(line=>line.join(",")).join(String.fromCharCode(13,10))],{type:"text/csv"})
+  const a=document.createElement("a")
+  a.href=URL.createObjectURL(blob)
+  a.download=["k"+version.value,cache.value,family.value,key].join("-")+".csv"
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+
+const examples=[
+  {m:512,n:512,widths:[16,32,64,128],chosen:16},
+  {m:128,n:24576,widths:[128,192,224,256],chosen:192},
+  {m:128,n:32768,widths:[128,192,224,256],chosen:224}
+]
+function tileView(width){
+  const ex=examples[+byId("example").value]
+  const rows=Math.ceil(ex.m/128), cols=Math.ceil(ex.n/width), total=rows*cols
+  const waves=Math.ceil(total/148), last=total-(waves-1)*148
+  byId("widths").replaceChildren(...ex.widths.map(w=>{
+    const b=document.createElement("button")
+    b.textContent=w+(w===ex.chosen?" (K28)":"")
+    b.setAttribute("aria-pressed",String(w===width))
+    if(w===width){b.style.background="var(--green)";b.style.color="white"}
+    b.onclick=()=>tileView(w)
+    return b
+  }))
+  byId("cells").innerHTML=Array.from({length:148},(_,i)=>'<i class="'+(i<last?(waves>1?"extra":"busy"):"")+'"></i>').join("")
+  byId("tileAnswer").innerHTML="<strong>"+total+" blocks, "+waves+(waves===1?" wave":" waves")+"</strong><br>"+rows+" tile "+(rows===1?"row":"rows")+" × "+cols+" tile columns. "+(width===ex.chosen?"K28 uses this width.":"This example shows the grid size only.")
+  byId("tilecaption").textContent="Wave "+waves+" of "+waves+". "+last+" of 148 SMs have a block. Each square is one SM."
+}
+byId("example").onchange=()=>tileView(examples[+byId("example").value].chosen)
+byId("example").onchange()
+</script>
+</body>
+</html>

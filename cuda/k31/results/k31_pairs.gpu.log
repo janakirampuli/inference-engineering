@@ -1,0 +1,406 @@
+device: NVIDIA B200 | torch 2.15.0+cu132 for CUDA 13.2 | deep_gemm 2.9.4 | cuBLAS 131000 | SMs for DeepGEMM 148
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:52 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+timer: marker kernels ['void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, false>(int, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>)']
+timer: flush kernels ['Memset (Device)', 'void at::native::reduce_kernel<512, 1, at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4, 4> >(at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4, 4>)', 'void at::native::vectorized_elementwise_kernel<2, at::native::converting_copy_kernel_cuda<int, long>(at::TensorIteratorBase&)::{lambda(int)#1}, std::array<char*, 2ul>, false>(int, at::native::converting_copy_kernel_cuda<int, long>(at::TensorIteratorBase&)::{lambda(int)#1}, std::array<char*, 2ul>)']
+timer: kernels at the two ends of a session ['void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, false>(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)']
+K30 width 512x512x512/0 0
+signed FP64 pass 0 512 512 512
+K31 path 512x512x512/0 3
+signed FP64 pass 0 512 512 512
+check nn 512x512x512 k30: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.01 s
+check nn 512x512x512 k31: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 lt: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 blas: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 dg: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 512x512x512 dev: plan 0 of 8, 0 elements off, max rel error 1.17e-06 | time of each plan over the mean of the plans: 0:0.923 1:0.941 2:0.949 3:0.957 4:1.002 5:0.993 6:1.176 7:1.042
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,512,512,512,k30,dev,3.680,3.665,3.583,126,1,1965
+dgr,nn,512,512,512,k30,dev,1965,1965,3.616,3.712,3.70 3.62 3.71 3.63 3.62 3.71 3.70 3.66 3.62 3.66 3.71 3.63 3.70 3.71 3.62 3.68 3.66 3.65 3.71 3.68 3.63
+dgp,nn,512,512,512,k30,dev,1.1947,1.2271
+kernels nn 512x512x512 k30: 1 per call: void k28::short_gemm<16, 8, 16, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, flo
+dgcsv,nn,512,512,512,k31,dev,3.360,3.343,3.263,126,1,1965
+dgr,nn,512,512,512,k31,dev,1965,1965,3.296,3.360,3.36 3.34 3.34 3.31 3.33 3.36 3.31 3.36 3.36 3.36 3.36 3.36 3.30 3.36 3.36 3.36 3.31 3.34 3.36 3.36 3.30
+dgp,nn,512,512,512,k31,dev,1.0993,1.1170
+kernels nn 512x512x512 k31: 1 per call: void k31::pair_tile<32, 8, 8, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,512,512,512,lt,dev,3.040,3.066,2.911,126,1,1965
+dgr,nn,512,512,512,lt,dev,1965,1965,2.944,3.200,3.10 2.96 3.06 3.18 3.07 3.25 2.94 3.18 3.06 3.10 2.98 2.96 2.94 3.06 3.06 2.98 3.22 2.94 3.18 3.04 3.04
+dgp,nn,512,512,512,lt,dev,1.0000,1.0104
+kernels nn 512x512x512 lt: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,512,blas,dev,3.008,3.047,2.911,126,1,1965
+dgr,nn,512,512,512,blas,dev,1965,1965,2.944,3.168,3.01 2.99 3.02 3.01 3.18 3.14 2.96 2.94 3.20 2.98 3.20 3.01 2.98 2.99 2.94 3.22 3.18 2.94 3.01 2.96 3.01
+dgp,nn,512,512,512,blas,dev,0.9897,1.0000
+kernels nn 512x512x512 blas: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,512,dg,dev,4.288,4.319,4.255,126,1,1965
+dgr,nn,512,512,512,dg,dev,1965,1965,4.288,4.320,4.30 4.30 4.30 4.29 4.29 4.29 4.32 4.29 4.32 4.30 4.29 4.29 4.32 4.29 4.29 4.30 4.29 4.29 4.30 4.30 4.29
+dgp,nn,512,512,512,dg,dev,1.4084,1.4307
+kernels nn 512x512x512 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 512u,
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 512x512x512 devf: plan 0 of 8, 0 elements off, max rel error 1.17e-06 | time of each plan over the mean of the plans: 0:0.938 1:0.960 2:0.939 3:1.007 4:0.990 5:1.005 6:1.159 7:1.014
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,512,512,512,k30,devf,4.176,4.172,3.953,126,1,1965
+dgr,nn,512,512,512,k30,devf,1965,1965,4.113,4.249,4.14 4.21 4.19 4.15 4.24 4.18 4.08 4.26 4.21 4.13 4.14 4.19 4.11 4.13 4.18 4.26 4.07 4.18 4.18 4.11 4.18
+dgp,nn,512,512,512,k30,devf,1.2093,1.2034
+dgcsv,nn,512,512,512,k31,devf,3.762,3.739,3.507,126,1,1965
+dgr,nn,512,512,512,k31,devf,1965,1965,3.635,3.795,3.79 3.79 3.78 3.65 3.75 3.86 3.71 3.78 3.67 3.73 3.86 3.75 3.75 3.73 3.71 3.76 3.70 3.78 3.73 3.71 3.73
+dgp,nn,512,512,512,k31,devf,1.0821,1.0822
+dgcsv,nn,512,512,512,lt,devf,3.459,3.471,3.284,126,1,1965
+dgr,nn,512,512,512,lt,devf,1965,1965,3.380,3.539,3.43 3.51 3.52 3.44 3.49 3.41 3.44 3.41 3.49 3.38 3.44 3.41 3.38 3.62 3.44 3.41 3.46 3.49 3.43 3.44 3.33
+dgp,nn,512,512,512,lt,devf,1.0000,0.9951
+dgcsv,nn,512,512,512,blas,devf,3.475,3.483,3.284,126,1,1965
+dgr,nn,512,512,512,blas,devf,1965,1965,3.380,3.539,3.48 3.51 3.49 3.40 3.48 3.48 3.41 3.49 3.46 3.41 3.44 3.47 3.41 3.40 3.52 3.43 3.44 3.62 3.52 3.49 3.35
+dgp,nn,512,512,512,blas,devf,1.0050,1.0000
+dgcsv,nn,512,512,512,dg,devf,4.815,4.822,4.655,126,1,1965
+dgr,nn,512,512,512,dg,devf,1965,1965,4.751,4.878,4.86 4.81 4.78 4.81 4.85 4.83 4.78 4.83 4.77 4.93 4.86 4.78 4.85 4.75 4.78 4.81 4.80 4.73 4.86 4.85 4.89
+dgp,nn,512,512,512,dg,devf,1.4019,1.3936
+done nn 512x512x512 in 1.1 s, 1.1 s since the start
+K30 width 512x1024x512/0 64
+signed FP64 pass 0 512 1024 512
+K31 path 512x1024x512/0 3
+signed FP64 pass 0 512 1024 512
+check nn 512x1024x512 k30: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 k31: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 lt: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 blas: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 dg: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 512x1024x512 dev: plan 2 of 8, 0 elements off, max rel error 2.39e-06 | time of each plan over the mean of the plans: 0:0.911 1:0.915 2:0.903 3:0.968 4:1.021 5:1.027 6:1.016 7:1.243
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,512,1024,512,k30,dev,5.119,5.089,4.958,126,1,1965
+dgr,nn,512,1024,512,k30,dev,1965,1965,4.991,5.183,5.02 5.02 5.02 5.07 5.17 5.17 5.15 5.01 5.17 5.02 5.05 4.99 5.15 5.13 5.17 5.06 5.15 5.01 5.17 5.15 5.05
+dgp,nn,512,1024,512,k30,dev,1.3964,1.4203
+kernels nn 512x1024x512 k30: 1 per call: void k30::tile<64, 9, 16, 8>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, int)
+dgcsv,nn,512,1024,512,k31,dev,3.935,3.913,3.839,126,1,1965
+dgr,nn,512,1024,512,k31,dev,1965,1965,3.871,3.967,3.95 3.90 3.94 3.95 3.87 3.92 3.90 3.94 3.90 3.90 3.97 3.95 3.87 3.94 3.84 3.92 3.89 3.94 3.92 3.92 3.87
+dgp,nn,512,1024,512,k31,dev,1.0881,1.0928
+kernels nn 512x1024x512 k31: 1 per call: void k31::pair_tile<32, 16, 16, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,512,1024,512,lt,dev,3.711,3.669,3.423,126,1,1965
+dgr,nn,512,1024,512,lt,dev,1965,1965,3.487,3.871,3.62 3.52 3.70 3.63 3.49 3.87 3.49 3.86 3.89 3.54 3.89 3.73 3.49 3.62 3.49 3.90 3.66 3.50 3.87 3.53 3.71
+dgp,nn,512,1024,512,lt,dev,1.0000,1.0183
+kernels nn 512x1024x512 lt: 1 per call: nvjet_sm100_tss_64x48_64x16_2x4_2cta_h_bz_NNT
+dgcsv,nn,512,1024,512,blas,dev,3.583,3.612,3.423,126,1,1965
+dgr,nn,512,1024,512,blas,dev,1965,1965,3.487,3.775,3.62 3.55 3.58 3.52 3.76 3.65 3.50 3.63 3.50 3.50 3.78 3.50 3.57 3.61 3.63 3.78 3.77 3.65 3.58 3.47 3.49
+dgp,nn,512,1024,512,blas,dev,0.9820,1.0000
+kernels nn 512x1024x512 blas: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,1024,512,dg,dev,5.055,5.078,4.959,126,1,1965
+dgr,nn,512,1024,512,dg,dev,1965,1965,5.023,5.055,5.04 5.04 5.04 5.04 5.05 5.05 5.05 5.05 5.06 5.06 5.04 5.04 5.02 5.06 5.06 5.06 5.04 5.05 5.05 5.04 5.05
+dgp,nn,512,1024,512,dg,dev,1.3878,1.4064
+kernels nn 512x1024x512 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 512u,
+USDT:2026-12-17 06:26:53 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 512x1024x512 devf: plan 2 of 8, 0 elements off, max rel error 2.39e-06 | time of each plan over the mean of the plans: 0:0.937 1:0.941 2:0.932 3:0.986 4:0.994 5:1.016 6:0.991 7:1.189
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,512,1024,512,k30,devf,5.712,5.697,5.440,126,1,1965
+dgr,nn,512,1024,512,k30,devf,1965,1965,5.559,5.824,5.70 5.66 5.81 5.65 5.66 5.74 5.65 5.84 5.57 5.70 5.71 5.71 5.66 5.74 5.52 5.63 5.65 5.68 5.70 5.52 5.78
+dgp,nn,512,1024,512,k30,devf,1.3319,1.3152
+dgcsv,nn,512,1024,512,k31,devf,4.320,4.327,4.096,126,1,1965
+dgr,nn,512,1024,512,k31,devf,1965,1965,4.224,4.416,4.27 4.40 4.24 4.50 4.32 4.32 4.27 4.29 4.32 4.32 4.34 4.34 4.24 4.32 4.22 4.34 4.27 4.30 4.32 4.30 4.40
+dgp,nn,512,1024,512,k31,devf,1.0112,0.9926
+dgcsv,nn,512,1024,512,lt,devf,4.272,4.270,3.904,126,1,1965
+dgr,nn,512,1024,512,lt,devf,1965,1965,4.128,4.384,4.13 4.30 4.38 4.14 4.19 4.27 4.24 4.50 4.40 4.27 4.19 4.32 4.30 4.13 4.38 4.30 4.21 4.27 4.26 4.38 4.22
+dgp,nn,512,1024,512,lt,devf,1.0000,0.9925
+dgcsv,nn,512,1024,512,blas,devf,4.320,4.312,3.936,126,1,1965
+dgr,nn,512,1024,512,blas,devf,1965,1965,4.192,4.416,4.30 4.32 4.42 4.18 4.35 4.24 4.35 4.35 4.35 4.32 4.38 4.27 4.35 4.34 4.34 4.32 4.27 4.26 4.29 4.35 4.45
+dgp,nn,512,1024,512,blas,devf,1.0075,1.0000
+dgcsv,nn,512,1024,512,dg,devf,5.569,5.600,5.408,126,1,1965
+dgr,nn,512,1024,512,dg,devf,1965,1965,5.536,5.640,5.60 5.57 5.62 5.58 5.58 5.62 5.55 5.50 5.58 5.65 5.62 5.58 5.60 5.63 5.54 5.57 5.54 5.55 5.50 5.65 5.54
+dgp,nn,512,1024,512,dg,devf,1.3011,1.2889
+done nn 512x1024x512 in 0.6 s, 1.8 s since the start
+K30 width 512x512x2048/0 0
+signed FP64 pass 0 512 512 2048
+K31 path 512x512x2048/0 4
+signed FP64 pass 0 512 512 2048
+check nn 512x512x2048 k30: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 k31: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 lt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 blas: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 dg: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 512x512x2048 dev: plan 1 of 8, 0 elements off, max rel error 1.23e-06 | time of each plan over the mean of the plans: 0:0.927 1:0.883 2:1.043 3:0.933 4:1.116 5:1.098 6:1.007 7:0.968
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,512,512,2048,k30,dev,4.640,4.637,4.544,126,1,1965
+dgr,nn,512,512,2048,k30,dev,1965,1965,4.608,4.672,4.64 4.64 4.64 4.64 4.64 4.64 4.66 4.64 4.62 4.61 4.61 4.67 4.66 4.66 4.67 4.62 4.62 4.62 4.64 4.64 4.62
+dgp,nn,512,512,2048,k30,dev,1.1942,1.1328
+kernels nn 512x512x2048 k30: 1 per call: void k27::tiles<1, 64, false, true, false, 0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_
+dgcsv,nn,512,512,2048,k31,dev,4.160,4.157,4.032,126,1,1965
+dgr,nn,512,512,2048,k31,dev,1965,1965,4.128,4.160,4.16 4.13 4.13 4.14 4.13 4.16 4.16 4.11 4.16 4.16 4.14 4.16 4.13 4.14 4.18 4.14 4.16 4.16 4.13 4.14 4.13
+dgp,nn,512,512,2048,k31,dev,1.0700,1.0117
+kernels nn 512x512x2048 k31: 1 per call: void k31::pair_tile<128, 8, 8, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,512,512,2048,lt,dev,3.872,3.894,3.648,126,1,1965
+dgr,nn,512,512,2048,lt,dev,1965,1965,3.712,4.032,3.92 3.86 3.79 3.89 3.74 3.73 4.03 3.73 4.03 4.02 3.79 3.79 3.78 3.73 3.79 3.89 4.03 3.89 4.05 3.89 3.87
+dgp,nn,512,512,2048,lt,dev,1.0000,0.9417
+kernels nn 512x512x2048 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,2048,blas,dev,4.096,4.089,3.840,126,1,1965
+dgr,nn,512,512,2048,blas,dev,1965,1965,3.904,4.160,4.02 4.11 3.92 4.13 4.13 4.14 4.16 4.02 4.16 4.05 4.16 4.08 4.08 4.03 4.14 3.92 3.94 4.14 4.00 4.10 4.10
+dgp,nn,512,512,2048,blas,dev,1.0619,1.0000
+kernels nn 512x512x2048 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,2048,dg,dev,5.024,5.038,4.896,126,1,1965
+dgr,nn,512,512,2048,dg,dev,1965,1965,4.960,5.088,4.98 5.01 5.06 5.04 5.06 5.06 5.01 5.09 4.98 4.99 5.04 5.01 5.06 5.06 4.96 5.01 5.02 4.98 5.01 5.04 4.99
+dgp,nn,512,512,2048,dg,dev,1.2965,1.2276
+kernels nn 512x512x2048 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2048u
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 512x512x2048 devf: plan 1 of 8, 0 elements off, max rel error 1.23e-06 | time of each plan over the mean of the plans: 0:0.932 1:0.884 2:1.038 3:0.938 4:1.101 5:1.084 6:1.009 7:1.017
+USDT:2026-12-17 06:26:54 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,512,512,2048,k30,devf,5.248,5.214,4.928,126,1,1965
+dgr,nn,512,512,2048,k30,devf,1965,1965,5.088,5.312,5.14 5.26 5.25 5.12 5.30 5.33 5.22 5.10 5.10 5.06 5.22 5.31 5.34 5.17 5.26 5.17 5.28 5.18 5.28 5.26 5.18
+dgp,nn,512,512,2048,k30,devf,1.2060,1.1271
+dgcsv,nn,512,512,2048,k31,devf,4.639,4.654,4.448,126,1,1965
+dgr,nn,512,512,2048,k31,devf,1965,1965,4.576,4.704,4.66 4.64 4.56 4.66 4.62 4.56 4.61 4.64 4.59 4.61 4.69 4.70 4.61 4.66 4.62 4.66 4.69 4.64 4.62 4.62 4.72
+dgp,nn,512,512,2048,k31,devf,1.0669,1.0035
+dgcsv,nn,512,512,2048,lt,devf,4.351,4.367,4.096,126,1,1965
+dgr,nn,512,512,2048,lt,devf,1965,1965,4.256,4.400,4.37 4.30 4.35 4.27 4.35 4.32 4.32 4.37 4.30 4.30 4.29 4.34 4.34 4.35 4.38 4.35 4.32 4.22 4.38 4.35 4.32
+dgp,nn,512,512,2048,lt,devf,1.0000,0.9378
+dgcsv,nn,512,512,2048,blas,devf,4.639,4.621,4.288,126,1,1965
+dgr,nn,512,512,2048,blas,devf,1965,1965,4.576,4.672,4.58 4.62 4.66 4.58 4.64 4.50 4.66 4.64 4.62 4.62 4.58 4.59 4.59 4.61 4.64 4.64 4.62 4.62 4.64 4.61 4.64
+dgp,nn,512,512,2048,blas,devf,1.0663,1.0000
+dgcsv,nn,512,512,2048,dg,devf,5.408,5.416,5.216,126,1,1965
+dgr,nn,512,512,2048,dg,devf,1965,1965,5.344,5.472,5.41 5.41 5.38 5.46 5.39 5.38 5.39 5.38 5.41 5.46 5.49 5.42 5.50 5.38 5.49 5.38 5.47 5.42 5.44 5.39 5.46
+dgp,nn,512,512,2048,dg,devf,1.2509,1.1730
+done nn 512x512x2048 in 0.8 s, 2.6 s since the start
+K30 width 1001x1008x1000/0 0
+signed FP64 pass 0 1001 1008 1000
+K31 path 1001x1008x1000/0 4
+signed FP64 pass 0 1001 1008 1000
+check nn 1001x1008x1000 k30: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 k31: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 lt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 blas: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 dg: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1001x1008x1000 dev: plan 1 of 8, 0 elements off, max rel error 2.48e-06 | time of each plan over the mean of the plans: 0:0.907 1:0.801 2:0.944 3:0.949 4:0.950 5:1.248 6:1.152 7:1.058
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1001,1008,1000,k30,dev,7.744,7.737,7.584,126,1,1965
+dgr,nn,1001,1008,1000,k30,dev,1965,1965,7.680,7.808,7.81 7.78 7.81 7.79 7.71 7.81 7.79 7.65 7.78 7.68 7.66 7.78 7.71 7.70 7.74 7.66 7.73 7.70 7.78 7.78 7.66
+dgp,nn,1001,1008,1000,k30,dev,1.5402,1.3513
+kernels nn 1001x1008x1000 k30: 1 per call: void k27::tiles<1, 64, false, true, false, 0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_
+dgcsv,nn,1001,1008,1000,k31,dev,6.752,6.721,6.560,126,1,1965
+dgr,nn,1001,1008,1000,k31,dev,1965,1965,6.624,6.784,6.80 6.78 6.70 6.77 6.72 6.77 6.62 6.72 6.70 6.61 6.77 6.72 6.62 6.77 6.77 6.64 6.78 6.67 6.74 6.77 6.66
+dgp,nn,1001,1008,1000,k31,dev,1.3398,1.1694
+kernels nn 1001x1008x1000 k31: 1 per call: void k31::pair_tile<128, 14, 16, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,1001,1008,1000,lt,dev,5.025,5.075,4.864,126,1,1965
+dgr,nn,1001,1008,1000,lt,dev,1965,1965,4.960,5.088,5.01 5.01 5.06 5.04 4.99 4.98 5.06 4.99 5.07 5.02 5.09 5.06 4.94 4.96 5.04 4.98 5.06 5.07 4.98 5.10 5.01
+dgp,nn,1001,1008,1000,lt,dev,1.0000,0.8694
+kernels nn 1001x1008x1000 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,1001,1008,1000,blas,dev,5.760,5.814,5.536,126,1,1965
+dgr,nn,1001,1008,1000,blas,dev,1965,1965,5.632,6.048,5.66 5.76 5.74 5.68 6.06 6.02 5.63 5.98 6.00 6.00 6.05 5.68 5.66 5.70 5.58 6.08 5.60 6.03 5.73 5.73 5.78
+dgp,nn,1001,1008,1000,blas,dev,1.1502,1.0000
+kernels nn 1001x1008x1000 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1001,1008,1000,dg,dev,8.225,8.241,8.096,126,1,1965
+dgr,nn,1001,1008,1000,dg,dev,1965,1965,8.128,8.320,8.32 8.18 8.13 8.32 8.26 8.26 8.18 8.29 8.30 8.29 8.19 8.30 8.16 8.24 8.13 8.16 8.26 8.29 8.16 8.32 8.27
+dgp,nn,1001,1008,1000,dg,dev,1.6399,1.4246
+kernels nn 1001x1008x1000 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1000u
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1001x1008x1000 devf: plan 1 of 8, 0 elements off, max rel error 2.48e-06 | time of each plan over the mean of the plans: 0:0.907 1:0.830 2:0.944 3:0.950 4:0.934 5:1.226 6:1.144 7:1.081
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:55 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1001,1008,1000,k30,devf,7.712,7.728,7.584,126,1,1965
+dgr,nn,1001,1008,1000,k30,devf,1965,1965,7.648,7.776,7.73 7.73 7.66 7.68 7.74 7.74 7.71 7.73 7.71 7.71 7.79 7.71 7.71 7.70 7.71 7.73 7.76 7.70 7.65 7.73 7.71
+dgp,nn,1001,1008,1000,k30,devf,1.3988,1.2592
+dgcsv,nn,1001,1008,1000,k31,devf,6.720,6.760,6.623,126,1,1965
+dgr,nn,1001,1008,1000,k31,devf,1965,1965,6.688,6.792,6.69 6.80 6.72 6.78 6.72 6.74 6.72 6.70 6.75 6.70 6.72 6.69 6.72 6.72 6.74 6.72 6.70 6.69 6.72 6.75 6.88
+dgp,nn,1001,1008,1000,k31,devf,1.2209,1.0965
+dgcsv,nn,1001,1008,1000,lt,devf,5.504,5.578,5.376,126,1,1965
+dgr,nn,1001,1008,1000,lt,devf,1965,1965,5.441,5.632,5.43 5.49 5.55 5.44 5.54 5.50 5.50 5.49 5.50 5.47 5.63 5.55 5.50 5.52 5.57 5.57 5.54 5.52 5.49 5.54 5.58
+dgp,nn,1001,1008,1000,lt,devf,1.0000,0.9004
+dgcsv,nn,1001,1008,1000,blas,devf,6.144,6.173,5.984,126,1,1965
+dgr,nn,1001,1008,1000,blas,devf,1965,1965,6.080,6.240,6.14 6.26 6.21 6.06 6.13 6.11 6.11 6.21 6.11 6.14 6.14 6.18 6.11 6.11 6.11 6.08 6.14 6.18 6.13 6.19 6.13
+dgp,nn,1001,1008,1000,blas,devf,1.1106,1.0000
+dgcsv,nn,1001,1008,1000,dg,devf,8.384,8.421,8.256,126,1,1965
+dgr,nn,1001,1008,1000,dg,devf,1965,1965,8.352,8.480,8.38 8.38 8.37 8.45 8.32 8.38 8.46 8.38 8.38 8.38 8.48 8.38 8.43 8.45 8.37 8.46 8.40 8.46 8.38 8.37 8.35
+dgp,nn,1001,1008,1000,dg,devf,1.5233,1.3680
+done nn 1001x1008x1000 in 0.7 s, 3.2 s since the start
+K30 width 1024x1024x1024/0 64
+signed FP64 pass 0 1024 1024 1024
+K31 path 1024x1024x1024/0 4
+signed FP64 pass 0 1024 1024 1024
+check nn 1024x1024x1024 k30: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 k31: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 lt: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 blas: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 dg: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+note nn 1024x1024x1024 lt plans dev: the profiler shows 78 markers for 80 blocks of calls, and 0 kernels after the last; try 1 of 3
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1024x1024x1024 dev: plan 1 of 8, 0 elements off, max rel error 2.51e-06 | time of each plan over the mean of the plans: 0:0.915 1:0.863 2:0.928 3:0.967 4:0.984 5:1.138 6:1.146 7:1.065
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1024,1024,1024,k30,dev,5.440,5.455,5.376,126,1,1965
+dgr,nn,1024,1024,1024,k30,dev,1965,1965,5.408,5.472,5.44 5.49 5.44 5.44 5.46 5.46 5.44 5.47 5.44 5.42 5.47 5.41 5.47 5.44 5.42 5.42 5.44 5.46 5.42 5.42 5.42
+dgp,nn,1024,1024,1024,k30,dev,1.1296,1.0592
+kernels nn 1024x1024x1024 k30: 1 per call: void k30::tile<64, 9, 16, 8>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, int)
+dgcsv,nn,1024,1024,1024,k31,dev,5.104,5.064,4.896,126,1,1965
+dgr,nn,1024,1024,1024,k31,dev,1965,1965,4.960,5.152,5.12 5.07 5.12 5.07 5.04 5.10 5.04 5.14 5.15 4.98 4.98 5.02 5.02 5.07 5.15 4.96 5.12 5.01 5.01 5.17 5.01
+dgp,nn,1024,1024,1024,k31,dev,1.0467,0.9845
+kernels nn 1024x1024x1024 k31: 1 per call: void k31::pair_tile<128, 14, 16, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,1024,1024,1024,lt,dev,4.800,4.845,4.576,126,1,1965
+dgr,nn,1024,1024,1024,lt,dev,1965,1965,4.640,5.056,4.82 4.66 4.66 4.67 4.85 5.06 5.02 4.64 5.12 5.04 4.86 4.82 4.80 4.82 5.06 4.86 5.07 4.62 4.75 4.67 4.78
+dgp,nn,1024,1024,1024,lt,dev,1.0000,0.9377
+kernels nn 1024x1024x1024 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,1024,blas,dev,5.152,5.176,4.896,126,1,1965
+dgr,nn,1024,1024,1024,blas,dev,1965,1965,4.960,5.376,5.12 5.15 5.04 5.46 5.38 5.38 5.04 5.42 5.38 4.99 5.34 5.14 4.96 5.14 4.93 4.99 5.38 5.20 5.12 5.14 5.07
+dgp,nn,1024,1024,1024,blas,dev,1.0664,1.0000
+kernels nn 1024x1024x1024 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,1024,dg,dev,5.728,5.736,5.568,126,1,1965
+dgr,nn,1024,1024,1024,dg,dev,1965,1965,5.632,5.800,5.74 5.74 5.68 5.63 5.76 5.71 5.70 5.71 5.73 5.74 5.63 5.66 5.76 5.68 5.73 5.68 5.73 5.70 5.62 5.71 5.74
+dgp,nn,1024,1024,1024,dg,dev,1.1818,1.1059
+kernels nn 1024x1024x1024 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1024u
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1024x1024x1024 devf: plan 1 of 8, 0 elements off, max rel error 2.51e-06 | time of each plan over the mean of the plans: 0:0.912 1:0.892 2:0.940 3:0.964 4:0.984 5:1.103 6:1.118 7:1.081
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1024,1024,1024,k30,devf,6.048,6.075,5.824,126,1,1965
+dgr,nn,1024,1024,1024,k30,devf,1965,1965,6.008,6.144,6.03 6.03 6.11 6.13 6.03 6.05 6.03 6.06 6.11 6.11 6.05 6.00 6.03 6.06 6.06 6.02 6.06 6.06 6.06 6.06 6.03
+dgp,nn,1024,1024,1024,k30,devf,1.1082,1.0761
+dgcsv,nn,1024,1024,1024,k31,devf,5.632,5.598,5.312,126,1,1965
+dgr,nn,1024,1024,1024,k31,devf,1965,1965,5.408,5.696,5.74 5.65 5.58 5.62 5.58 5.76 5.63 5.50 5.73 5.63 5.62 5.63 5.55 5.47 5.60 5.54 5.63 5.63 5.66 5.60 5.66
+dgp,nn,1024,1024,1024,k31,devf,1.0292,0.9944
+dgcsv,nn,1024,1024,1024,lt,devf,5.472,5.474,5.056,126,1,1965
+dgr,nn,1024,1024,1024,lt,devf,1965,1965,5.312,5.640,5.49 5.71 5.49 5.39 5.55 5.38 5.49 5.44 5.49 5.55 5.34 5.47 5.46 5.47 5.55 5.38 5.39 5.22 5.47 5.55 5.35
+dgp,nn,1024,1024,1024,lt,devf,1.0000,0.9688
+dgcsv,nn,1024,1024,1024,blas,devf,5.664,5.606,5.216,126,1,1965
+dgr,nn,1024,1024,1024,blas,devf,1965,1965,5.505,5.728,5.49 5.74 5.70 5.68 5.60 5.49 5.62 5.62 5.68 5.70 5.52 5.66 5.57 5.65 5.66 5.73 5.54 5.60 5.73 5.71 5.60
+dgp,nn,1024,1024,1024,blas,devf,1.0322,1.0000
+dgcsv,nn,1024,1024,1024,dg,devf,6.240,6.241,6.016,126,1,1965
+dgr,nn,1024,1024,1024,dg,devf,1965,1965,6.136,6.304,6.26 6.18 6.34 6.19 6.21 6.18 6.26 6.16 6.27 6.16 6.19 6.29 6.16 6.24 6.24 6.22 6.30 6.24 6.14 6.29 6.26
+dgp,nn,1024,1024,1024,dg,devf,1.1404,1.1063
+done nn 1024x1024x1024 in 0.8 s, 4.0 s since the start
+K30 width 1024x4096x1024/0 0
+signed FP64 pass 0 1024 4096 1024
+K31 path 1024x4096x1024/0 4
+signed FP64 pass 0 1024 4096 1024
+check nn 1024x4096x1024 k30: 0 elements off in 2 calls, max rel error 5.14e-06, first call 0.00 s
+check nn 1024x4096x1024 k31: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 lt: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 blas: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 dg: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1024x4096x1024 dev: plan 1 of 8, 0 elements off, max rel error 1.31e-05 | time of each plan over the mean of the plans: 0:0.849 1:0.761 2:0.890 3:0.922 4:0.990 5:1.139 6:1.369 7:1.085
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1024,4096,1024,k30,dev,11.200,11.205,10.784,126,1,1965
+dgr,nn,1024,4096,1024,k30,dev,1965,1965,11.136,11.272,11.33 11.31 11.12 11.18 11.25 11.25 11.23 11.23 11.14 11.17 11.17 11.18 11.17 11.26 11.15 11.09 11.18 11.28 11.25 11.20 11.17
+dgp,nn,1024,4096,1024,k30,dev,1.2420,1.1063
+kernels nn 1024x4096x1024 k30: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1024,4096,1024,k31,dev,10.112,10.145,9.920,126,1,1965
+dgr,nn,1024,4096,1024,k31,dev,1965,1965,10.080,10.176,10.21 10.19 10.13 10.21 10.10 10.11 10.16 10.10 10.14 10.11 10.14 10.11 10.16 10.08 10.08 10.05 10.08 10.11 10.08 10.10 10.10
+dgp,nn,1024,4096,1024,k31,dev,1.1206,0.9969
+kernels nn 1024x4096x1024 k31: 1 per call: void k31::pair_tile<128, 10, 64, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,1024,4096,1024,lt,dev,9.024,9.141,8.800,126,1,1965
+dgr,nn,1024,4096,1024,lt,dev,1965,1965,8.984,9.088,9.07 9.01 9.07 8.98 9.06 9.06 9.01 9.10 9.04 8.98 9.01 9.02 9.07 8.99 9.06 9.04 9.01 8.99 9.04 8.94 9.02
+dgp,nn,1024,4096,1024,lt,dev,1.0000,0.8878
+kernels nn 1024x4096x1024 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,4096,1024,blas,dev,10.144,10.205,9.888,126,1,1965
+dgr,nn,1024,4096,1024,blas,dev,1965,1965,10.016,10.272,10.24 10.13 10.16 10.11 10.26 10.21 10.13 10.08 10.21 10.32 10.18 10.03 10.06 10.13 10.05 10.27 10.13 10.19 10.11 9.98 10.18
+dgp,nn,1024,4096,1024,blas,dev,1.1263,1.0000
+kernels nn 1024x4096x1024 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,4096,1024,dg,dev,10.817,10.859,10.623,126,1,1965
+dgr,nn,1024,4096,1024,dg,dev,1965,1965,10.720,10.912,10.88 10.90 10.88 10.86 10.75 10.83 10.75 10.72 10.86 10.72 10.83 10.82 10.77 10.85 10.72 10.85 10.85 10.72 10.86 10.77 10.83
+dgp,nn,1024,4096,1024,dg,dev,1.1993,1.0645
+kernels nn 1024x4096x1024 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1024u
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:56 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1024x4096x1024 devf: plan 1 of 8, 0 elements off, max rel error 1.31e-05 | time of each plan over the mean of the plans: 0:0.854 1:0.758 2:0.904 3:0.936 4:0.992 5:1.148 6:1.327 7:1.074
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1024,4096,1024,k30,devf,11.904,11.953,11.584,126,1,1965
+dgr,nn,1024,4096,1024,k30,devf,1965,1965,11.776,12.064,11.90 11.87 11.79 11.84 11.86 12.03 11.87 11.87 11.90 11.90 11.86 11.98 11.98 11.73 11.94 11.89 11.82 11.90 11.92 11.98 12.03
+dgp,nn,1024,4096,1024,k30,devf,1.2338,1.0692
+dgcsv,nn,1024,4096,1024,k31,devf,10.800,10.851,10.623,126,1,1965
+dgr,nn,1024,4096,1024,k31,devf,1965,1965,10.720,10.944,10.78 10.82 10.75 10.75 10.91 10.80 10.80 10.82 10.86 10.85 10.74 10.74 10.82 10.74 10.78 10.80 10.82 10.83 10.77 10.86 10.77
+dgp,nn,1024,4096,1024,k31,devf,1.1198,0.9727
+dgcsv,nn,1024,4096,1024,lt,devf,9.632,9.727,9.472,126,1,1965
+dgr,nn,1024,4096,1024,lt,devf,1965,1965,9.568,9.728,9.65 9.62 9.65 9.65 9.70 9.62 9.70 9.71 9.63 9.62 9.66 9.63 9.57 9.63 9.70 9.63 9.62 9.65 9.74 9.58 9.62
+dgp,nn,1024,4096,1024,lt,devf,1.0000,0.8672
+dgcsv,nn,1024,4096,1024,blas,devf,11.120,11.147,10.784,126,1,1965
+dgr,nn,1024,4096,1024,blas,devf,1965,1965,11.000,11.240,11.07 11.07 11.18 11.15 11.14 11.09 11.10 11.20 11.06 11.10 11.10 11.26 11.15 11.01 11.14 11.14 11.09 11.07 11.22 11.09 11.17
+dgp,nn,1024,4096,1024,blas,devf,1.1531,1.0000
+dgcsv,nn,1024,4096,1024,dg,devf,11.744,11.755,11.520,126,1,1965
+dgr,nn,1024,4096,1024,dg,devf,1965,1965,11.648,11.840,11.70 11.82 11.70 11.71 11.74 11.79 11.65 11.70 11.73 11.68 11.76 11.70 11.66 11.70 11.68 11.79 11.82 11.71 11.73 11.87 11.81
+dgp,nn,1024,4096,1024,dg,devf,1.2143,1.0564
+done nn 1024x4096x1024 in 0.7 s, 4.7 s since the start
+K30 width 1000x512x1896/0 128
+signed FP64 pass 0 1000 512 1896
+K31 path 1000x512x1896/0 5
+signed FP64 pass 0 1000 512 1896
+check nn 1000x512x1896 k30: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 k31: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 lt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 blas: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 dg: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1000x512x1896 dev: plan 1 of 8, 0 elements off, max rel error 1.22e-06 | time of each plan over the mean of the plans: 0:0.916 1:0.846 2:1.086 3:0.983 4:0.985 5:0.980 6:1.131 7:1.041
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1000,512,1896,k30,dev,6.400,6.437,6.304,126,1,1965
+dgr,nn,1000,512,1896,k30,dev,1965,1965,6.368,6.496,6.43 6.45 6.42 6.45 6.43 6.38 6.42 6.46 6.50 6.42 6.37 6.42 6.50 6.40 6.40 6.40 6.40 6.53 6.37 6.40 6.40
+dgp,nn,1000,512,1896,k30,dev,1.2115,1.1297
+kernels nn 1000x512x1896 k30: 1 per call: void k30::tile<128, 6, 8, 8>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, int)
+dgcsv,nn,1000,512,1896,k31,dev,6.080,6.089,6.047,126,1,1965
+dgr,nn,1000,512,1896,k31,dev,1965,1965,6.080,6.112,6.11 6.08 6.10 6.06 6.10 6.08 6.08 6.08 6.10 6.10 6.10 6.08 6.10 6.11 6.08 6.11 6.08 6.08 6.10 6.10 6.08
+dgp,nn,1000,512,1896,k31,dev,1.1515,1.0733
+kernels nn 1000x512x1896 k31: 1 per call: void k31::pair_tile<256, 8, 8, false>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st)
+dgcsv,nn,1000,512,1896,lt,dev,5.312,5.279,4.992,126,1,1965
+dgr,nn,1000,512,1896,lt,dev,1965,1965,5.088,5.472,5.31 5.09 5.30 5.47 5.47 5.07 5.28 5.47 5.49 5.46 5.50 5.07 5.07 5.25 5.07 5.47 5.06 5.50 5.28 5.18 5.12
+dgp,nn,1000,512,1896,lt,dev,1.0000,0.9321
+kernels nn 1000x512x1896 lt: 1 per call: nvjet_sm100_tss_64x256_64x9_2x4_2cta_h_bz_NNT
+dgcsv,nn,1000,512,1896,blas,dev,5.664,5.681,5.376,126,1,1965
+dgr,nn,1000,512,1896,blas,dev,1965,1965,5.440,5.920,5.50 5.70 5.68 5.60 5.71 5.97 5.52 6.00 5.44 5.44 6.02 5.46 5.68 5.68 5.70 5.70 5.73 5.46 5.66 5.46 5.68
+dgp,nn,1000,512,1896,blas,dev,1.0728,1.0000
+kernels nn 1000x512x1896 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x2_2cta_h_bz_NNT
+dgcsv,nn,1000,512,1896,dg,dev,6.176,6.133,5.953,126,1,1965
+dgr,nn,1000,512,1896,dg,dev,1965,1965,6.016,6.208,6.21 6.21 6.18 6.21 6.02 5.98 6.16 6.02 6.00 6.19 6.08 6.19 6.10 6.18 6.10 6.02 6.18 6.10 6.21 6.18 6.18
+dgp,nn,1000,512,1896,dg,dev,1.1687,1.0874
+kernels nn 1000x512x1896 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1896u
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+lt nn 1000x512x1896 devf: plan 1 of 8, 0 elements off, max rel error 1.22e-06 | time of each plan over the mean of the plans: 0:0.927 1:0.877 2:1.051 3:1.003 4:0.953 5:0.962 6:1.163 7:1.060
+USDT:2026-12-17 06:26:57 5:5 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-17 06:26:58 5:5 SyncActivityProfilerHandler.cpp:46] profiler_stop
+dgcsv,nn,1000,512,1896,k30,devf,6.655,6.658,6.432,126,1,1965
+dgr,nn,1000,512,1896,k30,devf,1965,1965,6.560,6.719,6.69 6.72 6.65 6.59 6.64 6.77 6.61 6.65 6.61 6.69 6.67 6.67 6.64 6.65 6.64 6.69 6.59 6.61 6.65 6.75 6.65
+dgp,nn,1000,512,1896,k30,devf,1.1364,1.0686
+dgcsv,nn,1000,512,1896,k31,devf,6.463,6.475,6.271,126,1,1965
+dgr,nn,1000,512,1896,k31,devf,1965,1965,6.399,6.527,6.48 6.48 6.48 6.51 6.53 6.45 6.46 6.46 6.48 6.46 6.48 6.49 6.45 6.42 6.45 6.46 6.48 6.48 6.59 6.45 6.45
+dgp,nn,1000,512,1896,k31,devf,1.1037,1.0387
+dgcsv,nn,1000,512,1896,lt,devf,5.856,5.888,5.504,126,1,1965
+dgr,nn,1000,512,1896,lt,devf,1965,1965,5.783,6.015,5.86 6.02 5.92 5.89 5.82 5.87 5.79 5.86 5.89 5.86 5.84 5.97 5.79 5.81 5.97 6.03 5.86 5.74 5.98 5.84 5.90
+dgp,nn,1000,512,1896,lt,devf,1.0000,0.9436
+dgcsv,nn,1000,512,1896,blas,devf,6.239,6.195,5.728,126,1,1965
+dgr,nn,1000,512,1896,blas,devf,1965,1965,6.016,6.344,6.24 6.29 6.27 6.03 6.22 6.16 6.14 6.27 6.24 6.29 6.02 6.21 6.10 6.27 6.30 5.98 6.22 6.32 6.38 6.21 6.08
+dgp,nn,1000,512,1896,blas,devf,1.0598,1.0000
+dgcsv,nn,1000,512,1896,dg,devf,6.399,6.424,6.271,126,1,1965
+dgr,nn,1000,512,1896,dg,devf,1965,1965,6.367,6.472,6.50 6.42 6.34 6.40 6.37 6.40 6.38 6.40 6.46 6.43 6.42 6.42 6.38 6.42 6.37 6.38 6.40 6.37 6.40 6.38 6.38
+dgp,nn,1000,512,1896,dg,devf,1.0929,1.0284
+done nn 1000x512x1896 in 0.7 s, 5.4 s since the start
+ALL CHECKS PASSED
+[mrun] exit 0 after 10.7 s

@@ -1,0 +1,29 @@
+diff --git a/deep_gemm/epilogue/sm100_store_cd.cuh b/deep_gemm/epilogue/sm100_store_cd.cuh
+index 9e08201..1820521 100644
+--- a/deep_gemm/epilogue/sm100_store_cd.cuh
++++ b/deep_gemm/epilogue/sm100_store_cd.cuh
+@@ -84,7 +84,11 @@ sm100_store_cd(smem_t& smem, uint32_t& tma_stage_idx,
+ 
+             // Iterate over TMEM loads: each covers one swizzled bank group per lane, or one
+             // complete SF group per lane (one row, `kSFGranN` columns) with FP8 output
+-            constexpr uint32_t kNumElemsPerLoad = kIsFP8Output ? kSFGranN : kNumElemsPerBankGroup;
++            // Read an entire FP32 store atom before waiting on TMEM.
++            constexpr bool kWide = STORE_BLOCK_N == 32 and kGemmType == GemmType::Normal and not kWithAccumulation and
++                cute::is_same_v<cd_dtype_t, float> and cute::is_same_v<epilogue_operator_t, operators::Identity> and
++                cute::is_same_v<decltype(smem.a[0][0]), cutlass::bfloat16_t&> and kNumOverlappedTmemCols == 0;
++            constexpr uint32_t kNumElemsPerLoad = kWide ? STORE_BLOCK_N : kIsFP8Output ? kSFGranN : kNumElemsPerBankGroup;
+             constexpr uint32_t kNumLoads = STORE_BLOCK_N / kNumElemsPerLoad;
+             constexpr auto kNumOverlapLoads = math::constexpr_ceil_div(kNumOverlappedTmemCols, kNumElemsPerLoad);
+             DG_STATIC_ASSERT(kNumOverlapLoads <= kNumLoads, "The first store block must cover all overlapped columns");
+@@ -159,7 +163,10 @@ sm100_store_cd(smem_t& smem, uint32_t& tma_stage_idx,
+                     else
+                         epilogue_operator.store_sf(row_idx, n_idx + load_idx * kSFGranN, batch_idx, static_cast<uint8_t>(sf_exp.x));
+                 } else if constexpr (cute::is_same_v<cd_dtype_t, float>) {
+-                    ptx::st_shared(get_swizzled_smem_ptr(load_idx), values[0], values[1], values[2], values[3]);
++                    #pragma unroll
++                    for (uint32_t j = 0; j < kNumElemsPerLoad; j += 4)
++                        ptx::st_shared(get_swizzled_smem_ptr((load_idx * kNumElemsPerLoad + j) / 4),
++                                       values[j], values[j+1], values[j+2], values[j+3]);
+                 } else {
+                     uint32_t packed[4];
+                     epilogue_operator.template cast_bf16<false>(values, packed, n_idx + load_idx * kNumElemsPerLoad, lane_idx);

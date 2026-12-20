@@ -1,0 +1,518 @@
+built bench and bench_trace from cuda/k25
+17969
+[mrun] exit 0 after 115.0 s
+NVIDIA B200, 1000.00 W, 47.41
+== 4096 cubed
+probe 0: latency of a warm line, ns per read: fastest 26, slowest 68
+probe 1: latency of a warm line, ns per read: fastest 26, slowest 78
+probe 2: latency of a warm line, ns per read: fastest 26, slowest 92
+layout: 2 lists of clusters, of 35 and 39
+plan 4096x4096x4096 k25: tiles 16 x 16, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 808 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x4096x4096 k25:d2: tiles 16 x 16, 64 k steps, deal 2 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 808 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x4096x4096 k25:d4: tiles 16 x 16, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 76% of the steps shared, copies 830 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x4096x4096 k25:g2: tiles 16 x 16, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 809 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x4096x4096 k25:g2:p24: tiles 16 x 16, 64 k steps, deal 24 quantum 0 band 0 wave 0 gap 0: 74 of 74 clusters, busiest 0.0 steps (mean 0.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 0, stagger 320 pause 1300
+plan 4096x4096x4096 k25:g2:d2: tiles 16 x 16, 64 k steps, deal 2 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 808 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x4096x4096 k25:g2:d4: tiles 16 x 16, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 76% of the steps shared, copies 829 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x4096x4096 k25:g2:tr1: tiles 16 x 16, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 809 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+csv,nn,4096,4096,4096,k25:g2:p24,0,91.5655,40.546,1560,425,1838
+csv,nn,4096,4096,4096,k25:g2:d2,0,95.0747,39.121,1522,593,1768
+csv,nn,4096,4096,4096,k25:g2,0,94.2135,41.367,1507,734,1835
+csv,nn,4096,4096,4096,k25:g2:tr1,0,93.6391,40.770,1507,879,1821
+csv,nn,4096,4096,4096,blas,0,102.7183,40.510,1537,998,1704
+csv,nn,4096,4096,4096,k25:d4,0,105.0453,39.506,1552,992,1649
+csv,nn,4096,4096,4096,k25:d2,0,103.8635,38.138,1387,995,1648
+csv,nn,4096,4096,4096,k24,0,93.3130,47.109,1507,990,1851
+csv,nn,4096,4096,4096,k25,0,95.6307,41.152,1492,991,1806
+csv,nn,4096,4096,4096,k25:g2:d4,0,102.5491,38.143,1567,988,1632
+csv,nn,4096,4096,4096,k25:g2:d4,1,102.2571,37.728,1560,988,1632
+csv,nn,4096,4096,4096,k25,1,95.9755,41.061,1485,990,1806
+csv,nn,4096,4096,4096,k25:d4,1,105.8726,40.318,1552,986,1649
+csv,nn,4096,4096,4096,k25:g2:p24,1,92.8588,40.365,1507,990,1838
+csv,nn,4096,4096,4096,k25:g2:d2,1,97.2240,40.689,1470,994,1768
+csv,nn,4096,4096,4096,k25:g2:tr1,1,93.6584,40.809,1522,992,1821
+csv,nn,4096,4096,4096,blas,1,103.0276,41.822,1567,990,1704
+csv,nn,4096,4096,4096,k25:g2,1,93.0831,40.653,1507,995,1835
+csv,nn,4096,4096,4096,k25:d2,1,101.2675,35.588,1522,1009,1648
+csv,nn,4096,4096,4096,k24,1,92.7785,46.293,1507,997,1851
+csv,nn,4096,4096,4096,k25:g2:tr1,2,93.1285,40.727,1522,996,1821
+csv,nn,4096,4096,4096,k25:g2,2,93.7014,41.646,1507,1002,1835
+csv,nn,4096,4096,4096,k25:g2:d4,2,102.6764,37.863,1567,987,1632
+csv,nn,4096,4096,4096,k24,2,92.2282,45.942,1500,990,1851
+csv,nn,4096,4096,4096,k25:g2:p24,2,93.9974,41.253,1500,992,1838
+csv,nn,4096,4096,4096,k25:d2,2,102.4190,37.482,1447,997,1648
+csv,nn,4096,4096,4096,k25:g2:d2,2,97.1918,40.632,1485,991,1768
+csv,nn,4096,4096,4096,k25:d4,2,104.2166,39.113,1560,993,1649
+csv,nn,4096,4096,4096,blas,2,102.5475,40.406,1552,991,1704
+csv,nn,4096,4096,4096,k25,2,96.6022,41.622,1485,991,1806
+csv,nn,4096,4096,4096,blas,3,103.0895,40.996,1552,986,1704
+csv,nn,4096,4096,4096,k25:g2:d4,3,103.0151,39.207,1582,982,1632
+csv,nn,4096,4096,4096,k25:d4,3,104.0346,38.859,1537,987,1649
+csv,nn,4096,4096,4096,k25:g2:p24,3,94.0884,41.252,1500,987,1838
+csv,nn,4096,4096,4096,k25,3,96.4172,41.456,1485,989,1806
+csv,nn,4096,4096,4096,k25:d2,3,103.9408,38.948,1402,994,1648
+csv,nn,4096,4096,4096,k24,3,92.1922,46.607,1530,993,1851
+csv,nn,4096,4096,4096,k25:g2,3,93.1940,40.807,1515,992,1835
+csv,nn,4096,4096,4096,k25:g2:d2,3,97.3678,40.802,1470,992,1768
+csv,nn,4096,4096,4096,k25:g2:tr1,3,93.8167,40.801,1515,988,1821
+csv,nn,4096,4096,4096,k25:g2:d2,4,97.2518,40.664,1485,991,1768
+csv,nn,4096,4096,4096,k25:d2,4,104.1484,38.936,1395,995,1648
+csv,nn,4096,4096,4096,k24,4,92.3372,46.179,1507,989,1851
+csv,nn,4096,4096,4096,blas,4,102.8248,41.035,1545,987,1704
+csv,nn,4096,4096,4096,k25:g2,4,93.6934,41.113,1507,988,1835
+csv,nn,4096,4096,4096,k25:d4,4,105.9678,39.732,1515,985,1649
+csv,nn,4096,4096,4096,k25:g2:d4,4,103.1428,38.319,1567,986,1632
+csv,nn,4096,4096,4096,k25:g2:tr1,4,93.8662,40.738,1507,989,1821
+csv,nn,4096,4096,4096,k25,4,96.5329,41.540,1485,993,1806
+csv,nn,4096,4096,4096,k25:g2:p24,4,93.8230,41.245,1515,991,1838
+sum 4096x4096x4096       blas                            102.825 us    1337 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1552 MHz
+sum 4096x4096x4096       k24                              92.337 us    1488 TFLOPS  time / fastest cuBLAS 0.8994 (0.8943 to 0.9084)  clock 1507 MHz
+sum 4096x4096x4096       k25                              96.417 us    1425 TFLOPS  time / fastest cuBLAS 0.9353 (0.9310 to 0.9420)  clock 1485 MHz
+sum 4096x4096x4096       k25:d2                          103.864 us    1323 TFLOPS  time / fastest cuBLAS 1.0083 (0.9829 to 1.0129)  clock 1402 MHz
+sum 4096x4096x4096       k25:d4                          105.045 us    1308 TFLOPS  time / fastest cuBLAS 1.0227 (1.0092 to 1.0306)  clock 1552 MHz
+sum 4096x4096x4096       k25:g2                           93.693 us    1467 TFLOPS  time / fastest cuBLAS 0.9112 (0.9035 to 0.9172)  clock 1507 MHz
+sum 4096x4096x4096       k25:g2:p24                       93.823 us    1465 TFLOPS  time / fastest cuBLAS 0.9125 (0.8914 to 0.9166)  clock 1507 MHz
+sum 4096x4096x4096       k25:g2:d2                        97.224 us    1414 TFLOPS  time / fastest cuBLAS 0.9445 (0.9256 to 0.9478)  clock 1485 MHz
+sum 4096x4096x4096       k25:g2:d4                       102.676 us    1339 TFLOPS  time / fastest cuBLAS 0.9993 (0.9925 to 1.0031)  clock 1567 MHz
+sum 4096x4096x4096       k25:g2:tr1                       93.658 us    1467 TFLOPS  time / fastest cuBLAS 0.9101 (0.9082 to 0.9129)  clock 1515 MHz
+ALL CHECKS PASSED
+exit 0 (nn 4096x4096x4096)
+== sizes that do not fit in L2: waves along the path, or row by row without waves
+probe 0: latency of a warm line, ns per read: fastest 26, slowest 68
+probe 1: latency of a warm line, ns per read: fastest 26, slowest 86
+probe 2: latency of a warm line, ns per read: fastest 26, slowest 92
+layout: 2 lists of clusters, of 35 and 39
+plan 6144x6144x6144 k25: tiles 24 x 24, 96 k steps, deal 1 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 83% of the steps shared, copies 2742 MB, stores 144 MB, most items 8, stagger 320 pause 1300
+plan 6144x6144x6144 k25:g2: tiles 24 x 24, 96 k steps, deal 1 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 84% of the steps shared, copies 2732 MB, stores 144 MB, most items 8, stagger 320 pause 1300
+plan 6144x6144x6144 k25:wave0: tiles 24 x 24, 96 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 2654 MB, stores 144 MB, most items 8, stagger 320 pause 1300
+plan 6144x6144x6144 k25:g2:wave0: tiles 24 x 24, 96 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 2655 MB, stores 144 MB, most items 8, stagger 320 pause 1300
+plan 6144x6144x6144 k25:g2:wave0:d4: tiles 24 x 24, 96 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 2655 MB, stores 144 MB, most items 8, stagger 320 pause 1300
+plan 6144x6144x6144 k25:g2:wave1: tiles 24 x 24, 96 k steps, deal 1 quantum 0 band 8 wave 1 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 30% of the steps shared, copies 3199 MB, stores 144 MB, most items 8, stagger 320 pause 1300
+csv,nn,6144,6144,6144,k25:g2:wave0,0,311.0041,2.864,1500,377,359
+csv,nn,6144,6144,6144,k25,0,315.9109,2.888,1477,514,345
+csv,nn,6144,6144,6144,k25:g2:wave0:d4,0,312.4153,2.709,1417,587,360
+csv,nn,6144,6144,6144,blas,0,331.0782,7.829,1305,722,351
+csv,nn,6144,6144,6144,k25:wave0,0,321.1647,2.570,1395,871,354
+csv,nn,6144,6144,6144,k25:g2,0,327.9632,2.540,1395,946,348
+csv,nn,6144,6144,6144,k25:g2:wave1,0,335.8440,2.769,1350,1004,340
+csv,nn,6144,6144,6144,k25:g2:wave0:d4,1,316.9029,2.599,1387,1000,360
+csv,nn,6144,6144,6144,blas,1,323.1781,7.812,1387,994,351
+csv,nn,6144,6144,6144,k25:wave0,1,321.3069,2.670,1395,991,354
+csv,nn,6144,6144,6144,k25:g2:wave0,1,317.3080,2.760,1402,993,359
+csv,nn,6144,6144,6144,k25:g2,1,329.2537,2.910,1387,994,348
+csv,nn,6144,6144,6144,k25:g2:wave1,1,336.8304,2.803,1357,993,340
+csv,nn,6144,6144,6144,k25,1,329.3914,2.725,1387,993,345
+csv,nn,6144,6144,6144,k25:g2:wave1,2,335.4000,2.529,1357,991,340
+csv,nn,6144,6144,6144,k25:g2:wave0,2,317.1840,2.627,1402,989,359
+csv,nn,6144,6144,6144,k25:g2:wave0:d4,2,319.8890,2.602,1395,993,360
+csv,nn,6144,6144,6144,k25:wave0,2,324.0138,2.709,1395,993,354
+csv,nn,6144,6144,6144,blas,2,324.7671,7.695,1357,993,351
+csv,nn,6144,6144,6144,k25:g2,2,329.1963,2.622,1395,993,348
+csv,nn,6144,6144,6144,k25,2,328.9090,2.676,1387,993,345
+sum 6144x6144x6144       blas                            324.767 us    1428 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1357 MHz
+sum 6144x6144x6144       k25                             328.909 us    1410 TFLOPS  time / fastest cuBLAS 1.0128 (0.9542 to 1.0192)  clock 1387 MHz
+sum 6144x6144x6144       k25:g2                          329.196 us    1409 TFLOPS  time / fastest cuBLAS 1.0136 (0.9906 to 1.0188)  clock 1395 MHz
+sum 6144x6144x6144       k25:wave0                       321.307 us    1444 TFLOPS  time / fastest cuBLAS 0.9942 (0.9701 to 0.9977)  clock 1395 MHz
+sum 6144x6144x6144       k25:g2:wave0                    317.184 us    1462 TFLOPS  time / fastest cuBLAS 0.9767 (0.9394 to 0.9818)  clock 1402 MHz
+sum 6144x6144x6144       k25:g2:wave0:d4                 316.903 us    1464 TFLOPS  time / fastest cuBLAS 0.9806 (0.9436 to 0.9850)  clock 1395 MHz
+sum 6144x6144x6144       k25:g2:wave1                    335.844 us    1381 TFLOPS  time / fastest cuBLAS 1.0327 (1.0144 to 1.0422)  clock 1357 MHz
+plan 8192x8192x8192 k25: tiles 32 x 32, 128 k steps, deal 1 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 86% of the steps shared, copies 6434 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x8192x8192 k25:g2: tiles 32 x 32, 128 k steps, deal 1 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 88% of the steps shared, copies 6397 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x8192x8192 k25:wave0: tiles 32 x 32, 128 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 97% of the steps shared, copies 6209 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x8192x8192 k25:g2:wave0: tiles 32 x 32, 128 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 96% of the steps shared, copies 6218 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x8192x8192 k25:g2:wave0:d4: tiles 32 x 32, 128 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 96% of the steps shared, copies 6218 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x8192x8192 k25:g2:wave1: tiles 32 x 32, 128 k steps, deal 1 quantum 0 band 8 wave 1 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 28% of the steps shared, copies 7626 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+csv,nn,8192,8192,8192,k25:g2:wave0,0,724.1351,2.846,1477,953,152
+csv,nn,8192,8192,8192,k25,0,736.9065,2.590,1402,959,149
+csv,nn,8192,8192,8192,k25:g2:wave0:d4,0,766.8750,2.711,1305,961,153
+csv,nn,8192,8192,8192,blas,0,754.1398,7.794,1335,959,151
+csv,nn,8192,8192,8192,k25:wave0,0,753.9620,2.606,1350,959,150
+csv,nn,8192,8192,8192,k25:g2,0,752.5703,2.894,1380,962,151
+csv,nn,8192,8192,8192,k25:g2:wave1,0,791.6207,2.612,1252,986,142
+csv,nn,8192,8192,8192,k25:g2:wave0:d4,1,749.2158,2.619,1350,985,153
+csv,nn,8192,8192,8192,blas,1,753.1539,7.881,1350,981,151
+csv,nn,8192,8192,8192,k25:wave0,1,756.6383,3.110,1350,984,150
+csv,nn,8192,8192,8192,k25:g2:wave0,1,751.1322,2.510,1350,983,152
+csv,nn,8192,8192,8192,k25:g2,1,751.0510,3.660,1387,983,151
+csv,nn,8192,8192,8192,k25:g2:wave1,1,820.4241,3.075,1267,982,142
+csv,nn,8192,8192,8192,k25,1,757.7273,2.642,1357,990,149
+csv,nn,8192,8192,8192,k25:g2:wave1,2,822.8957,3.127,1267,991,142
+csv,nn,8192,8192,8192,k25:g2:wave0,2,744.8931,2.604,1372,984,152
+csv,nn,8192,8192,8192,k25:g2:wave0:d4,2,751.0645,2.586,1357,986,153
+csv,nn,8192,8192,8192,k25:wave0,2,759.0468,2.683,1320,987,150
+csv,nn,8192,8192,8192,blas,2,753.0238,7.745,1320,986,151
+csv,nn,8192,8192,8192,k25:g2,2,752.2255,3.239,1372,989,151
+csv,nn,8192,8192,8192,k25,2,751.0005,2.628,1395,991,149
+sum 8192x8192x8192       blas                            753.154 us    1460 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1335 MHz
+sum 8192x8192x8192       k25                             751.000 us    1464 TFLOPS  time / fastest cuBLAS 0.9973 (0.9771 to 1.0061)  clock 1395 MHz
+sum 8192x8192x8192       k25:g2                          752.225 us    1462 TFLOPS  time / fastest cuBLAS 0.9979 (0.9972 to 0.9989)  clock 1380 MHz
+sum 8192x8192x8192       k25:wave0                       756.638 us    1453 TFLOPS  time / fastest cuBLAS 1.0046 (0.9998 to 1.0080)  clock 1350 MHz
+sum 8192x8192x8192       k25:g2:wave0                    744.893 us    1476 TFLOPS  time / fastest cuBLAS 0.9892 (0.9602 to 0.9973)  clock 1372 MHz
+sum 8192x8192x8192       k25:g2:wave0:d4                 751.064 us    1464 TFLOPS  time / fastest cuBLAS 0.9974 (0.9948 to 1.0169)  clock 1350 MHz
+sum 8192x8192x8192       k25:g2:wave1                    820.424 us    1340 TFLOPS  time / fastest cuBLAS 1.0893 (1.0497 to 1.0928)  clock 1267 MHz
+plan 4096x8192x4096 k25: tiles 16 x 16, 128 k steps, deal 2 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1616 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x8192x4096 k25:g2: tiles 16 x 16, 128 k steps, deal 2 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1616 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x8192x4096 k25:wave0: tiles 16 x 16, 128 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1616 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x8192x4096 k25:g2:wave0: tiles 16 x 16, 128 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1617 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x8192x4096 k25:g2:wave0:d4: tiles 16 x 16, 128 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 512.0 steps (mean 442.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 1637 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x8192x4096 k25:g2:wave1: tiles 16 x 16, 128 k steps, deal 2 quantum 0 band 8 wave 1 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 32% of the steps shared, copies 1885 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+csv,nn,4096,8192,4096,k25:g2:wave0,0,185.1523,2.858,1665,969,498
+csv,nn,4096,8192,4096,k25,0,210.2881,2.792,1290,976,502
+csv,nn,4096,8192,4096,k25:g2:wave0:d4,0,221.6297,3.008,1305,958,436
+csv,nn,4096,8192,4096,blas,0,197.2285,8.131,1567,965,449
+csv,nn,4096,8192,4096,k25:wave0,0,195.8991,2.649,1380,968,498
+csv,nn,4096,8192,4096,k25:g2,0,209.2770,3.112,1312,972,496
+csv,nn,4096,8192,4096,k25:g2:wave1,0,213.5466,2.686,1237,963,484
+csv,nn,4096,8192,4096,k25:g2:wave0:d4,1,211.5336,2.581,1522,973,436
+csv,nn,4096,8192,4096,blas,1,201.4800,9.796,1552,975,449
+csv,nn,4096,8192,4096,k25:wave0,1,196.6020,2.746,1395,978,498
+csv,nn,4096,8192,4096,k25:g2:wave0,1,194.8048,2.767,1387,991,498
+csv,nn,4096,8192,4096,k25:g2,1,214.7314,2.656,1267,983,496
+csv,nn,4096,8192,4096,k25:g2:wave1,1,206.7478,2.856,1357,980,484
+csv,nn,4096,8192,4096,k25,1,210.9135,2.712,1290,985,502
+csv,nn,4096,8192,4096,k25:g2:wave1,2,207.7569,3.075,1312,988,484
+csv,nn,4096,8192,4096,k25:g2:wave0,2,195.7978,3.118,1380,992,498
+csv,nn,4096,8192,4096,k25:g2:wave0:d4,2,202.2402,2.883,1485,981,436
+csv,nn,4096,8192,4096,k25:wave0,2,188.8252,2.826,1515,988,498
+csv,nn,4096,8192,4096,blas,2,225.1991,7.994,1305,979,449
+csv,nn,4096,8192,4096,k25:g2,2,200.4852,3.042,1485,989,496
+csv,nn,4096,8192,4096,k25,2,212.2109,2.994,1305,987,502
+sum 4096x8192x4096       blas                            201.480 us    1364 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1552 MHz
+sum 4096x8192x4096       k25                             210.914 us    1303 TFLOPS  time / fastest cuBLAS 1.0468 (0.9423 to 1.0662)  clock 1290 MHz
+sum 4096x8192x4096       k25:g2                          209.277 us    1313 TFLOPS  time / fastest cuBLAS 1.0611 (0.8903 to 1.0658)  clock 1312 MHz
+sum 4096x8192x4096       k25:wave0                       195.899 us    1403 TFLOPS  time / fastest cuBLAS 0.9758 (0.8385 to 0.9933)  clock 1395 MHz
+sum 4096x8192x4096       k25:g2:wave0                    194.805 us    1411 TFLOPS  time / fastest cuBLAS 0.9388 (0.8694 to 0.9669)  clock 1387 MHz
+sum 4096x8192x4096       k25:g2:wave0:d4                 211.534 us    1299 TFLOPS  time / fastest cuBLAS 1.0499 (0.8981 to 1.1237)  clock 1485 MHz
+sum 4096x8192x4096       k25:g2:wave1                    207.757 us    1323 TFLOPS  time / fastest cuBLAS 1.0261 (0.9225 to 1.0827)  clock 1312 MHz
+plan 8192x4096x8192 k25: tiles 32 x 32, 64 k steps, deal 1 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 896.0 steps (mean 885.6), 0 cut tiles in 0 pieces, 73% of the steps shared, copies 3350 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x4096x8192 k25:g2: tiles 32 x 32, 64 k steps, deal 1 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 896.0 steps (mean 885.6), 0 cut tiles in 0 pieces, 76% of the steps shared, copies 3313 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x4096x8192 k25:wave0: tiles 32 x 32, 64 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 896.0 steps (mean 885.6), 0 cut tiles in 0 pieces, 95% of the steps shared, copies 3125 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x4096x8192 k25:g2:wave0: tiles 32 x 32, 64 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 896.0 steps (mean 885.6), 0 cut tiles in 0 pieces, 94% of the steps shared, copies 3130 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x4096x8192 k25:g2:wave0:d4: tiles 32 x 32, 64 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 896.0 steps (mean 885.6), 0 cut tiles in 0 pieces, 94% of the steps shared, copies 3130 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+plan 8192x4096x8192 k25:g2:wave1: tiles 32 x 32, 64 k steps, deal 1 quantum 0 band 8 wave 1 gap 20: 74 of 74 clusters, busiest 896.0 steps (mean 885.6), 0 cut tiles in 0 pieces, 23% of the steps shared, copies 3862 MB, stores 256 MB, most items 14, stagger 320 pause 1300
+csv,nn,8192,4096,8192,k25:g2:wave0,0,383.9061,2.645,1387,967,300
+csv,nn,8192,4096,8192,k25,0,390.0126,2.727,1387,977,288
+csv,nn,8192,4096,8192,k25:g2:wave0:d4,0,389.9201,2.811,1305,975,299
+csv,nn,8192,4096,8192,blas,0,381.4216,7.727,1350,978,255
+csv,nn,8192,4096,8192,k25:wave0,0,386.5081,2.653,1320,972,299
+csv,nn,8192,4096,8192,k25:g2,0,384.1566,2.984,1402,972,301
+csv,nn,8192,4096,8192,k25:g2:wave1,0,378.3007,3.131,1395,996,302
+csv,nn,8192,4096,8192,k25:g2:wave0:d4,1,388.6224,2.558,1350,996,299
+csv,nn,8192,4096,8192,blas,1,381.0914,7.567,1342,994,255
+csv,nn,8192,4096,8192,k25:wave0,1,387.3615,2.838,1342,994,299
+csv,nn,8192,4096,8192,k25:g2:wave0,1,386.1488,3.079,1357,994,300
+csv,nn,8192,4096,8192,k25:g2,1,386.0708,2.822,1395,992,301
+csv,nn,8192,4096,8192,k25:g2:wave1,1,379.7306,2.672,1395,992,302
+csv,nn,8192,4096,8192,k25,1,396.0334,2.651,1357,991,288
+csv,nn,8192,4096,8192,k25:g2:wave1,2,380.8236,2.868,1395,989,302
+csv,nn,8192,4096,8192,k25:g2:wave0,2,386.9718,3.086,1350,990,300
+csv,nn,8192,4096,8192,k25:g2:wave0:d4,2,386.8531,3.232,1350,990,299
+csv,nn,8192,4096,8192,k25:wave0,2,389.5858,3.133,1335,992,299
+csv,nn,8192,4096,8192,blas,2,379.6859,8.022,1342,992,255
+csv,nn,8192,4096,8192,k25:g2,2,385.8302,2.828,1395,988,301
+csv,nn,8192,4096,8192,k25,2,396.2431,2.845,1357,991,288
+sum 8192x4096x8192       blas                            381.091 us    1443 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1342 MHz
+sum 8192x4096x8192       k25                             396.033 us    1388 TFLOPS  time / fastest cuBLAS 1.0392 (1.0225 to 1.0436)  clock 1357 MHz
+sum 8192x4096x8192       k25:g2                          385.830 us    1425 TFLOPS  time / fastest cuBLAS 1.0131 (1.0072 to 1.0162)  clock 1395 MHz
+sum 8192x4096x8192       k25:wave0                       387.362 us    1419 TFLOPS  time / fastest cuBLAS 1.0165 (1.0133 to 1.0261)  clock 1335 MHz
+sum 8192x4096x8192       k25:g2:wave0                    386.149 us    1424 TFLOPS  time / fastest cuBLAS 1.0133 (1.0065 to 1.0192)  clock 1357 MHz
+sum 8192x4096x8192       k25:g2:wave0:d4                 388.622 us    1415 TFLOPS  time / fastest cuBLAS 1.0198 (1.0189 to 1.0223)  clock 1350 MHz
+sum 8192x4096x8192       k25:g2:wave1                    379.731 us    1448 TFLOPS  time / fastest cuBLAS 0.9964 (0.9918 to 1.0030)  clock 1395 MHz
+ALL CHECKS PASSED
+exit 0 (nn 6144x6144x6144,8192x8192x8192,4096x8192x4096,8192x4096x8192)
+== sizes that fit in L2
+probe 0: latency of a warm line, ns per read: fastest 26, slowest 68
+probe 1: latency of a warm line, ns per read: fastest 26, slowest 86
+probe 2: latency of a warm line, ns per read: fastest 26, slowest 82
+layout: 2 lists of clusters, of 35 and 39
+plan 3072x3072x3072 k25:d1: tiles 12 x 12, 48 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2, stagger 320 pause 1300
+plan 3072x3072x3072 k25:d4: tiles 12 x 12, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2, stagger 320 pause 1300
+plan 3072x3072x3072 k25:d5: tiles 12 x 12, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2, stagger 320 pause 1300
+plan 3072x3072x3072 k25:g2:d1: tiles 12 x 12, 48 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2, stagger 320 pause 1300
+plan 3072x3072x3072 k25:g2:d4: tiles 12 x 12, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2, stagger 320 pause 1300
+plan 3072x3072x3072 k25:g2:d5: tiles 12 x 12, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2, stagger 320 pause 1300
+csv,nn,3072,3072,3072,k25:g2:d4,0,41.1012,25.715,1695,436,2736
+csv,nn,3072,3072,3072,k25:g2:d5,0,41.1496,25.543,1717,493,2736
+csv,nn,3072,3072,3072,k25:g2:d1,0,42.7129,26.698,1635,629,2739
+csv,nn,3072,3072,3072,k25:d1,0,43.8157,26.818,1635,697,2649
+csv,nn,3072,3072,3072,blas,0,41.6074,25.945,1537,842,2764
+csv,nn,3072,3072,3072,k25:d5,0,43.2430,26.827,1635,974,2681
+csv,nn,3072,3072,3072,k25:d4,0,43.1670,26.572,1642,993,2668
+csv,nn,3072,3072,3072,k22,0,42.0581,26.323,1575,986,2743
+csv,nn,3072,3072,3072,k25:g2:d5,1,42.1850,26.393,1642,978,2736
+csv,nn,3072,3072,3072,k25:d4,1,43.3180,26.617,1635,983,2668
+csv,nn,3072,3072,3072,k25:g2:d1,1,42.0370,26.525,1657,977,2739
+csv,nn,3072,3072,3072,k25:g2:d4,1,42.0352,26.232,1657,981,2736
+csv,nn,3072,3072,3072,k25:d1,1,43.8419,26.819,1635,984,2649
+csv,nn,3072,3072,3072,blas,1,41.6156,25.908,1635,989,2764
+csv,nn,3072,3072,3072,k25:d5,1,43.8482,27.362,1620,983,2681
+csv,nn,3072,3072,3072,k22,1,42.0613,26.242,1567,985,2743
+csv,nn,3072,3072,3072,blas,2,41.8347,26.168,1545,987,2764
+csv,nn,3072,3072,3072,k25:g2:d4,2,42.2725,26.469,1642,982,2736
+csv,nn,3072,3072,3072,k25:d5,2,42.9928,26.498,1635,983,2681
+csv,nn,3072,3072,3072,k25:g2:d5,2,41.9950,26.204,1657,980,2736
+csv,nn,3072,3072,3072,k25:d4,2,43.3144,26.611,1635,985,2668
+csv,nn,3072,3072,3072,k22,2,41.9961,26.163,1590,987,2743
+csv,nn,3072,3072,3072,k25:d1,2,43.7291,26.735,1650,981,2649
+csv,nn,3072,3072,3072,k25:g2:d1,2,42.0424,26.462,1657,986,2739
+sum 3072x3072x3072       blas                             41.616 us    1393 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1545 MHz
+sum 3072x3072x3072       k22                              42.058 us    1379 TFLOPS  time / fastest cuBLAS 1.0107 (1.0039 to 1.0108)  clock 1575 MHz
+sum 3072x3072x3072       k25:d1                           43.816 us    1323 TFLOPS  time / fastest cuBLAS 1.0531 (1.0453 to 1.0535)  clock 1635 MHz
+sum 3072x3072x3072       k25:d4                           43.314 us    1339 TFLOPS  time / fastest cuBLAS 1.0375 (1.0354 to 1.0409)  clock 1635 MHz
+sum 3072x3072x3072       k25:d5                           43.243 us    1341 TFLOPS  time / fastest cuBLAS 1.0393 (1.0277 to 1.0536)  clock 1635 MHz
+sum 3072x3072x3072       k25:g2:d1                        42.042 us    1379 TFLOPS  time / fastest cuBLAS 1.0101 (1.0050 to 1.0266)  clock 1657 MHz
+sum 3072x3072x3072       k25:g2:d4                        42.035 us    1379 TFLOPS  time / fastest cuBLAS 1.0101 (0.9878 to 1.0105)  clock 1657 MHz
+sum 3072x3072x3072       k25:g2:d5                        41.995 us    1381 TFLOPS  time / fastest cuBLAS 1.0038 (0.9890 to 1.0137)  clock 1657 MHz
+plan 4096x1024x4096 k25:d1: tiles 16 x 16, 16 k steps, deal 1 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4, stagger 293 pause 685
+plan 4096x1024x4096 k25:d4: tiles 16 x 16, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 211 MB, stores 64 MB, most items 4, stagger 293 pause 685
+plan 4096x1024x4096 k25:d5: tiles 16 x 16, 16 k steps, deal 5 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 56.0 steps (mean 55.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 202 MB, stores 72 MB, most items 4, stagger 293 pause 685
+plan 4096x1024x4096 k25:g2:d1: tiles 16 x 16, 16 k steps, deal 1 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4, stagger 293 pause 685
+plan 4096x1024x4096 k25:g2:d4: tiles 16 x 16, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4, stagger 293 pause 685
+plan 4096x1024x4096 k25:g2:d5: tiles 16 x 16, 16 k steps, deal 5 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 56.0 steps (mean 55.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 202 MB, stores 72 MB, most items 4, stagger 293 pause 685
+csv,nn,4096,1024,4096,k25:g2:d4,0,32.0263,21.881,1747,969,3250
+csv,nn,4096,1024,4096,k25:g2:d5,0,37.6531,22.841,1785,965,2558
+csv,nn,4096,1024,4096,k25:g2:d1,0,32.4478,22.062,1710,972,3246
+csv,nn,4096,1024,4096,k25:d1,0,32.7734,22.362,1702,970,3238
+csv,nn,4096,1024,4096,blas,0,31.8314,21.491,1702,972,3145
+csv,nn,4096,1024,4096,k25:d5,0,37.3860,23.326,1777,964,2699
+csv,nn,4096,1024,4096,k25:d4,0,32.4220,22.088,1770,969,3248
+csv,nn,4096,1024,4096,k22,0,31.9350,22.018,1642,988,3341
+csv,nn,4096,1024,4096,k25:g2:d5,1,39.5871,24.618,1620,980,2558
+csv,nn,4096,1024,4096,k25:d4,1,32.2884,21.996,1710,974,3248
+csv,nn,4096,1024,4096,k25:g2:d1,1,32.7661,22.384,1740,975,3246
+csv,nn,4096,1024,4096,k25:g2:d4,1,32.5839,22.285,1717,974,3250
+csv,nn,4096,1024,4096,k25:d1,1,32.7747,22.363,1710,984,3238
+csv,nn,4096,1024,4096,blas,1,31.4307,21.978,1635,981,3145
+csv,nn,4096,1024,4096,k25:d5,1,37.9194,23.867,1732,967,2699
+csv,nn,4096,1024,4096,k22,1,32.4693,22.567,1612,982,3341
+csv,nn,4096,1024,4096,blas,2,31.3728,21.129,1642,985,3145
+csv,nn,4096,1024,4096,k25:g2:d4,2,32.6862,22.409,1665,982,3250
+csv,nn,4096,1024,4096,k25:d5,2,37.0016,22.953,1845,977,2699
+csv,nn,4096,1024,4096,k25:g2:d5,2,37.1953,22.271,1897,976,2558
+csv,nn,4096,1024,4096,k25:d4,2,32.7384,22.335,1680,981,3248
+csv,nn,4096,1024,4096,k22,2,32.4826,22.525,1620,993,3341
+csv,nn,4096,1024,4096,k25:d1,2,32.8732,22.462,1710,980,3238
+csv,nn,4096,1024,4096,k25:g2:d1,2,32.7673,22.385,1732,980,3246
+sum 4096x1024x4096       blas                             31.431 us    1093 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1642 MHz
+sum 4096x1024x4096       k22                              32.469 us    1058 TFLOPS  time / fastest cuBLAS 1.0330 (1.0033 to 1.0354)  clock 1620 MHz
+sum 4096x1024x4096       k25:d1                           32.775 us    1048 TFLOPS  time / fastest cuBLAS 1.0428 (1.0296 to 1.0478)  clock 1710 MHz
+sum 4096x1024x4096       k25:d4                           32.422 us    1060 TFLOPS  time / fastest cuBLAS 1.0273 (1.0186 to 1.0435)  clock 1710 MHz
+sum 4096x1024x4096       k25:d5                           37.386 us     919 TFLOPS  time / fastest cuBLAS 1.1794 (1.1745 to 1.2064)  clock 1777 MHz
+sum 4096x1024x4096       k25:g2:d1                        32.766 us    1049 TFLOPS  time / fastest cuBLAS 1.0425 (1.0194 to 1.0445)  clock 1732 MHz
+sum 4096x1024x4096       k25:g2:d4                        32.584 us    1055 TFLOPS  time / fastest cuBLAS 1.0367 (1.0061 to 1.0419)  clock 1717 MHz
+sum 4096x1024x4096       k25:g2:d5                        37.653 us     913 TFLOPS  time / fastest cuBLAS 1.1856 (1.1829 to 1.2595)  clock 1785 MHz
+plan 4096x2048x4096 k25:d1: tiles 16 x 16, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 421 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x2048x4096 k25:d4: tiles 16 x 16, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 422 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x2048x4096 k25:d5: tiles 16 x 16, 32 k steps, deal 5 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 112.0 steps (mean 110.7), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 404 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x2048x4096 k25:g2:d1: tiles 16 x 16, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 421 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x2048x4096 k25:g2:d4: tiles 16 x 16, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 421 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x2048x4096 k25:g2:d5: tiles 16 x 16, 32 k steps, deal 5 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 112.0 steps (mean 110.7), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 405 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+csv,nn,4096,2048,4096,k25:g2:d4,0,53.9690,28.110,1605,991,2141
+csv,nn,4096,2048,4096,k25:g2:d5,0,56.6681,26.850,1680,991,1952
+csv,nn,4096,2048,4096,k25:g2:d1,0,54.2074,28.190,1597,990,2133
+csv,nn,4096,2048,4096,k25:d1,0,55.4004,28.009,1590,985,2083
+csv,nn,4096,2048,4096,blas,0,55.1231,27.969,1515,991,2115
+csv,nn,4096,2048,4096,k25:d5,0,56.8640,28.074,1650,984,2015
+csv,nn,4096,2048,4096,k25:d4,0,54.5947,27.910,1620,982,2098
+csv,nn,4096,2048,4096,k22,0,52.5200,27.707,1612,991,2188
+csv,nn,4096,2048,4096,k25:g2:d5,1,57.4089,28.232,1567,978,1952
+csv,nn,4096,2048,4096,k25:d4,1,54.7769,28.041,1612,983,2098
+csv,nn,4096,2048,4096,k25:g2:d1,1,53.5493,27.699,1635,984,2133
+csv,nn,4096,2048,4096,k25:g2:d4,1,53.4977,27.897,1612,990,2141
+csv,nn,4096,2048,4096,k25:d1,1,55.3062,27.991,1605,989,2083
+csv,nn,4096,2048,4096,blas,1,54.7161,28.384,1560,984,2115
+csv,nn,4096,2048,4096,k25:d5,1,57.4378,28.728,1650,990,2015
+csv,nn,4096,2048,4096,k22,1,52.4304,27.606,1485,993,2188
+csv,nn,4096,2048,4096,blas,2,54.1454,27.825,1567,986,2115
+csv,nn,4096,2048,4096,k25:g2:d4,2,53.4558,27.865,1582,983,2141
+csv,nn,4096,2048,4096,k25:d5,2,56.7669,27.737,1642,984,2015
+csv,nn,4096,2048,4096,k25:g2:d5,2,56.3749,26.592,1680,979,1952
+csv,nn,4096,2048,4096,k25:d4,2,54.9496,27.963,1597,984,2098
+csv,nn,4096,2048,4096,k22,2,52.8638,28.042,1485,987,2188
+csv,nn,4096,2048,4096,k25:d1,2,57.4742,30.094,1642,974,2083
+csv,nn,4096,2048,4096,k25:g2:d1,2,53.1865,27.381,1642,978,2133
+sum 4096x2048x4096       blas                             54.716 us    1256 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1560 MHz
+sum 4096x2048x4096       k22                              52.520 us    1308 TFLOPS  time / fastest cuBLAS 0.9582 (0.9528 to 0.9763)  clock 1485 MHz
+sum 4096x2048x4096       k25:d1                           55.400 us    1240 TFLOPS  time / fastest cuBLAS 1.0108 (1.0050 to 1.0615)  clock 1605 MHz
+sum 4096x2048x4096       k25:d4                           54.777 us    1255 TFLOPS  time / fastest cuBLAS 1.0011 (0.9904 to 1.0149)  clock 1612 MHz
+sum 4096x2048x4096       k25:d5                           56.864 us    1208 TFLOPS  time / fastest cuBLAS 1.0484 (1.0316 to 1.0497)  clock 1650 MHz
+sum 4096x2048x4096       k25:g2:d1                        53.549 us    1283 TFLOPS  time / fastest cuBLAS 0.9823 (0.9787 to 0.9834)  clock 1635 MHz
+sum 4096x2048x4096       k25:g2:d4                        53.498 us    1285 TFLOPS  time / fastest cuBLAS 0.9791 (0.9777 to 0.9873)  clock 1605 MHz
+sum 4096x2048x4096       k25:g2:d5                        56.668 us    1213 TFLOPS  time / fastest cuBLAS 1.0412 (1.0280 to 1.0492)  clock 1680 MHz
+plan 4096x3072x4096 k25:d1: tiles 16 x 16, 48 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 192.0 steps (mean 166.1), 0 cut tiles in 0 pieces, 73% of the steps shared, copies 627 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x3072x4096 k25:d4: tiles 16 x 16, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 192.0 steps (mean 166.1), 0 cut tiles in 0 pieces, 73% of the steps shared, copies 628 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x3072x4096 k25:d5: tiles 16 x 16, 48 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 168.0 steps (mean 166.1), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 606 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+plan 4096x3072x4096 k25:g2:d1: tiles 16 x 16, 48 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 192.0 steps (mean 166.1), 0 cut tiles in 0 pieces, 73% of the steps shared, copies 627 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x3072x4096 k25:g2:d4: tiles 16 x 16, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 192.0 steps (mean 166.1), 0 cut tiles in 0 pieces, 73% of the steps shared, copies 627 MB, stores 64 MB, most items 4, stagger 320 pause 1300
+plan 4096x3072x4096 k25:g2:d5: tiles 16 x 16, 48 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 168.0 steps (mean 166.1), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 607 MB, stores 72 MB, most items 4, stagger 320 pause 1300
+csv,nn,4096,3072,4096,k25:g2:d4,0,76.8732,23.148,1635,881,1464
+csv,nn,4096,3072,4096,k25:g2:d5,0,74.2627,23.151,1650,885,1518
+csv,nn,4096,3072,4096,k25:g2:d1,0,80.5452,23.317,1537,885,1451
+csv,nn,4096,3072,4096,k25:d1,0,82.7852,22.658,1515,899,1414
+csv,nn,4096,3072,4096,blas,0,77.8335,23.085,1567,896,1471
+csv,nn,4096,3072,4096,k25:d5,0,75.9372,23.919,1500,977,1502
+csv,nn,4096,3072,4096,k25:d4,0,81.2539,23.440,1507,999,1431
+csv,nn,4096,3072,4096,k22,0,76.0506,23.367,1462,994,1499
+csv,nn,4096,3072,4096,k25:g2:d5,1,75.3935,24.806,1575,980,1518
+csv,nn,4096,3072,4096,k25:d4,1,79.9895,22.565,1575,983,1431
+csv,nn,4096,3072,4096,k25:g2:d1,1,78.5197,23.826,1597,984,1451
+csv,nn,4096,3072,4096,k25:g2:d4,1,77.9419,24.445,1597,983,1464
+csv,nn,4096,3072,4096,k25:d1,1,81.1207,22.101,1545,985,1414
+csv,nn,4096,3072,4096,blas,1,78.8417,23.467,1530,980,1471
+csv,nn,4096,3072,4096,k25:d5,1,75.9574,23.733,1530,988,1502
+csv,nn,4096,3072,4096,k22,1,75.8720,23.620,1440,993,1499
+csv,nn,4096,3072,4096,blas,2,79.3129,24.135,1440,987,1471
+csv,nn,4096,3072,4096,k25:g2:d4,2,78.3113,23.691,1605,982,1464
+csv,nn,4096,3072,4096,k25:d5,2,75.7708,23.829,1507,987,1502
+csv,nn,4096,3072,4096,k25:g2:d5,2,76.1628,24.655,1537,987,1518
+csv,nn,4096,3072,4096,k25:d4,2,81.1255,23.173,1567,982,1431
+csv,nn,4096,3072,4096,k22,2,76.1068,23.167,1552,988,1499
+csv,nn,4096,3072,4096,k25:d1,2,81.8816,23.197,1552,981,1414
+csv,nn,4096,3072,4096,k25:g2:d1,2,78.8407,23.107,1590,986,1451
+sum 4096x3072x4096       blas                             78.842 us    1307 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1530 MHz
+sum 4096x3072x4096       k22                              76.051 us    1355 TFLOPS  time / fastest cuBLAS 0.9623 (0.9596 to 0.9771)  clock 1462 MHz
+sum 4096x3072x4096       k25:d1                           81.882 us    1259 TFLOPS  time / fastest cuBLAS 1.0324 (1.0289 to 1.0636)  clock 1545 MHz
+sum 4096x3072x4096       k25:d4                           81.125 us    1271 TFLOPS  time / fastest cuBLAS 1.0229 (1.0146 to 1.0439)  clock 1567 MHz
+sum 4096x3072x4096       k25:d5                           75.937 us    1357 TFLOPS  time / fastest cuBLAS 0.9634 (0.9553 to 0.9756)  clock 1507 MHz
+sum 4096x3072x4096       k25:g2:d1                        78.841 us    1307 TFLOPS  time / fastest cuBLAS 0.9959 (0.9940 to 1.0348)  clock 1590 MHz
+sum 4096x3072x4096       k25:g2:d4                        77.942 us    1323 TFLOPS  time / fastest cuBLAS 0.9877 (0.9874 to 0.9886)  clock 1605 MHz
+sum 4096x3072x4096       k25:g2:d5                        75.394 us    1367 TFLOPS  time / fastest cuBLAS 0.9563 (0.9541 to 0.9603)  clock 1575 MHz
+ALL CHECKS PASSED
+exit 0 (nn 3072x3072x3072,4096x1024x4096,4096x2048x4096,4096x3072x4096)
+probe 0: latency of a warm line, ns per read: fastest 26, slowest 68
+probe 1: latency of a warm line, ns per read: fastest 26, slowest 88
+probe 2: latency of a warm line, ns per read: fastest 26, slowest 92
+layout: 2 lists of clusters, of 35 and 39
+plan 4000x4096x4104 k25:d1: tiles 16 x 17, 64 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 77% of the steps shared, copies 865 MB, stores 63 MB, most items 5, stagger 320 pause 1300
+plan 4000x4096x4104 k25:d4: tiles 16 x 17, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 860 MB, stores 63 MB, most items 4, stagger 320 pause 1300
+plan 4000x4096x4104 k25:d5: tiles 16 x 17, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 860 MB, stores 63 MB, most items 4, stagger 320 pause 1300
+plan 4000x4096x4104 k25:g2:d1: tiles 16 x 17, 64 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 78% of the steps shared, copies 865 MB, stores 63 MB, most items 7, stagger 320 pause 1300
+plan 4000x4096x4104 k25:g2:d4: tiles 16 x 17, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 79% of the steps shared, copies 861 MB, stores 63 MB, most items 4, stagger 320 pause 1300
+plan 4000x4096x4104 k25:g2:d5: tiles 16 x 17, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 79% of the steps shared, copies 861 MB, stores 63 MB, most items 4, stagger 320 pause 1300
+plan 4000x4096x4104 k25:g2:d5:tr1: tiles 16 x 17, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 79% of the steps shared, copies 861 MB, stores 63 MB, most items 4, stagger 320 pause 1300
+csv,nn,4000,4096,4104,k25:g2:d5,0,105.8810,4.171,1545,398,1071
+csv,nn,4000,4096,4104,k25:g2:d5:tr1,0,103.4226,3.404,1582,474,1035
+csv,nn,4000,4096,4104,k25:g2:d1,0,124.5806,3.547,1702,617,914
+csv,nn,4000,4096,4104,blas,0,118.4536,8.666,1387,760,1003
+csv,nn,4000,4096,4104,k25:d4,0,111.8534,3.620,1500,823,1026
+csv,nn,4000,4096,4104,k25:d1,0,118.8539,3.566,1537,978,967
+csv,nn,4000,4096,4104,k25:g2:d4,0,105.9717,4.310,1575,993,1073
+csv,nn,4000,4096,4104,k25:d5,0,111.7270,3.219,1500,988,1023
+csv,nn,4000,4096,4104,k22,0,110.1556,2.558,1515,991,1033
+csv,nn,4000,4096,4104,k25:d4,1,111.6334,3.043,1500,981,1026
+csv,nn,4000,4096,4104,k25:d1,1,118.1277,3.094,1560,989,967
+csv,nn,4000,4096,4104,k22,1,109.8403,2.629,1522,990,1033
+csv,nn,4000,4096,4104,blas,1,112.3383,8.741,1530,997,1003
+csv,nn,4000,4096,4104,k25:g2:d5:tr1,1,108.6347,5.160,1530,987,1035
+csv,nn,4000,4096,4104,k25:g2:d5,1,106.2021,4.183,1545,988,1071
+csv,nn,4000,4096,4104,k25:g2:d1,1,123.4575,3.239,1725,978,914
+csv,nn,4000,4096,4104,k25:g2:d4,1,105.5255,3.965,1710,989,1073
+csv,nn,4000,4096,4104,k25:d5,1,112.6927,3.042,1515,994,1023
+csv,nn,4000,4096,4104,k25:d5,2,113.2073,3.113,1485,984,1023
+csv,nn,4000,4096,4104,k25:d4,2,111.5392,3.158,1500,988,1026
+csv,nn,4000,4096,4104,k25:g2:d5,2,106.4126,4.227,1537,992,1071
+csv,nn,4000,4096,4104,k25:g2:d4,2,106.8438,4.367,1545,995,1073
+csv,nn,4000,4096,4104,k25:d1,2,117.9969,3.034,1545,990,967
+csv,nn,4000,4096,4104,k25:g2:d5:tr1,2,106.8956,2.999,1537,987,1035
+csv,nn,4000,4096,4104,k22,2,110.1361,2.289,1507,989,1033
+csv,nn,4000,4096,4104,k25:g2:d1,2,125.0145,2.939,1732,979,914
+csv,nn,4000,4096,4104,blas,2,115.0026,8.090,1710,999,1003
+sum 4000x4096x4104       blas                            115.003 us    1169 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1530 MHz
+sum 4000x4096x4104       k22                             110.136 us    1221 TFLOPS  time / fastest cuBLAS 0.9577 (0.9299 to 0.9778)  clock 1515 MHz
+sum 4000x4096x4104       k25:d1                          118.128 us    1138 TFLOPS  time / fastest cuBLAS 1.0260 (1.0034 to 1.0515)  clock 1545 MHz
+sum 4000x4096x4104       k25:d4                          111.633 us    1205 TFLOPS  time / fastest cuBLAS 0.9699 (0.9443 to 0.9937)  clock 1500 MHz
+sum 4000x4096x4104       k25:d5                          112.693 us    1193 TFLOPS  time / fastest cuBLAS 0.9844 (0.9432 to 1.0032)  clock 1500 MHz
+sum 4000x4096x4104       k25:g2:d1                       124.581 us    1079 TFLOPS  time / fastest cuBLAS 1.0871 (1.0517 to 1.0990)  clock 1725 MHz
+sum 4000x4096x4104       k25:g2:d4                       105.972 us    1269 TFLOPS  time / fastest cuBLAS 0.9291 (0.8946 to 0.9394)  clock 1575 MHz
+sum 4000x4096x4104       k25:g2:d5                       106.202 us    1266 TFLOPS  time / fastest cuBLAS 0.9253 (0.8939 to 0.9454)  clock 1545 MHz
+sum 4000x4096x4104       k25:g2:d5:tr1                   106.896 us    1258 TFLOPS  time / fastest cuBLAS 0.9295 (0.8731 to 0.9670)  clock 1537 MHz
+plan 4096x7168x2112 k25:d1: tiles 16 x 9, 112 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 280.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 73% of the steps shared, copies 800 MB, stores 33 MB, most items 3, stagger 320 pause 1300
+plan 4096x7168x2112 k25:d4: tiles 16 x 9, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 787 MB, stores 33 MB, most items 2, stagger 320 pause 1300
+plan 4096x7168x2112 k25:d5: tiles 16 x 9, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 787 MB, stores 33 MB, most items 2, stagger 320 pause 1300
+plan 4096x7168x2112 k25:g2:d1: tiles 16 x 9, 112 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 75% of the steps shared, copies 796 MB, stores 33 MB, most items 3, stagger 320 pause 1300
+plan 4096x7168x2112 k25:g2:d4: tiles 16 x 9, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 79% of the steps shared, copies 789 MB, stores 33 MB, most items 2, stagger 320 pause 1300
+plan 4096x7168x2112 k25:g2:d5: tiles 16 x 9, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 79% of the steps shared, copies 789 MB, stores 33 MB, most items 2, stagger 320 pause 1300
+plan 4096x7168x2112 k25:g2:d5:tr1: tiles 16 x 9, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 789 MB, stores 33 MB, most items 2, stagger 320 pause 1300
+csv,nn,4096,7168,2112,k25:g2:d5,0,92.4506,16.963,1515,979,1250
+csv,nn,4096,7168,2112,k25:g2:d5:tr1,0,92.8483,15.858,1515,980,1240
+csv,nn,4096,7168,2112,k25:g2:d1,0,106.1017,3.678,1665,972,1064
+csv,nn,4096,7168,2112,blas,0,97.3165,8.083,1657,984,1063
+csv,nn,4096,7168,2112,k25:d4,0,93.8283,16.220,1492,988,1237
+csv,nn,4096,7168,2112,k25:d1,0,115.5025,3.614,1725,976,949
+csv,nn,4096,7168,2112,k25:g2:d4,0,91.7087,15.853,1582,996,1250
+csv,nn,4096,7168,2112,k25:d5,0,94.1162,15.574,1500,991,1235
+csv,nn,4096,7168,2112,k22,0,99.5128,7.350,1417,994,1113
+csv,nn,4096,7168,2112,k25:d4,1,94.3802,16.057,1477,981,1237
+csv,nn,4096,7168,2112,k25:d1,1,114.8431,3.907,1515,969,949
+csv,nn,4096,7168,2112,k22,1,98.8034,9.689,1380,987,1113
+csv,nn,4096,7168,2112,blas,1,96.5127,10.840,1440,992,1063
+csv,nn,4096,7168,2112,k25:g2:d5:tr1,1,93.5615,16.242,1507,974,1240
+csv,nn,4096,7168,2112,k25:g2:d5,1,91.9521,16.240,1515,973,1250
+csv,nn,4096,7168,2112,k25:g2:d1,1,107.1481,3.662,1560,969,1064
+csv,nn,4096,7168,2112,k25:g2:d4,1,92.2596,16.374,1522,987,1250
+csv,nn,4096,7168,2112,k25:d5,1,93.1718,15.476,1522,992,1235
+csv,nn,4096,7168,2112,k25:d5,2,93.8495,15.748,1500,983,1235
+csv,nn,4096,7168,2112,k25:d4,2,93.6320,15.808,1507,988,1237
+csv,nn,4096,7168,2112,k25:g2:d5,2,91.8422,16.260,1530,987,1250
+csv,nn,4096,7168,2112,k25:g2:d4,2,92.0067,16.306,1537,995,1250
+csv,nn,4096,7168,2112,k25:d1,2,114.4548,3.566,1522,992,949
+csv,nn,4096,7168,2112,k25:g2:d5:tr1,2,94.6329,15.641,1500,992,1240
+csv,nn,4096,7168,2112,k22,2,98.7445,7.586,1447,988,1113
+csv,nn,4096,7168,2112,k25:g2:d1,2,105.3003,3.756,1635,976,1064
+csv,nn,4096,7168,2112,blas,2,95.8923,8.883,1402,986,1063
+sum 4096x7168x2112       blas                             96.513 us    1285 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1440 MHz
+sum 4096x7168x2112       k22                              98.803 us    1255 TFLOPS  time / fastest cuBLAS 1.0237 (1.0226 to 1.0297)  clock 1417 MHz
+sum 4096x7168x2112       k25:d1                          114.843 us    1080 TFLOPS  time / fastest cuBLAS 1.1899 (1.1869 to 1.1936)  clock 1522 MHz
+sum 4096x7168x2112       k25:d4                           93.828 us    1322 TFLOPS  time / fastest cuBLAS 0.9764 (0.9642 to 0.9779)  clock 1492 MHz
+sum 4096x7168x2112       k25:d5                           93.850 us    1321 TFLOPS  time / fastest cuBLAS 0.9671 (0.9654 to 0.9787)  clock 1500 MHz
+sum 4096x7168x2112       k25:g2:d1                       106.102 us    1169 TFLOPS  time / fastest cuBLAS 1.0981 (1.0903 to 1.1102)  clock 1635 MHz
+sum 4096x7168x2112       k25:g2:d4                        92.007 us    1348 TFLOPS  time / fastest cuBLAS 0.9559 (0.9424 to 0.9595)  clock 1537 MHz
+sum 4096x7168x2112       k25:g2:d5                        91.952 us    1349 TFLOPS  time / fastest cuBLAS 0.9527 (0.9500 to 0.9578)  clock 1515 MHz
+sum 4096x7168x2112       k25:g2:d5:tr1                    93.561 us    1326 TFLOPS  time / fastest cuBLAS 0.9694 (0.9541 to 0.9869)  clock 1507 MHz
+plan 5000x3000x6000 k25:d1: tiles 20 x 24, 47 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 329.0 steps (mean 298.5), 0 cut tiles in 0 pieces, 86% of the steps shared, copies 1096 MB, stores 114 MB, most items 8, stagger 320 pause 1300
+plan 5000x3000x6000 k25:d4: tiles 20 x 24, 47 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 329.0 steps (mean 298.5), 0 cut tiles in 0 pieces, 86% of the steps shared, copies 1097 MB, stores 114 MB, most items 7, stagger 320 pause 1300
+plan 5000x3000x6000 k25:d5: tiles 20 x 24, 47 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 306.0 steps (mean 298.5), 36 cut tiles in 72 pieces, 90% of the steps shared, copies 1085 MB, stores 123 MB, most items 7, stagger 320 pause 1300
+plan 5000x3000x6000 k25:g2:d1: tiles 20 x 24, 47 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 329.0 steps (mean 298.5), 0 cut tiles in 0 pieces, 86% of the steps shared, copies 1099 MB, stores 114 MB, most items 13, stagger 320 pause 1300
+plan 5000x3000x6000 k25:g2:d4: tiles 20 x 24, 47 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 329.0 steps (mean 298.5), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 1101 MB, stores 114 MB, most items 7, stagger 320 pause 1300
+plan 5000x3000x6000 k25:g2:d5: tiles 20 x 24, 47 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 306.0 steps (mean 298.5), 36 cut tiles in 72 pieces, 89% of the steps shared, copies 1088 MB, stores 123 MB, most items 7, stagger 320 pause 1300
+plan 5000x3000x6000 k25:g2:d5:tr1: tiles 20 x 24, 47 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 306.0 steps (mean 298.5), 36 cut tiles in 72 pieces, 89% of the steps shared, copies 1088 MB, stores 123 MB, most items 7, stagger 320 pause 1300
+csv,nn,5000,3000,6000,k25:g2:d5,0,140.4677,3.570,1515,968,675
+csv,nn,5000,3000,6000,k25:g2:d5:tr1,0,142.5140,3.664,1515,974,791
+csv,nn,5000,3000,6000,k25:g2:d1,0,200.8393,3.555,1522,972,415
+csv,nn,5000,3000,6000,blas,0,163.7935,8.599,1500,957,541
+csv,nn,5000,3000,6000,k25:d4,0,143.7559,3.708,1492,969,638
+csv,nn,5000,3000,6000,k25:d1,0,157.9625,3.657,1485,981,594
+csv,nn,5000,3000,6000,k25:g2:d4,0,149.4746,3.433,1462,978,621
+csv,nn,5000,3000,6000,k25:d5,0,145.0714,3.587,1515,988,618
+csv,nn,5000,3000,6000,k22,0,154.8513,2.641,1522,984,581
+csv,nn,5000,3000,6000,k25:d4,1,145.3821,3.619,1485,985,638
+csv,nn,5000,3000,6000,k25:d1,1,159.2349,3.472,1462,995,594
+csv,nn,5000,3000,6000,k22,1,156.4185,2.699,1515,988,581
+csv,nn,5000,3000,6000,blas,1,161.7784,9.158,1537,987,541
+csv,nn,5000,3000,6000,k25:g2:d5:tr1,1,142.2638,3.815,1515,991,791
+csv,nn,5000,3000,6000,k25:g2:d5,1,142.7439,3.625,1500,997,675
+csv,nn,5000,3000,6000,k25:g2:d1,1,203.7324,3.867,1507,983,415
+csv,nn,5000,3000,6000,k25:g2:d4,1,146.8956,3.703,1650,982,621
+csv,nn,5000,3000,6000,k25:d5,1,144.1148,3.801,1522,982,618
+csv,nn,5000,3000,6000,k25:d5,2,145.2836,3.536,1515,985,618
+csv,nn,5000,3000,6000,k25:d4,2,147.6487,4.122,1470,987,638
+csv,nn,5000,3000,6000,k25:g2:d5,2,141.8561,3.678,1515,982,675
+csv,nn,5000,3000,6000,k25:g2:d4,2,144.7838,4.093,1522,980,621
+csv,nn,5000,3000,6000,k25:d1,2,157.7548,3.855,1485,982,594
+csv,nn,5000,3000,6000,k25:g2:d5:tr1,2,142.7021,4.095,1515,999,791
+csv,nn,5000,3000,6000,k22,2,155.6893,3.093,1515,992,581
+csv,nn,5000,3000,6000,k25:g2:d1,2,194.6643,3.856,1582,982,415
+csv,nn,5000,3000,6000,blas,2,160.5361,8.756,1800,982,541
+sum 5000x3000x6000       blas                            161.778 us    1113 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1537 MHz
+sum 5000x3000x6000       k22                             155.689 us    1156 TFLOPS  time / fastest cuBLAS 0.9669 (0.9454 to 0.9698)  clock 1515 MHz
+sum 5000x3000x6000       k25:d1                          157.962 us    1140 TFLOPS  time / fastest cuBLAS 0.9827 (0.9644 to 0.9843)  clock 1485 MHz
+sum 5000x3000x6000       k25:d4                          145.382 us    1238 TFLOPS  time / fastest cuBLAS 0.8986 (0.8777 to 0.9197)  clock 1485 MHz
+sum 5000x3000x6000       k25:d5                          145.071 us    1241 TFLOPS  time / fastest cuBLAS 0.8908 (0.8857 to 0.9050)  clock 1515 MHz
+sum 5000x3000x6000       k25:g2:d1                       200.839 us     896 TFLOPS  time / fastest cuBLAS 1.2262 (1.2126 to 1.2593)  clock 1522 MHz
+sum 5000x3000x6000       k25:g2:d4                       146.896 us    1225 TFLOPS  time / fastest cuBLAS 0.9080 (0.9019 to 0.9126)  clock 1522 MHz
+sum 5000x3000x6000       k25:g2:d5                       141.856 us    1269 TFLOPS  time / fastest cuBLAS 0.8823 (0.8576 to 0.8836)  clock 1515 MHz
+sum 5000x3000x6000       k25:g2:d5:tr1                   142.514 us    1263 TFLOPS  time / fastest cuBLAS 0.8794 (0.8701 to 0.8889)  clock 1515 MHz
+ALL CHECKS PASSED
+exit 0 (nn 4000x4096x4104,4096x7168x2112,5000x3000x6000)
+[modal-client] 2026-12-15T00:23:52+0530 Loop attempt for _run_app.<locals>.heartbeat failed
+[the client lost its network connection here, so the last group of sizes (8192x2048x4096, 4096x2048x8192, 2048x1024x8192) is missing]

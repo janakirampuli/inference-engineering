@@ -1,0 +1,252 @@
+cuda/k36/mini.cuh(14): warning #177-D: variable "stride" was declared but never referenced
+      constexpr int bw=Width/2, stride=bw*4;
+                                ^
+          detected during:
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=128, L=1, D=false, E=false]" at line 5 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=false, E=false]" at line 14 of cuda/k36/trial.cu
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=128, L=1, Direct=true, Early=false]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=128, L=1, D=true, E=false]" at line 5 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=true, E=false]" at line 16 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=32, L=1, Direct=true, Early=false]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=32, L=1, D=true, E=false]" at line 6 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=true, E=false]" at line 16 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=16, Group=1, Width=32, L=1, Direct=true, Early=false]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=16, Group=1, W=32, L=1, D=true, E=false]" at line 7 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=true, E=false]" at line 16 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=128, L=2, Direct=true, Early=false]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=128, L=2, D=true, E=false]" at line 5 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=2, D=true, E=false]" at line 17 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=32, L=2, Direct=true, Early=false]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=32, L=2, D=true, E=false]" at line 6 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=2, D=true, E=false]" at line 17 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=16, Group=1, Width=32, L=2, Direct=true, Early=false]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=16, Group=1, W=32, L=2, D=true, E=false]" at line 7 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=2, D=true, E=false]" at line 17 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=128, L=1, Direct=true, Early=true]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=128, L=1, D=true, E=true]" at line 5 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=true, E=true]" at line 20 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=32, L=1, Direct=true, Early=true]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=32, L=1, D=true, E=true]" at line 6 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=true, E=true]" at line 20 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=16, Group=1, Width=32, L=1, Direct=true, Early=true]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=16, Group=1, W=32, L=1, D=true, E=true]" at line 7 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=1, D=true, E=true]" at line 20 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=128, L=2, Direct=true, Early=true]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=128, L=2, D=true, E=true]" at line 5 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=2, D=true, E=true]" at line 21 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=8, Group=2, Width=32, L=2, Direct=true, Early=true]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=8, Group=2, W=32, L=2, D=true, E=true]" at line 6 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=2, D=true, E=true]" at line 21 of cuda/k36/trial.cu
+
+cuda/k36/mini.cuh(112): warning #128-D: loop is not reachable
+          for (int j=0;j<bw;j+=32) {
+          ^
+          detected during:
+            instantiation of "void k36::slim<Steps,Group,Width,L,Direct,Early>(CUtensorMap, CUtensorMap, CUtensorMap, float *) [with Steps=16, Group=1, Width=32, L=2, Direct=true, Early=true]" at line 138
+            instantiation of "__nv_bool k36::setup_slim<Steps,Group,W,L,D,E>(k32::Shared &, const __nv_bfloat16 *, const __nv_bfloat16 *, float *, int, int, int) [with Steps=16, Group=1, W=32, L=2, D=true, E=true]" at line 7 of cuda/k36/trial.cu
+            instantiation of "__nv_bool fit<L,D,E>(k32::Shared &, const BF *, const BF *, float *, int, int, int) [with L=2, D=true, E=true]" at line 21 of cuda/k36/trial.cu
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi2ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi2ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 71 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 97.707 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi2ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi2ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 34.364 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi2ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi2ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 70 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 39.180 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi1ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi1ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 74 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 77.055 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi1ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi1ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 34.056 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi1ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi1ELb1ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 70 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 37.211 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi2ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi2ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 71 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 89.720 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi2ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi2ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 44.925 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi2ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi2ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 40.744 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi1ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi1ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 78.928 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi1ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi1ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 33.174 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi1ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi1ELb0ELb1EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 35.531 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi2ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi2ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 71.577 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi2ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi2ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 30.361 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi2ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi2ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 70 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 35.315 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi1ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi1ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 65.347 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi1ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi1ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 37.128 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi1ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi1ELb1ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 70 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 36.063 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi2ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi2ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 78.380 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi2ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi2ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 42.395 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi2ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi2ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 45.977 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi16ELi1ELi32ELi1ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi16ELi1ELi32ELi1ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 75.502 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi32ELi1ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi32ELi1ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 29.349 ms
+ptxas info    : Compiling entry function '_ZN3k364slimILi8ELi2ELi128ELi1ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k364slimILi8ELi2ELi128ELi1ELb0ELb0EEEv14CUtensorMap_stS1_S1_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compile time = 32.972 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 165.949 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 174.342 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 213.967 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 263.123 ms
+ptxas info    : Compiling entry function '_ZN3k2613probe_latencyEPKhPKjiPj' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k2613probe_latencyEPKhPKjiPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.894 ms
+[mrun] exit 0 after 13.1 s

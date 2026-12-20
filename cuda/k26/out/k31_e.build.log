@@ -1,0 +1,127 @@
+cuda/k31/warp.cuh(20): warning #550-D: variable "p" was set but never used
+      float x,y,p,q;
+                ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+cuda/k31/warp.cuh(20): warning #550-D: variable "q" was set but never used
+      float x,y,p,q;
+                  ^
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 133.863 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 138.182 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 169.623 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 195.560 ms
+ptxas info    : Compiling entry function '_ZN3k2613probe_latencyEPKhPKjiPj' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k2613probe_latencyEPKhPKjiPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 6.250 ms
+ptxas info    : Compiling entry function '_ZN3k314coopILi512ELb0ELi8EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314coopILi512ELb0ELi8EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 48.022 ms
+ptxas info    : Compiling entry function '_ZN3k314coopILi512ELb1ELi8EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314coopILi512ELb1ELi8EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 41.729 ms
+ptxas info    : Compiling entry function '_ZN3k314coopILi512ELb0ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314coopILi512ELb0ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 47.462 ms
+ptxas info    : Compiling entry function '_ZN3k314coopILi512ELb1ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314coopILi512ELb1ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 42.008 ms
+ptxas info    : Compiling entry function '_ZN3k314coopILi256ELb0ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314coopILi256ELb0ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 60.135 ms
+ptxas info    : Compiling entry function '_ZN3k314coopILi256ELb1ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314coopILi256ELb1ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 47.953 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi16ELb1ELi8EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi16ELb1ELi8EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 30.218 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi8ELb1ELi8EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi8ELb1ELi8EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 17.609 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi16ELb1ELi4EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi16ELb1ELi4EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 28.772 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi8ELb1ELi4EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi8ELb1ELi4EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 18.176 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi16ELb1ELi1EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi16ELb1ELi1EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 34.440 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi8ELb1ELi1EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi8ELb1ELi1EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 20.914 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi16ELb1ELi2EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi16ELb1ELi2EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 40.045 ms
+ptxas info    : Compiling entry function '_ZN3k319half_tileILi8ELb1ELi2EEEv14CUtensorMap_stS1_S1_Pfi' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k319half_tileILi8ELb1ELi2EEEv14CUtensorMap_stS1_S1_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 23.303 ms
+ptxas info    : Compiling entry function '_ZN3k314tinyEPK13__nv_bfloat16S2_Pf' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k314tinyEPK13__nv_bfloat16S2_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 1.395 ms
+_ZN3k314coopILi256ELb0ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii mma  cp 108 ldsm  umma 64
+_ZN3k314coopILi256ELb1ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii mma  cp 108 ldsm  umma 64
+_ZN3k314coopILi512ELb0ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii mma  cp 54 ldsm  umma 64
+_ZN3k314coopILi512ELb0ELi8EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii mma  cp 48 ldsm  umma 64
+_ZN3k314coopILi512ELb1ELi6EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii mma  cp 54 ldsm  umma 64
+_ZN3k314coopILi512ELb1ELi8EEEvPK13__nv_bfloat16S3_14CUtensorMap_stiii mma  cp 48 ldsm  umma 64
+_ZN3k314tinyEPK13__nv_bfloat16S2_Pf mma 1 cp  ldsm  umma 
+_ZN3k319half_tileILi16ELb1ELi1EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 64
+_ZN3k319half_tileILi16ELb1ELi2EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 64
+_ZN3k319half_tileILi16ELb1ELi4EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 64
+_ZN3k319half_tileILi16ELb1ELi8EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 64
+_ZN3k319half_tileILi8ELb1ELi1EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 32
+_ZN3k319half_tileILi8ELb1ELi2EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 32
+_ZN3k319half_tileILi8ELb1ELi4EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 32
+_ZN3k319half_tileILi8ELb1ELi8EEEv14CUtensorMap_stS1_S1_Pfi mma  cp  ldsm  umma 32
+[mrun] exit 0 after 8.9 s

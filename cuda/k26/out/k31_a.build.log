@@ -1,0 +1,26 @@
+cuda/k31/warp.cuh(16): error: identifier "uint32_t" is undefined
+  __attribute__((device)) __inline__ __attribute__((always_inline)) void copy(uint32_t dst, const BF *src, int offset, bool valid) {
+                                                                              ^
+
+cuda/k31/warp.cuh(35): error: identifier "uint32_t" is undefined
+      uint32_t mem = __cvta_generic_to_shared(shared);
+      ^
+
+cuda/k31/warp.cuh(41): error: identifier "uint32_t" is undefined
+          uint32_t buf = mem+s*bytes;
+          ^
+
+cuda/k31/warp.cuh(62): error: identifier "uint32_t" is undefined
+              uint32_t av[4], bv[4], buf = mem+s*bytes;
+              ^
+
+cuda/k31/warp.cuh(63): error: identifier "uint32_t" is undefined
+              uint32_t pa = buf + 16*word<64>(y+lane%16,2*q+lane/16);
+              ^
+
+cuda/k31/warp.cuh(64): error: identifier "uint32_t" is undefined
+              uint32_t pb = buf + M*128 + 16*word<N>(16*q+lane%16,x/8+lane/16);
+              ^
+
+6 errors detected in the compilation of "cuda/k31/test.cu".
+[mrun] exit 2 after 1.9 s

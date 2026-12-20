@@ -1,0 +1,67 @@
+SMs 148 cuBLAS 131000
+case 4096x128x4096/0,k27
+route 4
+check k27 signed 0
+case 4096x512x4096/0,k27
+route 6
+check k27 signed 0
+case 4096x1024x4096/0,k27
+route 5
+check k27 signed 0
+case 4096x2048x4096/0,k27
+route 5
+check k27 signed 0
+case 4096x7168x576/1,k27
+route 3
+check k27 signed 0
+case 2560x2560x2560/0,k27
+route 5
+check k27 signed 0
+case 4096x4096x4096/0,k27
+route 0
+check k27 signed 0
+case 4096x4096x4100/1,k27
+route 0
+check k27 signed 0
+PASS
+========= COMPUTE-SANITIZER
+SMs 148 cuBLAS 131000
+case 129x200x520/0,k27
+route 1
+check k27 signed 0
+case 257x584x512/0,k27
+route 2
+check k27 signed 0
+case 257x520x288/1,2x144s
+check 2x144s signed 0
+case 256x136x19328/0,2x128
+check 2x128 signed 0
+case 256x320x26880/0,k27
+route 6
+check k27 signed 0
+case 2560x576x2560/0,k27
+route 5
+check k27 signed 0
+PASS
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+SMs 148 cuBLAS 131000
+case 129x200x520/0,k27
+route 1
+check k27 signed 0
+case 257x584x512/0,k27
+route 2
+check k27 signed 0
+case 257x520x288/1,2x144s
+check 2x144s signed 0
+case 256x136x19328/0,2x128
+check 2x128 signed 0
+case 256x320x26880/0,k27
+route 6
+check k27 signed 0
+case 2560x576x2560/0,k27
+route 5
+check k27 signed 0
+PASS
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+[mrun] exit 0 after 5.1 s

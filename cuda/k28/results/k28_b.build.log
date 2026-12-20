@@ -1,0 +1,255 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN3k2810short_gemmILi64EEEv14CUtensorMap_stS1_S1_i' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k2810short_gemmILi64EEEv14CUtensorMap_stS1_S1_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 23.904 ms
+ptxas info    : Compiling entry function '_ZN3k2810short_gemmILi32EEEv14CUtensorMap_stS1_S1_i' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k2810short_gemmILi32EEEv14CUtensorMap_stS1_S1_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 51 registers, used 1 barriers, 1024 bytes smem
+ptxas info    : Compile time = 18.958 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi1EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 161.051 ms
+ptxas info    : Compiling entry function '_ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k265gemm1ILi0EEEv14CUtensorMap_stS1_S1_S1_S1_NS_5HeadsENS_4ArgsE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 2 barriers, 2048 bytes smem
+ptxas info    : Compile time = 174.375 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi1EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 203.428 ms
+ptxas info    : Compiling entry function '_ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k264gemmILi0EEEv14CUtensorMap_stS1_S1_S1_NS_5HeadsENS_4ArgsE
+    16 bytes stack frame, 16 bytes spill stores, 20 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 16 bytes cumulative stack size, 2048 bytes smem
+ptxas info    : Compile time = 250.551 ms
+ptxas info    : Compiling entry function '_ZN3k2613probe_latencyEPKhPKjiPj' for 'sm_100a'
+ptxas info    : Function properties for _ZN3k2613probe_latencyEPKhPKjiPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 7.574 ms
+Compiling ['nn4096x1536-240x128', 'nn4096x64-240x128', 'nn1000x1008-64x128', 'nn4096x2048-128x256', 'nn16384x512-128x256', 'nn512x1024-16x128', 'nn1024x1024-64x128', 'nt7168x2048-128x224', 'nn4096x512-240x128', 'nn4096x2048-240x128', 'nn512x512-16x128', 'nn3072x3072-128x256', 'nt7168x2048-64x128', 'nn4096x256-240x128', 'nn4096x768-240x128', 'nn4096x128-240x128', 'nn2048x512-240x128', 'nn2048x512-64x128', 'nn256x256-16x128', 'nn2560x2560-192x128', 'nn128x128-16x128', 'nt576x7168-128x160', 'nt576x7168-16x128', 'nn1896x512-128x128', 'nn520x200-16x128', 'nn4096x4096-240x128', 'nn1536x1536-128x128']
+Compiling ['nn4096x1536-240x128', 'nn4096x64-240x128', 'nn1000x1008-64x128', 'nn4096x2048-128x256', 'nn16384x512-128x256', 'nn512x1024-16x128', 'nn1024x1024-64x128', 'nt7168x2048-128x224', 'nn4096x512-240x128', 'nn4096x2048-240x128', 'nn512x512-16x128', 'nn3072x3072-128x256', 'nt7168x2048-64x128', 'nn4096x256-240x128', 'nn4096x768-240x128', 'nn4096x128-240x128', 'nn2048x512-240x128', 'nn2048x512-64x128', 'nn256x256-16x128', 'nn2560x2560-192x128', 'nn128x128-16x128', 'nt576x7168-128x160', 'nt576x7168-16x128', 'nn1896x512-128x128', 'nn520x200-16x128', 'nn4096x4096-240x128', 'nn1536x1536-128x128']
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj64ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj64ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 127.476 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj512ELj1024ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj12ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj512ELj1024ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj12ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 9 barriers
+ptxas info    : Compile time = 75.621 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1000ELj1008ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1000ELj1008ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 85.475 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj2048ELj128ELj256ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj2048ELj128ELj256ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 119.205 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj16384ELj512ELj128ELj256ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj16384ELj512ELj128ELj256ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 41 registers, used 9 barriers
+ptxas info    : Compile time = 143.366 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj1536ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj1536ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 147.355 ms
+nn512x1024-16x128 original {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 5, 'STS.128': 0}
+nn1000x1008-64x128 original {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nn4096x64-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn4096x2048-128x256 original {'LDTM': 64, 'LDTM.32': 0, 'UTMASTG': 8, 'BAR.SYNC': 19, 'STS.128': 64}
+nn16384x512-128x256 original {'LDTM': 64, 'LDTM.32': 0, 'UTMASTG': 8, 'BAR.SYNC': 19, 'STS.128': 64}
+nn4096x1536-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn1000x1008-64x128 b {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nn4096x64-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn512x1024-16x128 b {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 5, 'STS.128': 0}
+nn4096x2048-128x256 b {'LDTM': 64, 'LDTM.32': 0, 'UTMASTG': 8, 'BAR.SYNC': 19, 'STS.128': 64}
+nn16384x512-128x256 b {'LDTM': 64, 'LDTM.32': 0, 'UTMASTG': 8, 'BAR.SYNC': 19, 'STS.128': 64}
+nn4096x1536-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1024ELj1024ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1024ELj1024ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 75.039 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj7168ELj2048ELj128ELj224ELj64ELj1ELj128ELj128ELj128ELj7ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj1EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj7168ELj2048ELj128ELj224ELj64ELj1ELj128ELj128ELj128ELj7ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj1EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 41 registers, used 9 barriers
+ptxas info    : Compile time = 99.546 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj512ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj512ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 161.457 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj512ELj512ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj12ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj512ELj512ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj12ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 9 barriers
+ptxas info    : Compile time = 102.830 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj2048ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj2048ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 137.045 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj3072ELj3072ELj128ELj256ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj3072ELj3072ELj128ELj256ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 105.519 ms
+nn1024x1024-64x128 original {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nt7168x2048-128x224 original {'LDTM': 56, 'LDTM.32': 0, 'UTMASTG': 7, 'BAR.SYNC': 17, 'STS.128': 56}
+nn4096x512-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn512x512-16x128 original {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 5, 'STS.128': 0}
+nn3072x3072-128x256 original {'LDTM': 64, 'LDTM.32': 0, 'UTMASTG': 8, 'BAR.SYNC': 19, 'STS.128': 64}
+nn4096x2048-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn1024x1024-64x128 b {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nt7168x2048-128x224 b {'LDTM': 56, 'LDTM.32': 0, 'UTMASTG': 7, 'BAR.SYNC': 17, 'STS.128': 56}
+nn4096x512-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn512x512-16x128 b {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 5, 'STS.128': 0}
+nn4096x2048-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn3072x3072-128x256 b {'LDTM': 64, 'LDTM.32': 0, 'UTMASTG': 8, 'BAR.SYNC': 19, 'STS.128': 64}
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj7168ELj2048ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj7168ELj2048ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 78.671 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj256ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj256ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 135.150 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj768ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj768ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 145.687 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj128ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj128ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 121.852 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj2048ELj512ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj2048ELj512ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 58 registers, used 9 barriers
+ptxas info    : Compile time = 156.122 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj2048ELj512ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj2048ELj512ELj64ELj128ELj64ELj1ELj128ELj128ELj128ELj10ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 123.835 ms
+nt7168x2048-64x128 original {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nn4096x256-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn4096x768-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn4096x128-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn2048x512-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn2048x512-64x128 original {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nt7168x2048-64x128 b {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nn4096x256-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn4096x768-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn4096x128-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn2048x512-64x128 b {'LDTM': 8, 'LDTM.32': 0, 'UTMASTG': 16, 'BAR.SYNC': 11, 'STS.128': 0}
+nn2048x512-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj256ELj256ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj12ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj256ELj256ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj12ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 9 barriers
+ptxas info    : Compile time = 69.762 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj128ELj128ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj11ELj128ELj128ELj1ELb0ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj128ELj128ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj11ELj128ELj128ELj1ELb0ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 9 barriers
+ptxas info    : Compile time = 40.307 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj2560ELj2560ELj192ELj128ELj64ELj1ELj128ELj128ELj128ELj7ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj2560ELj2560ELj192ELj128ELj64ELj1ELj128ELj128ELj128ELj7ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 106.893 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1896ELj512ELj128ELj128ELj64ELj1ELj128ELj128ELj128ELj8ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1896ELj512ELj128ELj128ELj64ELj1ELj128ELj128ELj128ELj8ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 96.422 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj576ELj7168ELj128ELj160ELj64ELj1ELj128ELj128ELj128ELj7ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj576ELj7168ELj128ELj160ELj64ELj1ELj128ELj128ELj128ELj7ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 55 registers, used 9 barriers
+ptxas info    : Compile time = 86.565 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj576ELj7168ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj11ELj128ELj128ELj1ELb0ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_0ELj0ELj576ELj7168ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj11ELj128ELj128ELj1ELb0ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 9 barriers
+ptxas info    : Compile time = 68.385 ms
+nn256x256-16x128 original {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 5, 'STS.128': 0}
+nn128x128-16x128 original {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 4, 'STS.128': 0}
+nn2560x2560-192x128 original {'LDTM': 24, 'LDTM.32': 0, 'UTMASTG': 48, 'BAR.SYNC': 27, 'STS.128': 0}
+nn1896x512-128x128 original {'LDTM': 32, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 11, 'STS.128': 32}
+nt576x7168-128x160 original {'LDTM': 40, 'LDTM.32': 0, 'UTMASTG': 5, 'BAR.SYNC': 13, 'STS.128': 40}
+nt576x7168-16x128 original {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 4, 'STS.128': 0}
+nn256x256-16x128 b {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 5, 'STS.128': 0}
+nn128x128-16x128 b {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 4, 'STS.128': 0}
+nn2560x2560-192x128 b {'LDTM': 24, 'LDTM.32': 0, 'UTMASTG': 48, 'BAR.SYNC': 27, 'STS.128': 0}
+nn1896x512-128x128 b {'LDTM': 32, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 11, 'STS.128': 32}
+nt576x7168-128x160 b {'LDTM': 40, 'LDTM.32': 0, 'UTMASTG': 5, 'BAR.SYNC': 13, 'STS.128': 40}
+nt576x7168-16x128 b {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 4, 'STS.128': 0}
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj520ELj200ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj11ELj128ELj128ELj1ELb0ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj520ELj200ELj16ELj128ELj64ELj1ELj128ELj128ELj128ELj11ELj128ELj128ELj1ELb0ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 9 barriers
+ptxas info    : Compile time = 59.126 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj4096ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj4096ELj4096ELj240ELj128ELj64ELj1ELj128ELj128ELj128ELj6ELj128ELj128ELj2ELb1ELj148ELj128ELb1ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 9 barriers
+ptxas info    : Compile time = 138.849 ms
+ptxas info    : 12 bytes gmem
+ptxas info    : Compiling entry function '_ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1536ELj1536ELj128ELj128ELj64ELj1ELj128ELj128ELj128ELj8ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_' for 'sm_100f'
+ptxas info    : Function properties for _ZN9deep_gemm20sm100_bf16_gemm_implILN4cute4UMMA5MajorE0ELS3_1ELj0ELj1536ELj1536ELj128ELj128ELj64ELj1ELj128ELj128ELj128ELj8ELj128ELj128ELj2ELb0ELj148ELj128ELb0ELb1ELNS_8GemmTypeE0ELb0EfNS_8epilogue9operators8IdentityELm100ELj2EEEvPijjjNS_20EpilogueOperatorArgsE14CUtensorMap_stSA_SA_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 9 barriers
+ptxas info    : Compile time = 91.797 ms
+nn520x200-16x128 original {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 4, 'STS.128': 0}
+nn4096x4096-240x128 original {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn1536x1536-128x128 original {'LDTM': 32, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 11, 'STS.128': 32}
+nn520x200-16x128 b {'LDTM': 2, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 4, 'STS.128': 0}
+nn4096x4096-240x128 b {'LDTM': 30, 'LDTM.32': 0, 'UTMASTG': 60, 'BAR.SYNC': 33, 'STS.128': 0}
+nn1536x1536-128x128 b {'LDTM': 32, 'LDTM.32': 0, 'UTMASTG': 4, 'BAR.SYNC': 11, 'STS.128': 32}
+[mrun] exit 0 after 40.1 s

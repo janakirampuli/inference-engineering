@@ -1,0 +1,471 @@
+NVIDIA B200, 1000.00 W, 44.00
+== first checks
+sum 1024x4096x1024       lt                                8.421 us    1020 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.088 us     775 TFLOPS  time / fastest cuBLAS 1.3167 (1.3167 to 1.3167)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0:tc128                    11.444 us     751 TFLOPS  time / fastest cuBLAS 1.3590 (1.3590 to 1.3590)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0                          12.519 us     686 TFLOPS  time / fastest cuBLAS 1.4866 (1.4866 to 1.4866)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.07e-06
+sum 1536x1536x1536       lt                                7.054 us    1027 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.657 us     837 TFLOPS  time / fastest cuBLAS 1.2272 (1.2272 to 1.2272)  clock 1957 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.880 us     816 TFLOPS  time / fastest cuBLAS 1.2588 (1.2588 to 1.2588)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0                          11.454 us     633 TFLOPS  time / fastest cuBLAS 1.6237 (1.6237 to 1.6237)  clock 1957 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 1.81e-06
+sum 300x200x520          lt                                6.354 us      10 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 300x200x520          k26                               5.774 us      11 TFLOPS  time / fastest cuBLAS 0.9087 (0.9087 to 0.9087)  clock 1965 MHz
+sum 300x200x520          k26:sg0:tc128                     5.739 us      11 TFLOPS  time / fastest cuBLAS 0.9032 (0.9032 to 0.9032)  clock 1965 MHz
+sum 300x200x520          k26:sg0                           7.278 us       9 TFLOPS  time / fastest cuBLAS 1.1454 (1.1454 to 1.1454)  clock 1965 MHz
+check after 300x200x520 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+check after 300x200x520 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.29e-07
+sum 1000x1000x1000       lt                                6.350 us     315 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1000x1000x1000       k26                               9.419 us     212 TFLOPS  time / fastest cuBLAS 1.4834 (1.4834 to 1.4834)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0:tc128                     9.157 us     218 TFLOPS  time / fastest cuBLAS 1.4421 (1.4421 to 1.4421)  clock 1965 MHz
+sum 1000x1000x1000       k26:sg0                          11.045 us     181 TFLOPS  time / fastest cuBLAS 1.7395 (1.7395 to 1.7395)  clock 1965 MHz
+check after 1000x1000x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.04e-06
+check after 1000x1000x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 5.26e-07
+sum 640x64x640           lt                                6.331 us       8 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 640x64x640           k26                               4.520 us      12 TFLOPS  time / fastest cuBLAS 0.7139 (0.7139 to 0.7139)  clock 1965 MHz
+sum 640x64x640           k26:sg0:tc128                     4.758 us      11 TFLOPS  time / fastest cuBLAS 0.7515 (0.7515 to 0.7515)  clock 1965 MHz
+sum 640x64x640           k26:sg0                           6.039 us       9 TFLOPS  time / fastest cuBLAS 0.9539 (0.9539 to 0.9539)  clock 1965 MHz
+check after 640x64x640 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+check after 640x64x640 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.3e-07
+sum 2560x2560x2560       lt                               23.873 us    1406 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1755 MHz
+sum 2560x2560x2560       k26                              31.630 us    1061 TFLOPS  time / fastest cuBLAS 1.3249 (1.3249 to 1.3249)  clock 1755 MHz
+sum 2560x2560x2560       k26:sg0:tc128                    28.312 us    1185 TFLOPS  time / fastest cuBLAS 1.1859 (1.1859 to 1.1859)  clock 1740 MHz
+sum 2560x2560x2560       k26:sg0                          32.780 us    1024 TFLOPS  time / fastest cuBLAS 1.3731 (1.3731 to 1.3731)  clock 1965 MHz
+check after 2560x2560x2560 k26: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+check after 2560x2560x2560 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 8.57e-06
+ALL CHECKS PASSED
+exit 0 (bench nn 1024x4096x1024,1536x1536x1536,300x200x520,1000x1000x1000,640x64x640,2560x2560x2560 lt,k26,k26:sg0:tc128,k26:sg0) at 2 s
+sum 128x7168x576         lt                                9.509 us     111 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 128x7168x576         k26                               6.957 us     152 TFLOPS  time / fastest cuBLAS 0.7316 (0.7316 to 0.7316)  clock 1965 MHz
+sum 128x7168x576         k26:sg0:tc128                     8.211 us     129 TFLOPS  time / fastest cuBLAS 0.8634 (0.8634 to 0.8634)  clock 1965 MHz
+sum 128x7168x576         k26:sg0                           9.204 us     115 TFLOPS  time / fastest cuBLAS 0.9679 (0.9679 to 0.9679)  clock 1965 MHz
+check after 128x7168x576 k26: 1 launches, 0 with errors, 0 elements off, max rel error 6.11e-07
+check after 128x7168x576 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 9.91e-07
+check after 128x7168x576 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 7.09e-07
+sum 4096x7168x256        lt                               13.783 us    1091 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1920 MHz
+sum 4096x7168x256        k26                              14.843 us    1013 TFLOPS  time / fastest cuBLAS 1.0769 (1.0769 to 1.0769)  clock 1965 MHz
+sum 4096x7168x256        k26:sg0:tc128                    17.577 us     855 TFLOPS  time / fastest cuBLAS 1.2752 (1.2752 to 1.2752)  clock 1920 MHz
+sum 4096x7168x256        k26:sg0                          16.060 us     936 TFLOPS  time / fastest cuBLAS 1.1652 (1.1652 to 1.1652)  clock 1965 MHz
+check after 4096x7168x256 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.13e-05
+check after 4096x7168x256 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 4.4e-06
+sum 257x72x264           lt                                6.298 us       2 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1920 MHz
+sum 257x72x264           k26                               5.152 us       2 TFLOPS  time / fastest cuBLAS 0.8181 (0.8181 to 0.8181)  clock 1920 MHz
+sum 257x72x264           k26:sg0:tc128                     5.208 us       2 TFLOPS  time / fastest cuBLAS 0.8270 (0.8270 to 0.8270)  clock 1965 MHz
+sum 257x72x264           k26:sg0                           6.595 us       1 TFLOPS  time / fastest cuBLAS 1.0472 (1.0472 to 1.0472)  clock 1920 MHz
+check after 257x72x264 k26: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+check after 257x72x264 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 2.89e-07
+sum 2000x520x1000        lt                                6.356 us     327 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 2000x520x1000        k26                               7.898 us     263 TFLOPS  time / fastest cuBLAS 1.2426 (1.2426 to 1.2426)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0:tc128                     7.360 us     283 TFLOPS  time / fastest cuBLAS 1.1578 (1.1578 to 1.1578)  clock 1965 MHz
+sum 2000x520x1000        k26:sg0                          10.897 us     191 TFLOPS  time / fastest cuBLAS 1.7142 (1.7142 to 1.7142)  clock 1965 MHz
+check after 2000x520x1000 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.26e-06
+check after 2000x520x1000 k26:sg0: 1 launches, 0 with errors, 0 elements off, max rel error 6.21e-07
+ALL CHECKS PASSED
+exit 0 (bench nt 128x7168x576,4096x7168x256,257x72x264,2000x520x1000 lt,k26,k26:sg0:tc128,k26:sg0) at 4 s
+== probe
+
+== part c: cycles for one instruction of a kind in warp 8 of a block of 11 warps, medians of the blocks and of 6
+   launches. The other warps are gone, test a barrier in a loop, or sleep in a wait with a time limit. "after" is
+   the cycles from the completion of their barrier until warp 9 goes on
+instruction                                    n others |  lane 0:           arrived | elected:           arrived |  after
+                                                        |  1 block 148 blks 148 blks |  1 block 148 blks 148 blks |       
+the loop alone                                32 gone   |      0.3      0.3       11 |      0.3      0.3       11 |      0
+the loop alone                                32 loop   |      0.3      0.3       11 |      0.4      0.4       16 |    135
+the loop alone                                32 sleep  |      0.3      0.3       13 |      0.3      0.3       11 |    170
+one read of the clock                         32 gone   |     24.7     24.7      793 |     24.7     24.7      793 |      0
+one read of the clock                         32 loop   |     24.7     24.7      793 |     24.7     24.7      793 |    135
+one read of the clock                         32 sleep  |     24.7     24.7      793 |     24.7     24.7      793 |    170
+four reads of the clock                       32 gone   |    170.4    170.4     5455 |    170.4    170.4     5455 |      0
+four reads of the clock                       32 loop   |    170.4    170.4     5455 |    170.4    170.4     5455 |    135
+four reads of the clock                       32 sleep  |    170.4    170.4     5455 |    170.4    170.4     5456 |    170
+a mark: read of the clock and a store         32 gone   |     18.4     18.4      592 |     19.6     19.7      633 |      0
+a mark: read of the clock and a store         32 loop   |     18.9     19.0      610 |     20.2     20.3      653 |    135
+a mark: read of the clock and a store         32 sleep  |     19.0     19.0      611 |     19.6     19.8      634 |    170
+a store to global memory                      32 gone   |      6.6      6.7      217 |      6.9      7.0      226 |      0
+a store to global memory                      32 loop   |      7.5      7.6      247 |      7.5      7.6      247 |    135
+a store to global memory                      32 sleep  |      7.5      7.6      247 |      8.2      8.3      269 |    170
+
+== part h: the first instructions of a block. Warp 8 of a block of 11 warps makes its barriers and one lane issues
+   four TMA copies of 16 KB. Cycles since the entry of the thread, medians of the blocks and of 6 launches
+what                               blocks   |  start   init  fence   sync | prefch  elect expect | copy 1 copy 2 copy 3 copy 4 | arrived
+as the kernel does                 1        |     66    126    513    515 |    717    721    783 |    854   1054   1141   1228 |   1761
+as the kernel does                 148      |     66    126    496    498 |    704    708    770 |    834   1034   1121   1208 |   2177
+with a prefetch of the first box   1        |     66    128    281    283 |    512    516    578 |    620    820    907    994 |   1529
+with a prefetch of the first box   148      |     66    126    487    489 |    710    714    776 |    818   1018   1105   1192 |   2196
+without the fence                  1        |     66    126    508    510 |    712    716    778 |    849   1049   1136   1223 |   1758
+without the fence                  148      |     66    126    493    495 |    701    705    767 |    831   1031   1118   1205 |   2160
+
+== part g: tcgen05.mma of one block with M = 64 and M = 128, K = 16, one lane by elect.sync. Cycles until `count`
+   products are issued and until they are done, medians of 148 blocks and of 6 launches
+M     N     | 4 issued     done | 16 issued     done | 64 issued     done |    a product
+64    64    |      130      321 |      480      709 |     2002     2245 |         32.0
+64    128   |      130      449 |      717     1221 |     3789     4293 |         64.0
+64    256   |      130      705 |     1229     2245 |     7373     8389 |        128.0
+128   64    |      130      385 |      626      965 |     2930     3269 |         48.0
+128   128   |      130      465 |      770     1237 |     3842     4309 |         64.0
+128   256   |      130      721 |     1261     2261 |     7405     8405 |        128.0
+probe finished
+exit 0 (probe fgh) at 5 s
+== a few marks outside the loops
+trace 1536x1536x1536 k26: 8.719 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1157  median    1246  max    1345  (864 values)
+trace stores mark  3: cycles min    1700  median    1893  max    2196  (864 values)
+trace stores mark  2: cycles min    7557  median    7669  max    8091  (864 values)
+trace stores mark  4: cycles min    8126  median    8303  max    8961  (864 values)
+trace stores mark  5: cycles min    8427  median    8648  max    9334  (864 values)
+trace stores mark 20: cycles min    8943  median    9166  max    9883  (864 values)
+trace stores mark  8: cycles min   10861  median   11505  max   12264  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 6816 ns
+trace launch 1: runs 6880 ns, starts 1856 ns after the launch before it ended
+trace launch 2: runs 7008 ns, starts 1824 ns after the launch before it ended
+trace launch 3: runs 6880 ns, starts 1856 ns after the launch before it ended
+trace starts: 32 32 64 32 32 64 64 64 64 32 32 64 32 32 32 32 32 32 32
+trace ends:   6624 6656 6784 6656 6688 6688 6656 6656 6720 6816 6624 6784 6688 6752 6592 6720 6784 6656 6752
+exit 0 (bench_trace trace nn 1536x1536x1536 k26) at 6 s
+trace 1536x1536x1536 k26:sg0:tc128: 9.329 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1391  median    1511  max    1679  (864 values)
+trace stores mark  3: cycles min    1913  median    2116  max    2469  (432 values)
+trace stores mark  2: cycles min    8676  median    8796  max    8993  (864 values)
+trace stores mark  4: cycles min    9488  median    9613  max    9759  (432 values)
+trace stores mark  5: cycles min    9876  median    9994  max   10141  (864 values)
+trace stores mark 20: cycles min   10385  median   10514  max   10696  (864 values)
+trace stores mark  8: cycles min   12421  median   12834  max   13021  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (432 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 7392 ns
+trace launch 1: runs 7424 ns, starts 1888 ns after the launch before it ended
+trace launch 2: runs 7424 ns, starts 1888 ns after the launch before it ended
+trace launch 3: runs 7392 ns, starts 1888 ns after the launch before it ended
+trace starts: 32 64 32 64 64 64 64 64 96 64 96 96 64 128 96 96 96 96 128
+trace ends:   7296 7392 7328 7392 7360 7328 7264 7424 7392 7392 7328 7328 7360 7424 7424 7360 7392 7360 7392
+exit 0 (bench_trace trace nn 1536x1536x1536 k26:sg0:tc128) at 6 s
+trace 1024x1024x1024 k26: 7.909 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1134  median    1215  max    1286  (768 values)
+trace adds   mark  3: cycles min    1671  median    1848  max    2106  (768 values)
+trace adds   mark  2: cycles min    3015  median    3567  max    4268  (768 values)
+trace adds   mark  4: cycles min    4634  median    5331  max    6864  (768 values)
+trace adds   mark  5: cycles min    5532  median    6395  max    8499  (768 values)
+trace adds   mark 20: cycles min    5971  median    7308  max    9542  (768 values)
+trace adds   mark  8: cycles min    7078  median    8829  max   10636  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 5888 ns
+trace launch 1: runs 5856 ns, starts 1952 ns after the launch before it ended
+trace launch 2: runs 5952 ns, starts 1952 ns after the launch before it ended
+trace launch 3: runs 5920 ns, starts 1952 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 0 0 32 32 0 0 0 0 32
+trace ends:   5120 5152 5024 5248 5088 5120 5152 5056 5632 5824 5280 5152 5792 5952 5408 5440 5696
+exit 0 (bench_trace trace nn 1024x1024x1024 k26) at 7 s
+trace 1536x256x1536 k26: 5.343 us per launch in a row of 2000, 144 blocks
+trace stores mark 17: cycles min    1162  median    1242  max    1357  (864 values)
+trace stores mark  3: cycles min    1697  median    1870  max    2113  (864 values)
+trace stores mark  2: cycles min    1934  median    2027  max    2147  (864 values)
+trace stores mark  4: cycles min    2634  median    2799  max    2978  (864 values)
+trace stores mark  5: cycles min    2987  median    3151  max    3327  (864 values)
+trace stores mark 20: cycles min    3499  median    3671  max    3876  (864 values)
+trace stores mark  8: cycles min    5592  median    6004  max    6196  (864 values)
+trace stores mark 21: cycles min       4  median       4  max       4  (864 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 3360 ns
+trace launch 1: runs 3424 ns, starts 11616 ns after the launch before it ended
+trace launch 2: runs 3456 ns, starts 1824 ns after the launch before it ended
+trace launch 3: runs 3488 ns, starts 1824 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 32 0 32 32 32 0 32 0 0 0
+trace ends:   3360 3424 3392 3392 3360 3488 3424 3360 3424 3424 3392 3424 3360 3360 3328 3424 3424 3424 3360
+exit 0 (bench_trace trace nn 1536x256x1536 k26) at 8 s
+trace 1024x4096x1024 k26: 11.505 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1144  median    1225  max    1338  (768 values)
+trace adds   mark  3: cycles min    1681  median    1874  max    2132  (768 values)
+trace adds   mark  2: cycles min   10997  median   12041  max   13540  (768 values)
+trace adds   mark  4: cycles min   11789  median   12726  max   14283  (768 values)
+trace adds   mark  5: cycles min   12064  median   13062  max   14613  (768 values)
+trace adds   mark 20: cycles min   12566  median   13563  max   15125  (768 values)
+trace adds   mark  8: cycles min   15126  median   16236  max   17797  (768 values)
+trace adds   mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 9952 ns
+trace launch 1: runs 9824 ns, starts 1632 ns after the launch before it ended
+trace launch 2: runs 9696 ns, starts 1600 ns after the launch before it ended
+trace launch 3: runs 9920 ns, starts 1728 ns after the launch before it ended
+trace starts: 0 32 32 32 64 32 64 64 32 32 32 32 32 32 32 0 32
+trace ends:   9248 9120 9920 9920 9888 9472 9696 9696 8864 9152 9408 9824 9088 8800 8992 9280 9056
+exit 0 (bench_trace trace nn 1024x4096x1024 k26) at 8 s
+trace 2048x2048x2048 k26: 15.183 us per launch in a row of 2000, 128 blocks
+trace stores mark 17: cycles min    1155  median    1238  max    1330  (768 values)
+trace stores mark  3: cycles min    1878  median    2029  max    2216  (768 values)
+trace stores mark  2: cycles min   16648  median   16796  max   16969  (768 values)
+trace stores mark  4: cycles min   17676  median   17829  max   18010  (768 values)
+trace stores mark  5: cycles min   18445  median   18599  max   18783  (768 values)
+trace stores mark 20: cycles min   19028  median   19244  max   19456  (768 values)
+trace stores mark  8: cycles min   21374  median   23335  max   23561  (768 values)
+trace stores mark 21: cycles min      32  median      32  max      32  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13344 ns
+trace launch 1: runs 13376 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 13376 ns, starts 1856 ns after the launch before it ended
+trace launch 3: runs 13376 ns, starts 1824 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 0 0 32 32 0 0 0 0 32
+trace ends:   13280 13344 13312 13344 13152 13152 13184 13184 13312 13216 13152 13152 13248 13280 13312 13280 13344
+exit 0 (bench_trace trace nn 2048x2048x2048 k26) at 9 s
+trace 2560x2560x2560 k26:sg0:tc128: 26.284 us per launch in a row of 2000, 148 blocks
+trace stores mark 17: cycles min    1671  median    1840  max    2058  (888 values)
+trace stores mark  3: cycles min    2234  median    2545  max    3074  (444 values)
+trace stores mark  2: cycles min   25230  median   35992  max   37378  (888 values)
+trace stores mark  4: cycles min   25974  median   36709  max   37995  (444 values)
+trace stores mark  5: cycles min   27864  median   38648  max   40005  (888 values)
+trace stores mark 20: cycles min   28286  median   39120  max   40507  (888 values)
+trace stores mark  8: cycles min   29454  median   41222  max   42824  (888 values)
+trace stores mark 21: cycles min      60  median      80  max      80  (444 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 25632 ns
+trace launch 1: runs 26048 ns, starts 2016 ns after the launch before it ended
+trace launch 2: runs 25984 ns, starts 2016 ns after the launch before it ended
+trace launch 3: runs 26208 ns, starts 2048 ns after the launch before it ended
+trace starts: 0 32 32 64 64 32 64 64 64 64 64 96 64 128 96 96 96 96 96 96
+trace ends:   25600 25472 25312 25760 25440 25664 25760 25792 25664 25728 25568 25536 25792 19840 19776 19488 19744 19616 19712 19808
+exit 0 (bench_trace trace nn 2560x2560x2560 k26:sg0:tc128) at 10 s
+trace 4096x7168x576 k26: 37.320 us per launch in a row of 2000, 96 blocks
+trace stores mark 17: cycles min    1097  median    1148  max    1220  (576 values)
+trace stores mark  3: cycles min    1663  median    1857  max    2040  (576 values)
+trace stores mark  2: cycles min   33415  median   57583  max   57855  (576 values)
+trace stores mark  4: cycles min   34027  median   58615  max   58889  (576 values)
+trace stores mark  5: cycles min   34328  median   59383  max   59648  (576 values)
+trace stores mark 20: cycles min   34838  median   60021  max   60304  (576 values)
+trace stores mark  8: cycles min   35579  median   63828  max   64420  (576 values)
+trace stores mark 21: cycles min     112  median     112  max     112  (576 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 35520 ns
+trace launch 1: runs 35584 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 35616 ns, starts 1856 ns after the launch before it ended
+trace launch 3: runs 35616 ns, starts 1856 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 0 32 32 0 0 32
+trace ends:   35552 20608 35424 35424 20192 35264 35264 20192 35232 35232 20064 35200 20256
+exit 0 (bench_trace trace nt 4096x7168x576 k26) at 10 s
+trace 4096x7168x576 k26:sg0:tc128: 36.423 us per launch in a row of 2000, 148 blocks
+trace stores mark 17: cycles min    1354  median    1442  max    2786  (888 values)
+trace stores mark  3: cycles min    2270  median    2887  max    4276  (444 values)
+trace stores mark  2: cycles min   40922  median   42023  max   53004  (888 values)
+trace stores mark  4: cycles min   42322  median   43317  max   54300  (444 values)
+trace stores mark  5: cycles min   42697  median   43736  max   55417  (888 values)
+trace stores mark 20: cycles min   43214  median   44255  max   55851  (888 values)
+trace stores mark  8: cycles min   44410  median   46419  max   58152  (888 values)
+trace stores mark 21: cycles min     112  median     112  max     112  (444 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 36384 ns
+trace launch 1: runs 36992 ns, starts 2080 ns after the launch before it ended
+trace launch 2: runs 36928 ns, starts 2112 ns after the launch before it ended
+trace launch 3: runs 36512 ns, starts 2144 ns after the launch before it ended
+trace starts: 32 64 64 64 64 64 64 64 64 64 64 96 96 128 96 96 128 128 128 128
+trace ends:   35264 36352 36160 30272 30240 30272 29760 29312 30240 29888 30048 29760 29376 30272 29920 30048 30048 29312 30528 29376
+exit 0 (bench_trace trace nt 4096x7168x576 k26:sg0:tc128) at 11 s
+trace 4096x7168x256 k26: 15.424 us per launch in a row of 2000, 128 blocks
+trace adds   mark 17: cycles min    1088  median    1172  max    1267  (768 values)
+trace adds   mark  3: cycles min    1645  median    1782  max    1974  (768 values)
+trace adds   mark  2: cycles min   17876  median   18645  max   19981  (768 values)
+trace adds   mark  4: cycles min   18750  median   19440  max   20755  (768 values)
+trace adds   mark  5: cycles min   19046  median   19782  max   21111  (768 values)
+trace adds   mark 20: cycles min   19537  median   20286  max   21611  (768 values)
+trace adds   mark  8: cycles min   22098  median   22955  max   24284  (768 values)
+trace adds   mark 21: cycles min      56  median      56  max      56  (768 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 13600 ns
+trace launch 1: runs 13408 ns, starts 1632 ns after the launch before it ended
+trace launch 2: runs 13600 ns, starts 1824 ns after the launch before it ended
+trace launch 3: runs 13568 ns, starts 1824 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 0 0 32 32 0 0 0 0 32
+trace ends:   13248 13280 13440 13216 13056 12960 13024 12864 13376 13280 12896 12864 13344 13216 13216 13152 12800
+exit 0 (bench_trace trace nt 4096x7168x256 k26) at 11 s
+trace 4096x4096x4096 k26: 92.419 us per launch in a row of 2000, 148 blocks
+trace stores mark 17: cycles min    1913  median    2438  max    3025  (888 values)
+trace stores mark  3: cycles min    3407  median    4379  max    5343  (444 values)
+trace stores mark  2: cycles min  100752  median  117496  max  119255  (888 values)
+trace stores mark  4: cycles min  101690  median  118511  max  119748  (444 values)
+trace stores mark  5: cycles min  103505  median  120627  max  122750  (888 values)
+trace stores mark 20: cycles min  103973  median  121236  max  123438  (888 values)
+trace stores mark  8: cycles min  106090  median  124286  max  127033  (888 values)
+trace stores mark 21: cycles min     128  median     128  max     128  (444 values)
+trace steps asked  :
+trace steps arrived:
+trace launch 0: runs 89600 ns
+trace launch 1: runs 90304 ns, starts 1920 ns after the launch before it ended
+trace launch 2: runs 90144 ns, starts 1984 ns after the launch before it ended
+trace launch 3: runs 89984 ns, starts 2080 ns after the launch before it ended
+trace starts: 32 32 32 64 64 64 64 64 96 64 96 96 96 128 96 96 96 128 128 128
+trace ends:   89472 89792 89472 89792 89440 89504 89312 89728 89376 89696 89440 89344 89536 89600 89472 89376 89696 77856 78176 78112
+exit 0 (bench_trace trace nn 4096x4096x4096 k26) at 12 s
+== all marks
+trace 1536x1536x1536 k26: 11.268 us per launch in a row of 2000, 144 blocks
+trace stores mark 64: cycles min     274  median     308  max     377  (864 values)
+trace stores mark 65: cycles min     390  median     418  max     478  (864 values)
+trace stores mark 66: cycles min     603  median     640  max     715  (864 values)
+trace stores mark 15: cycles min     630  median     667  max     742  (864 values)
+trace stores mark 67: cycles min     688  median     725  max     800  (864 values)
+trace stores mark 14: cycles min     435  median     465  max     493  (864 values)
+trace stores mark  0: cycles min     705  median     744  max     819  (864 values)
+trace stores mark 16: cycles min     987  median    1024  max    1102  (864 values)
+trace stores mark 68: cycles min     783  median     818  max     892  (864 values)
+trace stores mark  1: cycles min     876  median     902  max     973  (864 values)
+trace stores mark 69: cycles min    1232  median    1270  max    1344  (864 values)
+trace stores mark 70: cycles min    1290  median    1326  max    1400  (864 values)
+trace stores mark 71: cycles min    1327  median    1373  max    1449  (864 values)
+trace stores mark 72: cycles min    1419  median    1466  max    1539  (864 values)
+trace stores mark 73: cycles min    1409  median    1439  max    1515  (864 values)
+trace stores mark 17: cycles min    1509  median    1547  max    1617  (864 values)
+trace stores mark 74: cycles min    1144  median    1189  max    1269  (864 values)
+trace stores mark  3: cycles min    2022  median    2103  max    2237  (864 values)
+trace stores mark  2: cycles min   12226  median   12285  max   12388  (864 values)
+trace stores mark  4: cycles min   12845  median   12949  max   13056  (864 values)
+trace stores mark  5: cycles min   13132  median   13238  max   13346  (864 values)
+trace stores mark 18: cycles min   13218  median   13320  max   13433  (864 values)
+trace stores mark 23: cycles min   13493  median   13596  max   13711  (864 values)
+trace stores mark 20: cycles min   13677  median   13778  max   13893  (864 values)
+trace stores mark  7: cycles min   14716  median   15009  max   15308  (864 values)
+trace stores mark  9: cycles min   14326  median   14427  max   14540  (864 values)
+trace stores mark  8: cycles min   15676  median   16096  max   16278  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (864 values)
+trace stores mark  6: cycles min    2906  median    2975  max    3034  (864 values)
+trace stores mark 11: cycles min    6914  median    7011  max    7114  (864 values)
+trace stores mark 22: cycles min    1152  median    1152  max    1158  (864 values)
+trace steps asked  : 1580 1960 2338 2716 3094 3472 4021 4503 4986 5470 5952 6435 6917 7401 7884 8366
+trace steps arrived: 2130 2484 2851 3245 3628 3999 4546 5015 5501 5983 6461 6949 7423 7910 8390 8875
+trace launch 0: runs 9216 ns
+trace launch 1: runs 9344 ns, starts 1824 ns after the launch before it ended
+trace launch 2: runs 9376 ns, starts 1792 ns after the launch before it ended
+trace launch 3: runs 9376 ns, starts 1824 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 0 0 32 32 32 0 0 0 0 0
+trace ends:   9120 9152 9280 9248 9248 9184 9184 9216 9248 9248 9216 9376 9312 9344 9280 9312 9280 9248 9248
+exit 0 (bench_tracef trace nn 1536x1536x1536 k26) at 13 s
+trace 1536x1536x1536 k26:sg0:tc128: 11.162 us per launch in a row of 2000, 144 blocks
+trace stores mark 64: cycles min     281  median     307  max     354  (864 values)
+trace stores mark 65: cycles min     381  median     408  max     468  (864 values)
+trace stores mark 66: cycles min     593  median     631  max     702  (864 values)
+trace stores mark 15: cycles min     616  median     654  max     725  (864 values)
+trace stores mark 67: cycles min     715  median     772  max     876  (864 values)
+trace stores mark 14: cycles min     692  median     763  max     870  (864 values)
+trace stores mark  0: cycles min     757  median     827  max     931  (864 values)
+trace stores mark 16: cycles min    1206  median    1385  max    1623  (864 values)
+trace stores mark 68: cycles min     833  median     890  max     993  (864 values)
+trace stores mark  1: cycles min     910  median     966  max    1065  (864 values)
+trace stores mark 69: cycles min    1493  median    1604  max    1772  (864 values)
+trace stores mark 70: cycles min    1576  median    1675  max    1834  (864 values)
+trace stores mark 71: cycles min    1619  median    1709  max    1868  (864 values)
+trace stores mark 72: cycles min    1676  median    1766  max    1922  (864 values)
+trace stores mark 73: cycles min    1695  median    1787  max    1927  (864 values)
+trace stores mark 17: cycles min    1740  median    1831  max    1986  (864 values)
+trace stores mark 74: cycles min    1682  median    1799  max    1913  (432 values)
+trace stores mark  3: cycles min    2248  median    2406  max    2616  (432 values)
+trace stores mark  2: cycles min   11982  median   12070  max   12221  (864 values)
+trace stores mark  4: cycles min   12806  median   12932  max   13066  (432 values)
+trace stores mark  5: cycles min   13104  median   13249  max   13391  (864 values)
+trace stores mark 18: cycles min   13173  median   13324  max   13481  (864 values)
+trace stores mark 23: cycles min   13447  median   13603  max   13753  (864 values)
+trace stores mark 20: cycles min   13626  median   13785  max   13933  (864 values)
+trace stores mark  7: cycles min   14641  median   15015  max   15393  (864 values)
+trace stores mark  9: cycles min   14277  median   14424  max   14563  (864 values)
+trace stores mark  8: cycles min   15670  median   16124  max   16279  (864 values)
+trace stores mark 21: cycles min      24  median      24  max      24  (432 values)
+trace stores mark  6: cycles min    2905  median    2927  max    2960  (864 values)
+trace stores mark 11: cycles min    7076  median    7177  max    7279  (432 values)
+trace stores mark 22: cycles min    1056  median    1056  max    1109  (432 values)
+trace steps asked  : 1855 2210 2565 2920 3275 3630 4102 4562 5022 5481 5941 6400 6859 7318 7777 8236
+trace steps arrived: 2435 2750 3071 3435 3800 4147 4624 5096 5560 6035 6508 6992 7467 7952 8438 8929
+trace launch 0: runs 9120 ns
+trace launch 1: runs 9248 ns, starts 1888 ns after the launch before it ended
+trace launch 2: runs 9216 ns, starts 1920 ns after the launch before it ended
+trace launch 3: runs 9280 ns, starts 1824 ns after the launch before it ended
+trace starts: 0 32 32 32 64 64 64 64 64 64 64 64 64 96 96 64 96 96 128
+trace ends:   9088 9184 9216 9184 9248 9184 9216 9216 9248 9216 9248 9184 9216 9248 9248 9216 9184 9248 9280
+exit 0 (bench_tracef trace nn 1536x1536x1536 k26:sg0:tc128) at 14 s
+trace 1024x1024x1024 k26: 7.781 us per launch in a row of 2000, 128 blocks
+trace adds   mark 64: cycles min     283  median     310  max     344  (768 values)
+trace adds   mark 65: cycles min     400  median     417  max     462  (768 values)
+trace adds   mark 66: cycles min     612  median     640  max     699  (768 values)
+trace adds   mark 15: cycles min     639  median     667  max     726  (768 values)
+trace adds   mark 67: cycles min     697  median     725  max     784  (768 values)
+trace adds   mark 14: cycles min     435  median     470  max     492  (768 values)
+trace adds   mark  0: cycles min     716  median     744  max     803  (768 values)
+trace adds   mark 16: cycles min    1001  median    1024  max    1095  (768 values)
+trace adds   mark 68: cycles min     789  median     818  max     876  (768 values)
+trace adds   mark  1: cycles min     881  median     902  max     966  (768 values)
+trace adds   mark 69: cycles min    1221  median    1262  max    1354  (768 values)
+trace adds   mark 70: cycles min    1275  median    1355  max    1569  (768 values)
+trace adds   mark 71: cycles min    1310  median    1493  max    1698  (768 values)
+trace adds   mark 72: cycles min    1386  median    1594  max    1891  (768 values)
+trace adds   mark 73: cycles min    1356  median    1506  max    1830  (768 values)
+trace adds   mark 17: cycles min    1459  median    1667  max    2010  (768 values)
+trace adds   mark 74: cycles min    1164  median    1218  max    1271  (768 values)
+trace adds   mark  3: cycles min    1957  median    2229  max    2537  (768 values)
+trace adds   mark  2: cycles min    4619  median    4837  max    5076  (768 values)
+trace adds   mark  4: cycles min    5470  median    5878  max    6455  (768 values)
+trace adds   mark 10: cycles min    4709  median    5019  max    5688  (384 values)
+trace adds   mark 13: cycles min    5309  median    5904  max    7957  (375 values)
+trace adds   mark  5: cycles min    5752  median    6231  max    8622  (768 values)
+trace adds   mark 18: cycles min    5829  median    6311  max    8742  (768 values)
+trace adds   mark 23: cycles min    6067  median    6541  max    8940  (768 values)
+trace adds   mark 19: cycles min    8192  median    8337  max    8737  (9 values)
+trace adds   mark 20: cycles min    6265  median    6728  max    9111  (768 values)
+trace adds   mark  7: cycles min    7020  median    7820  max   10429  (768 values)
+trace adds   mark  9: cycles min    7138  median    7727  max   10147  (768 values)
+trace adds   mark  8: cycles min    7850  median    8999  max   11231  (768 values)
+trace adds   mark 21: cycles min       8  median       8  max       8  (768 values)
+trace adds   mark  6: cycles min     573  median     598  max     778  (768 values)
+trace adds   mark 11: cycles min    2606  median    2997  max    3516  (768 values)
+trace adds   mark 22: cycles min     384  median     388  max     413  (768 values)
+trace steps asked  : 1700 2164 2581 2965 3344 3726 4251 4734
+trace steps arrived: 2256 3358 4058 4525 4818 5158 5433 5705
+trace launch 0: runs 5696 ns
+trace launch 1: runs 6528 ns, starts 1952 ns after the launch before it ended
+trace launch 2: runs 5920 ns, starts 1824 ns after the launch before it ended
+trace launch 3: runs 5760 ns, starts 1920 ns after the launch before it ended
+trace starts: 0 0 32 32 32 32 32 32 32 0 32 32 32 32 0 0 32
+trace ends:   5216 5280 5248 5216 5248 5120 5216 5216 5408 5312 5248 5248 5248 5664 5728 5344 5408
+exit 0 (bench_tracef trace nn 1024x1024x1024 k26) at 14 s
+== times
+sum 1024x1024x1024       lt                                6.272 us     342 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x1024x1024       k26                               7.830 us     274 TFLOPS  time / fastest cuBLAS 1.2447 (1.2440 to 1.2512)  clock 1965 MHz
+sum 1024x1024x1024       k26:sg0:tc128                     8.326 us     258 TFLOPS  time / fastest cuBLAS 1.3274 (1.3198 to 1.3297)  clock 1965 MHz
+check after 1024x1024x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+check after 1024x1024x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+sum 1536x1536x1536       lt                                7.051 us    1028 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1536x1536x1536       k26                               8.623 us     841 TFLOPS  time / fastest cuBLAS 1.2230 (1.2194 to 1.2230)  clock 1965 MHz
+sum 1536x1536x1536       k26:sg0:tc128                     8.885 us     816 TFLOPS  time / fastest cuBLAS 1.2581 (1.2564 to 1.2603)  clock 1965 MHz
+check after 1536x1536x1536 k26: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+check after 1536x1536x1536 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 4.37e-06
+sum 1024x4096x1024       lt                                8.441 us    1018 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1965 MHz
+sum 1024x4096x1024       k26                              11.124 us     772 TFLOPS  time / fastest cuBLAS 1.3179 (1.3112 to 1.3294)  clock 1965 MHz
+sum 1024x4096x1024       k26:sg0:tc128                    11.367 us     756 TFLOPS  time / fastest cuBLAS 1.3514 (1.3466 to 1.3780)  clock 1965 MHz
+check after 1024x4096x1024 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+check after 1024x4096x1024 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.13e-06
+sum 2048x2048x2048       lt                               14.461 us    1188 TFLOPS  time / fastest cuBLAS 1.0000 (1.0000 to 1.0000)  clock 1860 MHz
+sum 2048x2048x2048       k26                              16.297 us    1054 TFLOPS  time / fastest cuBLAS 1.1268 (1.1023 to 1.1281)  clock 1785 MHz
+sum 2048x2048x2048       k26:sg0:tc128                    17.030 us    1009 TFLOPS  time / fastest cuBLAS 1.1779 (1.1652 to 1.2286)  clock 1860 MHz
+check after 2048x2048x2048 k26: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+check after 2048x2048x2048 k26:sg0:tc128: 1 launches, 0 with errors, 0 elements off, max rel error 5.59e-06
+ALL CHECKS PASSED
+exit 0 (bench nn 1024x1024x1024,1536x1536x1536,1024x4096x1024,2048x2048x2048 lt,k26,k26:sg0:tc128) at 17 s
+run i finished at 17 s
+[mrun] exit 0 after 17.6 s

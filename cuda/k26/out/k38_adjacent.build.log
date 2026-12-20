@@ -1,0 +1,89 @@
+cuda/k38/line.cuh(142): error: name followed by "::" must be a class or namespace name
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                         ^
+
+cuda/k38/line.cuh(142): error: identifier "p" is undefined
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                      ^
+
+cuda/k38/line.cuh(142): error: expected an expression
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                        ^
+
+cuda/k38/line.cuh(142): error: expected an expression
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                                   ^
+
+cuda/k38/line.cuh(142): error: type name is not allowed
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                                              ^
+
+cuda/k38/line.cuh(142): error: identifier "c" is undefined
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                                                    ^
+
+cuda/k38/line.cuh(142): error: too many initializer values
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                                  ^
+
+cuda/k38/line.cuh(142): error: expected a ";"
+  inline bool setup_line(k32::Shared &p,const BF*a,const BF*b,float*c) {
+                                                                       ^
+
+cuda/k38/narrow.cuh(29): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll (stages)
+          ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+cuda/k38/narrow.cuh(32): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(39): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(47): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(63): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll (stages)
+          ^
+
+cuda/k38/narrow.cuh(69): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(79): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(81): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(96): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/narrow.cuh(110): warning #607-D: this pragma must immediately precede a statement
+  #pragma unroll
+          ^
+
+cuda/k38/trial.cu(4): error: explicit type is missing ("int" assumed)
+  extern "C" __attribute__((visibility("default"))) k32::Shared *bind_short(int id,const BF*a,const BF*b,float*c,int m,int k,int n,int nt) {
+                                                    ^
+
+cuda/k38/trial.cu(4): error: expected a ";"
+  extern "C" __attribute__((visibility("default"))) k32::Shared *bind_short(int id,const BF*a,const BF*b,float*c,int m,int k,int n,int nt) {
+                                                       ^
+
+At end of source: error: expected a "}"
+cuda/k38/line.cuh(4): note #3196-D: to match this "{"
+  namespace k38 {
+                ^
+
+11 errors detected in the compilation of "cuda/k38/trial.cu".
+[mrun] exit 2 after 1.7 s

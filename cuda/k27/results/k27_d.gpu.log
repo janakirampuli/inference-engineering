@@ -1,0 +1,817 @@
+SMs 148 cuBLAS 131000
+case 4096x64x4096/0,head1u,2x128p,2x128
+plan k26:g2 tiles 16 x 16 of 256 x 256, 1 k steps, deal 4 quantum 0 band 1 wave 0 gap 1: 74 of 74 clusters, busiest 4.0 steps (mean 3.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 16 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head1u uniform 0
+check 2x128p uniform 0
+check 2x128 uniform 0
+lt row 0/8
+sample,4096x64x4096/0,row,0,blas,13.81670,1965
+sample,4096x64x4096/0,row,0,lt,14.02947,1965
+sample,4096x64x4096/0,row,0,head1u,13.14639,1965
+sample,4096x64x4096/0,row,0,2x128,12.38344,1965
+sample,4096x64x4096/0,row,0,k26:g2,15.15481,1965
+sample,4096x64x4096/0,row,0,2x128p,12.42414,1965
+sample,4096x64x4096/0,row,1,lt,13.93825,1965
+sample,4096x64x4096/0,row,1,2x128,12.40028,1965
+sample,4096x64x4096/0,row,1,blas,13.97249,1965
+sample,4096x64x4096/0,row,1,head1u,13.15425,1965
+sample,4096x64x4096/0,row,1,k26:g2,15.17361,1965
+sample,4096x64x4096/0,row,1,2x128p,12.39018,1965
+sample,4096x64x4096/0,row,2,k26:g2,15.15930,1965
+sample,4096x64x4096/0,row,2,blas,13.85488,1965
+sample,4096x64x4096/0,row,2,head1u,13.22442,1965
+sample,4096x64x4096/0,row,2,2x128p,12.38933,1965
+sample,4096x64x4096/0,row,2,lt,13.85460,1965
+sample,4096x64x4096/0,row,2,2x128,12.33404,1965
+sample,4096x64x4096/0,row,3,2x128p,12.35509,1965
+sample,4096x64x4096/0,row,3,head1u,13.13881,1965
+sample,4096x64x4096/0,row,3,blas,14.02470,1965
+sample,4096x64x4096/0,row,3,lt,13.80997,1965
+sample,4096x64x4096/0,row,3,2x128,12.35593,1965
+sample,4096x64x4096/0,row,3,k26:g2,15.14751,1965
+sample,4096x64x4096/0,row,4,lt,13.88014,1965
+sample,4096x64x4096/0,row,4,k26:g2,15.16828,1965
+sample,4096x64x4096/0,row,4,head1u,13.16828,1965
+sample,4096x64x4096/0,row,4,2x128,12.42751,1965
+sample,4096x64x4096/0,row,4,2x128p,12.42723,1965
+sample,4096x64x4096/0,row,4,blas,13.85151,1965
+sample,4096x64x4096/0,row,5,head1u,13.14751,1965
+sample,4096x64x4096/0,row,5,2x128p,12.37165,1965
+sample,4096x64x4096/0,row,5,k26:g2,15.13684,1965
+sample,4096x64x4096/0,row,5,blas,13.90961,1965
+sample,4096x64x4096/0,row,5,2x128,12.35733,1965
+sample,4096x64x4096/0,row,5,lt,13.79172,1965
+sample,4096x64x4096/0,row,6,blas,13.83326,1965
+sample,4096x64x4096/0,row,6,2x128p,12.39972,1965
+sample,4096x64x4096/0,row,6,2x128,12.42611,1965
+sample,4096x64x4096/0,row,6,k26:g2,15.16323,1965
+sample,4096x64x4096/0,row,6,lt,13.85909,1965
+sample,4096x64x4096/0,row,6,head1u,13.18568,1965
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head1u uniform 0
+check 2x128p uniform 0
+check 2x128 uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head1u signed 0
+check 2x128p signed 0
+check 2x128 signed 0
+case 4096x256x4096/0,head4u,head4d,head4,2x128p,2x128
+plan k26:g2 tiles 16 x 16 of 256 x 256, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 74 of 74 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 53 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head4u uniform 0
+check head4d uniform 0
+check head4 uniform 0
+check 2x128p uniform 0
+check 2x128 uniform 0
+lt row 1/8
+sample,4096x256x4096/0,row,0,lt,16.33261,1965
+sample,4096x256x4096/0,row,0,blas,16.70594,1965
+sample,4096x256x4096/0,row,0,head4,16.75863,1965
+sample,4096x256x4096/0,row,0,k26:g2,18.28040,1965
+sample,4096x256x4096/0,row,0,head4u,15.03289,1965
+sample,4096x256x4096/0,row,0,head4d,16.72921,1965
+sample,4096x256x4096/0,row,0,2x128,14.91459,1965
+sample,4096x256x4096/0,row,0,2x128p,15.04291,1965
+sample,4096x256x4096/0,row,1,2x128,14.90069,1965
+sample,4096x256x4096/0,row,1,head4d,16.67685,1965
+sample,4096x256x4096/0,row,1,2x128p,15.08396,1965
+sample,4096x256x4096/0,row,1,k26:g2,18.28978,1965
+sample,4096x256x4096/0,row,1,head4,16.74925,1965
+sample,4096x256x4096/0,row,1,lt,16.37527,1965
+sample,4096x256x4096/0,row,1,blas,16.77414,1965
+sample,4096x256x4096/0,row,1,head4u,15.05131,1965
+sample,4096x256x4096/0,row,2,head4u,15.01608,1965
+sample,4096x256x4096/0,row,2,lt,16.29996,1965
+sample,4096x256x4096/0,row,2,head4,16.70174,1965
+sample,4096x256x4096/0,row,2,k26:g2,18.25002,1965
+sample,4096x256x4096/0,row,2,2x128,15.00638,1965
+sample,4096x256x4096/0,row,2,blas,16.70982,1965
+sample,4096x256x4096/0,row,2,head4d,16.65164,1965
+sample,4096x256x4096/0,row,2,2x128p,15.03063,1965
+sample,4096x256x4096/0,row,3,head4u,14.94465,1965
+sample,4096x256x4096/0,row,3,blas,16.73180,1965
+sample,4096x256x4096/0,row,3,head4,16.65681,1965
+sample,4096x256x4096/0,row,3,2x128,14.92202,1965
+sample,4096x256x4096/0,row,3,lt,16.29382,1965
+sample,4096x256x4096/0,row,3,head4d,16.70659,1965
+sample,4096x256x4096/0,row,3,k26:g2,18.25228,1965
+sample,4096x256x4096/0,row,3,2x128p,15.06715,1965
+sample,4096x256x4096/0,row,4,head4u,14.93883,1965
+sample,4096x256x4096/0,row,4,lt,16.32097,1965
+sample,4096x256x4096/0,row,4,k26:g2,18.27135,1965
+sample,4096x256x4096/0,row,4,head4d,16.75216,1965
+sample,4096x256x4096/0,row,4,2x128p,15.03806,1965
+sample,4096x256x4096/0,row,4,2x128,14.88970,1965
+sample,4096x256x4096/0,row,4,blas,16.67976,1965
+sample,4096x256x4096/0,row,4,head4,16.69010,1965
+sample,4096x256x4096/0,row,5,2x128,14.90812,1965
+sample,4096x256x4096/0,row,5,blas,16.71014,1965
+sample,4096x256x4096/0,row,5,head4d,16.70917,1965
+sample,4096x256x4096/0,row,5,2x128p,15.05390,1965
+sample,4096x256x4096/0,row,5,head4u,14.97665,1965
+sample,4096x256x4096/0,row,5,k26:g2,18.24323,1965
+sample,4096x256x4096/0,row,5,head4,16.73859,1965
+sample,4096x256x4096/0,row,5,lt,16.29285,1965
+sample,4096x256x4096/0,row,6,k26:g2,18.24162,1965
+sample,4096x256x4096/0,row,6,head4d,16.73050,1965
+sample,4096x256x4096/0,row,6,head4u,14.96566,1965
+sample,4096x256x4096/0,row,6,head4,16.69947,1965
+sample,4096x256x4096/0,row,6,2x128p,15.08719,1965
+sample,4096x256x4096/0,row,6,lt,16.27313,1965
+sample,4096x256x4096/0,row,6,blas,16.71499,1965
+sample,4096x256x4096/0,row,6,2x128,14.89164,1965
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head4u uniform 0
+check head4d uniform 0
+check head4 uniform 0
+check 2x128p uniform 0
+check 2x128 uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head4u signed 0
+check head4d signed 0
+check head4 signed 0
+check 2x128p signed 0
+check 2x128 signed 0
+case 4096x512x4096/0,head8u,head8d,head8,2x128p,2x128
+plan k26:g2 tiles 16 x 16 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head8u uniform 0
+check head8d uniform 0
+check head8 uniform 0
+check 2x128p uniform 0
+check 2x128 uniform 0
+lt row 2/8
+sample,4096x512x4096/0,row,0,head8u,18.02949,1965
+sample,4096x512x4096/0,row,0,head8d,19.55663,1965
+sample,4096x512x4096/0,row,0,lt,19.75325,1965
+sample,4096x512x4096/0,row,0,blas,19.98728,1965
+sample,4096x512x4096/0,row,0,k26:g2,21.36096,1965
+sample,4096x512x4096/0,row,0,2x128p,19.65455,1965
+sample,4096x512x4096/0,row,0,2x128,19.57745,1965
+sample,4096x512x4096/0,row,0,head8,19.39316,1965
+sample,4096x512x4096/0,row,1,head8,19.36617,1965
+sample,4096x512x4096/0,row,1,2x128,19.55007,1965
+sample,4096x512x4096/0,row,1,lt,19.75826,1965
+sample,4096x512x4096/0,row,1,head8u,17.92347,1965
+sample,4096x512x4096/0,row,1,2x128p,19.78140,1965
+sample,4096x512x4096/0,row,1,head8d,20.33349,1965
+sample,4096x512x4096/0,row,1,blas,20.95113,1965
+sample,4096x512x4096/0,row,1,k26:g2,22.52376,1965
+sample,4096x512x4096/0,row,2,lt,20.86708,1965
+sample,4096x512x4096/0,row,2,head8,20.25870,1965
+sample,4096x512x4096/0,row,2,head8d,20.48039,1965
+sample,4096x512x4096/0,row,2,head8u,18.99258,1965
+sample,4096x512x4096/0,row,2,2x128,20.52781,1965
+sample,4096x512x4096/0,row,2,blas,20.93263,1965
+sample,4096x512x4096/0,row,2,k26:g2,22.53108,1965
+sample,4096x512x4096/0,row,2,2x128p,20.62072,1965
+sample,4096x512x4096/0,row,3,head8u,18.87884,1965
+sample,4096x512x4096/0,row,3,lt,20.65504,1965
+sample,4096x512x4096/0,row,3,2x128p,20.25754,1965
+sample,4096x512x4096/0,row,3,2x128,20.28607,1965
+sample,4096x512x4096/0,row,3,blas,20.72945,1965
+sample,4096x512x4096/0,row,3,k26:g2,22.56463,1965
+sample,4096x512x4096/0,row,3,head8d,20.81581,1965
+sample,4096x512x4096/0,row,3,head8,20.25716,1875
+sample,4096x512x4096/0,row,4,blas,20.97427,1875
+sample,4096x512x4096/0,row,4,2x128,20.61455,1875
+sample,4096x512x4096/0,row,4,k26:g2,22.56386,1875
+sample,4096x512x4096/0,row,4,head8u,18.96366,1875
+sample,4096x512x4096/0,row,4,2x128p,20.50737,1875
+sample,4096x512x4096/0,row,4,head8,20.26410,1875
+sample,4096x512x4096/0,row,4,head8d,20.41292,1875
+sample,4096x512x4096/0,row,4,lt,20.81696,1875
+sample,4096x512x4096/0,row,5,lt,20.72405,1875
+sample,4096x512x4096/0,row,5,blas,20.54747,1875
+sample,4096x512x4096/0,row,5,head8d,20.00540,1875
+sample,4096x512x4096/0,row,5,head8u,18.50410,1875
+sample,4096x512x4096/0,row,5,k26:g2,21.95200,1875
+sample,4096x512x4096/0,row,5,2x128p,20.26718,1875
+sample,4096x512x4096/0,row,5,2x128,20.12376,1875
+sample,4096x512x4096/0,row,5,head8,19.97648,1875
+sample,4096x512x4096/0,row,6,blas,20.63614,1875
+sample,4096x512x4096/0,row,6,2x128,20.37243,1875
+sample,4096x512x4096/0,row,6,head8d,20.23518,1875
+sample,4096x512x4096/0,row,6,head8,20.06593,1875
+sample,4096x512x4096/0,row,6,2x128p,20.27258,1875
+sample,4096x512x4096/0,row,6,lt,20.65773,1875
+sample,4096x512x4096/0,row,6,head8u,18.64520,1875
+sample,4096x512x4096/0,row,6,k26:g2,22.24733,1875
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head8u uniform 0
+check head8d uniform 0
+check head8 uniform 0
+check 2x128p uniform 0
+check 2x128 uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head8u signed 0
+check head8d signed 0
+check head8 signed 0
+check 2x128p signed 0
+check 2x128 signed 0
+case 4096x768x4096/0,head12u,head12d,head12,head6u
+plan k26:g2 tiles 16 x 16 of 256 x 256, 12 k steps, deal 4 quantum 0 band 1 wave 0 gap 6: 74 of 74 clusters, busiest 48.0 steps (mean 41.5), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 158 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head12u uniform 0
+check head12d uniform 0
+check head12 uniform 0
+check head6u uniform 0
+lt row 0/8
+sample,4096x768x4096/0,row,0,k26:g2,25.24706,1920
+sample,4096x768x4096/0,row,0,head12d,22.88282,1920
+sample,4096x768x4096/0,row,0,blas,23.70729,1920
+sample,4096x768x4096/0,row,0,head6u,21.73600,1920
+sample,4096x768x4096/0,row,0,lt,23.70259,1920
+sample,4096x768x4096/0,row,0,head12,22.22118,1920
+sample,4096x768x4096/0,row,0,head12u,22.10353,1920
+sample,4096x768x4096/0,row,1,blas,23.61271,1920
+sample,4096x768x4096/0,row,1,k26:g2,25.23718,1920
+sample,4096x768x4096/0,row,1,head12u,22.02918,1920
+sample,4096x768x4096/0,row,1,head6u,21.64423,1920
+sample,4096x768x4096/0,row,1,head12d,22.70918,1920
+sample,4096x768x4096/0,row,1,lt,23.65882,1920
+sample,4096x768x4096/0,row,1,head12,22.24894,1920
+sample,4096x768x4096/0,row,2,head6u,21.69694,1920
+sample,4096x768x4096/0,row,2,k26:g2,26.38353,1920
+sample,4096x768x4096/0,row,2,lt,26.02400,1920
+sample,4096x768x4096/0,row,2,head12d,25.00424,1920
+sample,4096x768x4096/0,row,2,blas,25.98353,1920
+sample,4096x768x4096/0,row,2,head12,24.40941,1920
+sample,4096x768x4096/0,row,2,head12u,24.07718,1920
+sample,4096x768x4096/0,row,3,head12,24.34494,1920
+sample,4096x768x4096/0,row,3,head12u,24.05224,1920
+sample,4096x768x4096/0,row,3,lt,25.90165,1920
+sample,4096x768x4096/0,row,3,head6u,23.99671,1920
+sample,4096x768x4096/0,row,3,k26:g2,27.49694,1920
+sample,4096x768x4096/0,row,3,blas,26.05459,1920
+sample,4096x768x4096/0,row,3,head12d,25.00094,1920
+sample,4096x768x4096/0,row,4,head12d,24.85129,1920
+sample,4096x768x4096/0,row,4,head12,24.36329,1920
+sample,4096x768x4096/0,row,4,head6u,23.85459,1920
+sample,4096x768x4096/0,row,4,blas,25.95718,1920
+sample,4096x768x4096/0,row,4,k26:g2,27.57835,1920
+sample,4096x768x4096/0,row,4,head12u,24.15388,1920
+sample,4096x768x4096/0,row,4,lt,25.98353,1920
+sample,4096x768x4096/0,row,5,blas,26.01553,1920
+sample,4096x768x4096/0,row,5,lt,26.03294,1755
+sample,4096x768x4096/0,row,5,k26:g2,27.73176,1755
+sample,4096x768x4096/0,row,5,head12u,24.18541,1755
+sample,4096x768x4096/0,row,5,head6u,23.91718,1755
+sample,4096x768x4096/0,row,5,head12d,24.87953,1755
+sample,4096x768x4096/0,row,5,head12,24.03953,1755
+sample,4096x768x4096/0,row,6,head12u,23.68471,1755
+sample,4096x768x4096/0,row,6,k26:g2,27.06118,1755
+sample,4096x768x4096/0,row,6,head12,24.09600,1755
+sample,4096x768x4096/0,row,6,blas,25.73976,1755
+sample,4096x768x4096/0,row,6,lt,25.74494,1755
+sample,4096x768x4096/0,row,6,head12d,24.58118,1755
+sample,4096x768x4096/0,row,6,head6u,23.39859,1755
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head12u uniform 0
+check head12d uniform 0
+check head12 uniform 0
+check head6u uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head12u signed 0
+check head12d signed 0
+check head12 signed 0
+check head6u signed 0
+case 4096x1024x4096/0,head16u,head16d,head16,head8,head8u
+plan k26:g2 tiles 16 x 16 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head16u uniform 0
+check head16d uniform 0
+check head16 uniform 0
+check head8 uniform 0
+check head8u uniform 0
+lt row 0/8
+sample,4096x1024x4096/0,row,0,head16d,25.68286,1942
+sample,4096x1024x4096/0,row,0,head16u,26.01829,1942
+sample,4096x1024x4096/0,row,0,blas,26.78286,1942
+sample,4096x1024x4096/0,row,0,head8,26.70228,1942
+sample,4096x1024x4096/0,row,0,head16,25.50343,1942
+sample,4096x1024x4096/0,row,0,k26:g2,29.93828,1942
+sample,4096x1024x4096/0,row,0,head8u,27.03200,1942
+sample,4096x1024x4096/0,row,0,lt,28.25886,1942
+sample,4096x1024x4096/0,row,1,head8,27.43829,1942
+sample,4096x1024x4096/0,row,1,blas,28.56571,1942
+sample,4096x1024x4096/0,row,1,head16d,28.91829,1942
+sample,4096x1024x4096/0,row,1,head16,28.83314,1942
+sample,4096x1024x4096/0,row,1,head16u,29.92229,1942
+sample,4096x1024x4096/0,row,1,k26:g2,32.43486,1942
+sample,4096x1024x4096/0,row,1,head8u,29.57257,1942
+sample,4096x1024x4096/0,row,1,lt,30.71714,1942
+sample,4096x1024x4096/0,row,2,head16d,29.14571,1942
+sample,4096x1024x4096/0,row,2,head8u,29.52800,1942
+sample,4096x1024x4096/0,row,2,k26:g2,32.29486,1942
+sample,4096x1024x4096/0,row,2,head16,28.86971,1942
+sample,4096x1024x4096/0,row,2,blas,30.80686,1942
+sample,4096x1024x4096/0,row,2,head16u,29.93943,1942
+sample,4096x1024x4096/0,row,2,head8,29.77771,1942
+sample,4096x1024x4096/0,row,2,lt,30.83543,1942
+sample,4096x1024x4096/0,row,3,lt,30.80171,1942
+sample,4096x1024x4096/0,row,3,head8,29.84114,1942
+sample,4096x1024x4096/0,row,3,blas,30.67829,1942
+sample,4096x1024x4096/0,row,3,head16d,29.17200,1942
+sample,4096x1024x4096/0,row,3,k26:g2,32.34000,1942
+sample,4096x1024x4096/0,row,3,head16,28.81600,1942
+sample,4096x1024x4096/0,row,3,head8u,29.44343,1942
+sample,4096x1024x4096/0,row,3,head16u,29.89029,1942
+sample,4096x1024x4096/0,row,4,head8u,29.46800,1942
+sample,4096x1024x4096/0,row,4,head16,29.00743,1942
+sample,4096x1024x4096/0,row,4,k26:g2,32.45886,1942
+sample,4096x1024x4096/0,row,4,head8,29.88514,1942
+sample,4096x1024x4096/0,row,4,blas,30.93428,1942
+sample,4096x1024x4096/0,row,4,head16u,29.94057,1942
+sample,4096x1024x4096/0,row,4,lt,30.77028,1680
+sample,4096x1024x4096/0,row,4,head16d,29.07257,1680
+sample,4096x1024x4096/0,row,5,lt,30.93200,1680
+sample,4096x1024x4096/0,row,5,head8u,29.53086,1680
+sample,4096x1024x4096/0,row,5,head16,28.88286,1680
+sample,4096x1024x4096/0,row,5,head16d,28.91314,1680
+sample,4096x1024x4096/0,row,5,head16u,29.79314,1680
+sample,4096x1024x4096/0,row,5,k26:g2,31.89829,1680
+sample,4096x1024x4096/0,row,5,blas,30.05943,1680
+sample,4096x1024x4096/0,row,5,head8,28.99772,1680
+sample,4096x1024x4096/0,row,6,head8,28.78000,1680
+sample,4096x1024x4096/0,row,6,head16d,28.40000,1680
+sample,4096x1024x4096/0,row,6,head16u,29.05257,1680
+sample,4096x1024x4096/0,row,6,k26:g2,31.67771,1680
+sample,4096x1024x4096/0,row,6,head16,28.57257,1680
+sample,4096x1024x4096/0,row,6,blas,29.93029,1680
+sample,4096x1024x4096/0,row,6,head8u,28.75771,1680
+sample,4096x1024x4096/0,row,6,lt,29.97257,1680
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head16u uniform 0
+check head16d uniform 0
+check head16 uniform 0
+check head8 uniform 0
+check head8u uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head16u signed 0
+check head16d signed 0
+check head16 signed 0
+check head8 signed 0
+check head8u signed 0
+case 4096x1536x4096/0,head24,head12,head12u,head24u
+plan k26:g2 tiles 16 x 16 of 256 x 256, 24 k steps, deal 4 quantum 0 band 1 wave 0 gap 12: 74 of 74 clusters, busiest 96.0 steps (mean 83.0), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 316 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head24 uniform 0
+check head12 uniform 0
+check head12u uniform 0
+check head24u uniform 0
+lt row 2/8
+sample,4096x1536x4096/0,row,0,blas,37.29351,1680
+sample,4096x1536x4096/0,row,0,k26:g2,39.58471,1770
+sample,4096x1536x4096/0,row,0,lt,36.50773,1770
+sample,4096x1536x4096/0,row,0,head12u,37.06667,1770
+sample,4096x1536x4096/0,row,0,head12,36.48569,1770
+sample,4096x1536x4096/0,row,0,head24,35.93742,1770
+sample,4096x1536x4096/0,row,0,head24u,37.95555,1770
+sample,4096x1536x4096/0,row,1,blas,37.44427,1770
+sample,4096x1536x4096/0,row,1,k26:g2,39.61955,1770
+sample,4096x1536x4096/0,row,1,head12u,37.24658,1770
+sample,4096x1536x4096/0,row,1,head24,36.03769,1770
+sample,4096x1536x4096/0,row,1,lt,36.14293,1770
+sample,4096x1536x4096/0,row,1,head24u,39.28960,1770
+sample,4096x1536x4096/0,row,1,head12,38.76765,1770
+sample,4096x1536x4096/0,row,2,head12,39.16089,1770
+sample,4096x1536x4096/0,row,2,blas,39.91964,1770
+sample,4096x1536x4096/0,row,2,lt,38.42276,1770
+sample,4096x1536x4096/0,row,2,head24,39.38631,1770
+sample,4096x1536x4096/0,row,2,k26:g2,43.82293,1770
+sample,4096x1536x4096/0,row,2,head24u,42.77333,1770
+sample,4096x1536x4096/0,row,2,head12u,41.56871,1770
+sample,4096x1536x4096/0,row,3,head24,40.07751,1770
+sample,4096x1536x4096/0,row,3,head24u,42.37938,1770
+sample,4096x1536x4096/0,row,3,head12,40.79716,1770
+sample,4096x1536x4096/0,row,3,head12u,41.48053,1770
+sample,4096x1536x4096/0,row,3,blas,41.85316,1770
+sample,4096x1536x4096/0,row,3,k26:g2,44.06756,1770
+sample,4096x1536x4096/0,row,3,lt,40.47644,1770
+sample,4096x1536x4096/0,row,4,head12,40.57813,1770
+sample,4096x1536x4096/0,row,4,lt,40.36693,1770
+sample,4096x1536x4096/0,row,4,head24u,42.56213,1770
+sample,4096x1536x4096/0,row,4,blas,41.77209,1770
+sample,4096x1536x4096/0,row,4,head24,40.16995,1770
+sample,4096x1536x4096/0,row,4,head12u,41.34827,1770
+sample,4096x1536x4096/0,row,4,k26:g2,43.98435,1770
+sample,4096x1536x4096/0,row,5,head24u,42.62898,1770
+sample,4096x1536x4096/0,row,5,head24,40.06471,1770
+sample,4096x1536x4096/0,row,5,k26:g2,43.90613,1770
+sample,4096x1536x4096/0,row,5,head12u,41.56942,1770
+sample,4096x1536x4096/0,row,5,head12,40.52053,1770
+sample,4096x1536x4096/0,row,5,blas,41.30773,1770
+sample,4096x1536x4096/0,row,5,lt,39.44960,1770
+sample,4096x1536x4096/0,row,6,blas,40.93653,1582
+sample,4096x1536x4096/0,row,6,head12,39.82009,1582
+sample,4096x1536x4096/0,row,6,lt,39.57476,1582
+sample,4096x1536x4096/0,row,6,head24u,41.57440,1582
+sample,4096x1536x4096/0,row,6,head24,39.26827,1582
+sample,4096x1536x4096/0,row,6,k26:g2,43.08693,1582
+sample,4096x1536x4096/0,row,6,head12u,40.58880,1582
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head24 uniform 0
+check head12 uniform 0
+check head12u uniform 0
+check head24u uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head24 signed 0
+check head12 signed 0
+check head12u signed 0
+check head24u signed 0
+case 4096x2048x4096/0,head32,head16u,head16,head32u
+plan k26:g2 tiles 16 x 16 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 421 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head32 uniform 0
+check head16u uniform 0
+check head16 uniform 0
+check head32u uniform 0
+lt row 3/8
+sample,4096x2048x4096/0,row,0,head16,48.18400,1582
+sample,4096x2048x4096/0,row,0,k26:g2,52.97100,1582
+sample,4096x2048x4096/0,row,0,blas,51.85400,1582
+sample,4096x2048x4096/0,row,0,head32u,51.45300,1582
+sample,4096x2048x4096/0,row,0,lt,48.76600,1582
+sample,4096x2048x4096/0,row,0,head32,48.81900,1582
+sample,4096x2048x4096/0,row,0,head16u,50.20800,1635
+sample,4096x2048x4096/0,row,1,head32,48.92800,1635
+sample,4096x2048x4096/0,row,1,head32u,49.67500,1635
+sample,4096x2048x4096/0,row,1,head16u,47.40800,1635
+sample,4096x2048x4096/0,row,1,blas,48.25800,1635
+sample,4096x2048x4096/0,row,1,lt,46.11300,1635
+sample,4096x2048x4096/0,row,1,k26:g2,51.22600,1635
+sample,4096x2048x4096/0,row,1,head16,48.83200,1635
+sample,4096x2048x4096/0,row,2,lt,49.51200,1635
+sample,4096x2048x4096/0,row,2,head32,49.75800,1635
+sample,4096x2048x4096/0,row,2,head16u,51.02700,1635
+sample,4096x2048x4096/0,row,2,head32u,51.88500,1635
+sample,4096x2048x4096/0,row,2,k26:g2,53.98600,1635
+sample,4096x2048x4096/0,row,2,head16,49.39100,1635
+sample,4096x2048x4096/0,row,2,blas,52.41000,1635
+sample,4096x2048x4096/0,row,3,head16u,50.95700,1635
+sample,4096x2048x4096/0,row,3,blas,52.49700,1635
+sample,4096x2048x4096/0,row,3,head32u,52.02700,1635
+sample,4096x2048x4096/0,row,3,head16,49.22300,1635
+sample,4096x2048x4096/0,row,3,lt,49.65400,1635
+sample,4096x2048x4096/0,row,3,head32,49.60300,1635
+sample,4096x2048x4096/0,row,3,k26:g2,53.90900,1635
+sample,4096x2048x4096/0,row,4,head16u,51.12400,1635
+sample,4096x2048x4096/0,row,4,head32,50.10300,1635
+sample,4096x2048x4096/0,row,4,k26:g2,53.82800,1635
+sample,4096x2048x4096/0,row,4,blas,52.67100,1635
+sample,4096x2048x4096/0,row,4,head16,49.22900,1635
+sample,4096x2048x4096/0,row,4,lt,49.30100,1635
+sample,4096x2048x4096/0,row,4,head32u,51.60400,1635
+sample,4096x2048x4096/0,row,5,blas,52.34000,1635
+sample,4096x2048x4096/0,row,5,k26:g2,53.82900,1635
+sample,4096x2048x4096/0,row,5,head16,48.97800,1635
+sample,4096x2048x4096/0,row,5,head32u,51.53900,1635
+sample,4096x2048x4096/0,row,5,head32,49.58300,1635
+sample,4096x2048x4096/0,row,5,head16u,51.07100,1635
+sample,4096x2048x4096/0,row,5,lt,49.52300,1635
+sample,4096x2048x4096/0,row,6,lt,49.36900,1635
+sample,4096x2048x4096/0,row,6,head32u,51.77800,1635
+sample,4096x2048x4096/0,row,6,head16,49.17500,1635
+sample,4096x2048x4096/0,row,6,head32,49.74200,1635
+sample,4096x2048x4096/0,row,6,blas,52.47100,1635
+sample,4096x2048x4096/0,row,6,head16u,51.04400,1635
+sample,4096x2048x4096/0,row,6,k26:g2,54.47600,1635
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head32 uniform 0
+check head16u uniform 0
+check head16 uniform 0
+check head32u uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head32 signed 0
+check head16u signed 0
+check head16 signed 0
+check head32u signed 0
+case 4096x2560x4096/0,head40,head20,head20u,head40u
+plan k26:g2 tiles 16 x 16 of 256 x 256, 40 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 160.0 steps (mean 138.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 526 MB, stores 64 MB, most items 4
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head40 uniform 0
+check head20 uniform 0
+check head20u uniform 0
+check head40u uniform 0
+lt row 3/8
+sample,4096x2560x4096/0,row,0,head40u,57.27262,1605
+sample,4096x2560x4096/0,row,0,k26:g2,59.37477,1605
+sample,4096x2560x4096/0,row,0,head40,54.75692,1605
+sample,4096x2560x4096/0,row,0,head20u,56.39877,1605
+sample,4096x2560x4096/0,row,0,head20,54.23877,1605
+sample,4096x2560x4096/0,row,0,lt,55.82277,1605
+sample,4096x2560x4096/0,row,0,blas,57.99015,1605
+sample,4096x2560x4096/0,row,1,head20u,56.81231,1605
+sample,4096x2560x4096/0,row,1,lt,55.87446,1605
+sample,4096x2560x4096/0,row,1,head20,54.23384,1605
+sample,4096x2560x4096/0,row,1,k26:g2,59.54092,1605
+sample,4096x2560x4096/0,row,1,head40,55.05354,1605
+sample,4096x2560x4096/0,row,1,blas,57.97169,1605
+sample,4096x2560x4096/0,row,1,head40u,57.62954,1605
+sample,4096x2560x4096/0,row,2,blas,58.34462,1605
+sample,4096x2560x4096/0,row,2,k26:g2,59.78339,1605
+sample,4096x2560x4096/0,row,2,head20u,56.62277,1605
+sample,4096x2560x4096/0,row,2,lt,55.83877,1605
+sample,4096x2560x4096/0,row,2,head20,54.66462,1605
+sample,4096x2560x4096/0,row,2,head40,54.77169,1605
+sample,4096x2560x4096/0,row,2,head40u,57.19385,1605
+sample,4096x2560x4096/0,row,3,head20u,56.71877,1605
+sample,4096x2560x4096/0,row,3,head40,54.83323,1605
+sample,4096x2560x4096/0,row,3,head40u,57.33661,1605
+sample,4096x2560x4096/0,row,3,head20,54.30031,1605
+sample,4096x2560x4096/0,row,3,blas,57.92492,1605
+sample,4096x2560x4096/0,row,3,lt,55.96185,1777
+sample,4096x2560x4096/0,row,3,k26:g2,61.21108,1777
+sample,4096x2560x4096/0,row,4,k26:g2,64.49969,1777
+sample,4096x2560x4096/0,row,4,head40u,64.73354,1777
+sample,4096x2560x4096/0,row,4,lt,61.50031,1777
+sample,4096x2560x4096/0,row,4,head40,61.73046,1777
+sample,4096x2560x4096/0,row,4,head20u,64.04062,1777
+sample,4096x2560x4096/0,row,4,head20,60.91200,1777
+sample,4096x2560x4096/0,row,4,blas,64.70769,1777
+sample,4096x2560x4096/0,row,5,k26:g2,67.04000,1777
+sample,4096x2560x4096/0,row,5,head40u,64.12185,1777
+sample,4096x2560x4096/0,row,5,blas,64.71015,1777
+sample,4096x2560x4096/0,row,5,lt,60.81723,1777
+sample,4096x2560x4096/0,row,5,head20,60.79384,1777
+sample,4096x2560x4096/0,row,5,head20u,63.12738,1777
+sample,4096x2560x4096/0,row,5,head40,61.08800,1777
+sample,4096x2560x4096/0,row,6,lt,60.73600,1777
+sample,4096x2560x4096/0,row,6,head40u,63.79077,1777
+sample,4096x2560x4096/0,row,6,blas,64.88000,1777
+sample,4096x2560x4096/0,row,6,head40,61.38831,1777
+sample,4096x2560x4096/0,row,6,head20u,63.13846,1777
+sample,4096x2560x4096/0,row,6,head20,60.64615,1777
+sample,4096x2560x4096/0,row,6,k26:g2,66.76431,1777
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head40 uniform 0
+check head20 uniform 0
+check head20u uniform 0
+check head40u uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head40 signed 0
+check head20 signed 0
+check head20u signed 0
+check head40u signed 0
+case 2560x2560x2560/0,head40u,head20u,head20d,head12,head0
+plan k26:g2 tiles 10 x 10 of 256 x 256, 40 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 80.0 steps (mean 54.1), 0 cut tiles in 0 pieces, 26% of the steps shared, copies 234 MB, stores 25 MB, most items 2
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head40u uniform 0
+check head20u uniform 0
+check head20d uniform 0
+check head12 uniform 0
+check head0 uniform 0
+lt row 0/8
+sample,2560x2560x2560/0,row,0,head20u,25.88295,1575
+sample,2560x2560x2560/0,row,0,head12,25.12337,1575
+sample,2560x2560x2560/0,row,0,lt,22.71607,1575
+sample,2560x2560x2560/0,row,0,head0,27.74063,1575
+sample,2560x2560x2560/0,row,0,head40u,26.05418,1575
+sample,2560x2560x2560/0,row,0,k26:g2,30.79523,1575
+sample,2560x2560x2560/0,row,0,head20d,25.63761,1575
+sample,2560x2560x2560/0,row,0,blas,22.74358,1575
+sample,2560x2560x2560/0,row,1,head12,25.11944,1575
+sample,2560x2560x2560/0,row,1,k26:g2,30.79354,1575
+sample,2560x2560x2560/0,row,1,lt,23.02260,1575
+sample,2560x2560x2560/0,row,1,head20d,25.30133,1575
+sample,2560x2560x2560/0,row,1,blas,22.65544,1575
+sample,2560x2560x2560/0,row,1,head20u,25.44281,1575
+sample,2560x2560x2560/0,row,1,head0,27.60365,1575
+sample,2560x2560x2560/0,row,1,head40u,26.10582,1575
+sample,2560x2560x2560/0,row,2,blas,22.74751,1575
+sample,2560x2560x2560/0,row,2,head20u,25.59831,1575
+sample,2560x2560x2560/0,row,2,head40u,25.74091,1575
+sample,2560x2560x2560/0,row,2,lt,22.47972,1575
+sample,2560x2560x2560/0,row,2,head0,27.68225,1575
+sample,2560x2560x2560/0,row,2,head20d,25.36702,1575
+sample,2560x2560x2560/0,row,2,k26:g2,30.80309,1575
+sample,2560x2560x2560/0,row,2,head12,25.81895,1575
+sample,2560x2560x2560/0,row,3,head12,26.30625,1575
+sample,2560x2560x2560/0,row,3,head0,28.94203,1575
+sample,2560x2560x2560/0,row,3,head20d,26.61558,1575
+sample,2560x2560x2560/0,row,3,lt,23.84617,1575
+sample,2560x2560x2560/0,row,3,blas,23.62891,1575
+sample,2560x2560x2560/0,row,3,head40u,27.22807,1575
+sample,2560x2560x2560/0,row,3,k26:g2,32.22961,1575
+sample,2560x2560x2560/0,row,3,head20u,26.86709,1575
+sample,2560x2560x2560/0,row,4,head0,28.87803,1575
+sample,2560x2560x2560/0,row,4,head12,26.33544,1575
+sample,2560x2560x2560/0,row,4,k26:g2,32.25488,1575
+sample,2560x2560x2560/0,row,4,blas,23.97698,1575
+sample,2560x2560x2560/0,row,4,head20d,26.66723,1575
+sample,2560x2560x2560/0,row,4,head40u,27.27860,1807
+sample,2560x2560x2560/0,row,4,head20u,26.65095,1807
+sample,2560x2560x2560/0,row,4,lt,23.71425,1807
+sample,2560x2560x2560/0,row,5,head0,28.84379,1807
+sample,2560x2560x2560/0,row,5,blas,24.03705,1807
+sample,2560x2560x2560/0,row,5,lt,23.70751,1807
+sample,2560x2560x2560/0,row,5,head20u,26.57460,1807
+sample,2560x2560x2560/0,row,5,k26:g2,32.25656,1807
+sample,2560x2560x2560/0,row,5,head40u,27.54189,1807
+sample,2560x2560x2560/0,row,5,head20d,26.53810,1807
+sample,2560x2560x2560/0,row,5,head12,26.32926,1807
+sample,2560x2560x2560/0,row,6,head12,26.34891,1807
+sample,2560x2560x2560/0,row,6,head20u,26.59818,1807
+sample,2560x2560x2560/0,row,6,lt,23.72547,1807
+sample,2560x2560x2560/0,row,6,head40u,27.43410,1807
+sample,2560x2560x2560/0,row,6,head0,28.96618,1807
+sample,2560x2560x2560/0,row,6,blas,23.88210,1807
+sample,2560x2560x2560/0,row,6,k26:g2,32.14147,1807
+sample,2560x2560x2560/0,row,6,head20d,26.64926,1807
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head40u uniform 0
+check head20u uniform 0
+check head20d uniform 0
+check head12 uniform 0
+check head0 uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head40u signed 0
+check head20u signed 0
+check head20d signed 0
+check head12 signed 0
+check head0 signed 0
+case 4096x2048x7168/1,head16,head32,head32u
+plan k26:g2 tiles 16 x 28 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 193.7), 0 cut tiles in 0 pieces, 83% of the steps shared, copies 711 MB, stores 112 MB, most items 7
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head16 uniform 0
+check head32 uniform 0
+check head32u uniform 0
+lt row 0/8
+sample,4096x2048x7168/1,row,0,k26:g2,82.54469,1792
+sample,4096x2048x7168/1,row,0,head16,77.49148,1792
+sample,4096x2048x7168/1,row,0,lt,76.78052,1792
+sample,4096x2048x7168/1,row,0,head32,79.19583,1792
+sample,4096x2048x7168/1,row,0,blas,76.84035,1792
+sample,4096x2048x7168/1,row,0,head32u,85.12695,1792
+sample,4096x2048x7168/1,row,1,blas,76.65809,1792
+sample,4096x2048x7168/1,row,1,head16,78.65183,1792
+sample,4096x2048x7168/1,row,1,lt,80.51339,1792
+sample,4096x2048x7168/1,row,1,k26:g2,93.70296,1792
+sample,4096x2048x7168/1,row,1,head32u,96.74852,1792
+sample,4096x2048x7168/1,row,1,head32,90.66713,1792
+sample,4096x2048x7168/1,row,2,head16,89.84905,1792
+sample,4096x2048x7168/1,row,2,head32,97.36348,1792
+sample,4096x2048x7168/1,row,2,head32u,105.47200,1792
+sample,4096x2048x7168/1,row,2,k26:g2,105.03652,1792
+sample,4096x2048x7168/1,row,2,lt,89.44000,1792
+sample,4096x2048x7168/1,row,2,blas,87.69670,1792
+sample,4096x2048x7168/1,row,3,head32u,102.60035,1792
+sample,4096x2048x7168/1,row,3,head32,96.92800,1792
+sample,4096x2048x7168/1,row,3,head16,96.76104,1792
+sample,4096x2048x7168/1,row,3,blas,87.53670,1792
+sample,4096x2048x7168/1,row,3,lt,86.99130,1792
+sample,4096x2048x7168/1,row,3,k26:g2,104.46331,1792
+sample,4096x2048x7168/1,row,4,lt,91.42122,1792
+sample,4096x2048x7168/1,row,4,head16,100.74156,1792
+sample,4096x2048x7168/1,row,4,blas,91.21530,1792
+sample,4096x2048x7168/1,row,4,head32,100.23791,1792
+sample,4096x2048x7168/1,row,4,k26:g2,106.54191,1792
+sample,4096x2048x7168/1,row,4,head32u,107.92070,1792
+sample,4096x2048x7168/1,row,5,blas,91.95965,1792
+sample,4096x2048x7168/1,row,5,head16,99.71479,1792
+sample,4096x2048x7168/1,row,5,lt,90.53635,1792
+sample,4096x2048x7168/1,row,5,head32u,105.42052,1402
+sample,4096x2048x7168/1,row,5,k26:g2,99.79270,1402
+sample,4096x2048x7168/1,row,5,head32,94.96904,1402
+sample,4096x2048x7168/1,row,6,head32,94.71305,1402
+sample,4096x2048x7168/1,row,6,lt,84.80417,1402
+sample,4096x2048x7168/1,row,6,k26:g2,98.99409,1402
+sample,4096x2048x7168/1,row,6,blas,85.56522,1402
+sample,4096x2048x7168/1,row,6,head32u,100.77913,1402
+sample,4096x2048x7168/1,row,6,head16,94.73391,1402
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check head16 uniform 0
+check head32 uniform 0
+check head32u uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check head16 signed 0
+check head32 signed 0
+check head32u signed 0
+case 4096x7168x2112/1,2x144,2x256
+plan k26:g2 tiles 16 x 9 of 256 x 256, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 787 MB, stores 33 MB, most items 2
+groups 37 37
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check 2x144 uniform 0
+check 2x256 uniform 0
+lt row 0/8
+sample,4096x7168x2112/1,row,0,lt,88.05647,1455
+sample,4096x7168x2112/1,row,0,blas,88.26353,1455
+sample,4096x7168x2112/1,row,0,k26:g2,76.64188,1455
+sample,4096x7168x2112/1,row,0,2x256,85.94259,1455
+sample,4096x7168x2112/1,row,0,2x144,105.76941,1455
+sample,4096x7168x2112/1,row,1,lt,85.76000,1455
+sample,4096x7168x2112/1,row,1,blas,85.13694,1455
+sample,4096x7168x2112/1,row,1,2x144,105.97836,1455
+sample,4096x7168x2112/1,row,1,k26:g2,86.43577,1455
+sample,4096x7168x2112/1,row,1,2x256,86.56000,1455
+sample,4096x7168x2112/1,row,2,blas,84.84518,1455
+sample,4096x7168x2112/1,row,2,k26:g2,86.29459,1455
+sample,4096x7168x2112/1,row,2,2x144,105.87671,1455
+sample,4096x7168x2112/1,row,2,lt,85.38918,1455
+sample,4096x7168x2112/1,row,2,2x256,86.36612,1455
+sample,4096x7168x2112/1,row,3,blas,84.98071,1455
+sample,4096x7168x2112/1,row,3,2x256,86.53364,1455
+sample,4096x7168x2112/1,row,3,k26:g2,86.16471,1455
+sample,4096x7168x2112/1,row,3,2x144,105.73365,1455
+sample,4096x7168x2112/1,row,3,lt,85.31953,1455
+sample,4096x7168x2112/1,row,4,k26:g2,86.55435,1455
+sample,4096x7168x2112/1,row,4,blas,85.01459,1455
+sample,4096x7168x2112/1,row,4,lt,85.78070,1455
+sample,4096x7168x2112/1,row,4,2x256,88.30683,1455
+sample,4096x7168x2112/1,row,4,2x144,107.25270,1455
+sample,4096x7168x2112/1,row,5,blas,88.30306,1455
+sample,4096x7168x2112/1,row,5,k26:g2,88.36518,1455
+sample,4096x7168x2112/1,row,5,2x144,107.71012,1455
+sample,4096x7168x2112/1,row,5,2x256,88.91106,1455
+sample,4096x7168x2112/1,row,5,lt,86.97977,1455
+sample,4096x7168x2112/1,row,6,k26:g2,88.11106,1455
+sample,4096x7168x2112/1,row,6,lt,87.01553,1455
+sample,4096x7168x2112/1,row,6,2x256,89.04659,1455
+sample,4096x7168x2112/1,row,6,2x144,107.96047,1455
+sample,4096x7168x2112/1,row,6,blas,87.89835,1455
+check blas uniform 0
+check lt uniform 0
+check k26:g2 uniform 0
+check 2x144 uniform 0
+check 2x256 uniform 0
+check blas signed 0
+check lt signed 0
+check k26:g2 signed 0
+check 2x144 signed 0
+check 2x256 signed 0
+PASS
+[mrun] exit 0 after 3.8 s

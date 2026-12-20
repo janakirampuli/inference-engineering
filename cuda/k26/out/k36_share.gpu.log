@@ -1,0 +1,45 @@
+device: NVIDIA B200 | torch 2.15.0+cu132 for CUDA 13.2 | deep_gemm 2.9.4 | cuBLAS 131000 | SMs for DeepGEMM 148
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-19 09:32:00 8:8 SyncActivityProfilerHandler.cpp:46] profiler_stop
+timer: marker kernels ['void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, false>(int, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>)']
+timer: flush kernels ['Memset (Device)', 'void at::native::reduce_kernel<512, 1, at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4, 4> >(at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4, 4>)', 'void at::native::vectorized_elementwise_kernel<2, at::native::converting_copy_kernel_cuda<int, long>(at::TensorIteratorBase&)::{lambda(int)#1}, std::array<char*, 2ul>, false>(int, at::native::converting_copy_kernel_cuda<int, long>(at::TensorIteratorBase&)::{lambda(int)#1}, std::array<char*, 2ul>)']
+timer: kernels at the two ends of a session ['void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, false>(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)']
+K35 path 4096x4096x136/0 0
+signed FP64 pass 0 4096 4096 136
+Traceback (most recent call last):
+  File "/root/cuda/k36/bench.py", line 20, in <module>
+    sys.exit(bench.main())
+             ^^^^^^^^^^^^
+  File "/root/cuda/k26/dg_bench.py", line 520, in main
+    return bench(parse_sizes(sys.argv[1]), opt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cuda/k26/dg_bench.py", line 364, in bench
+    h, msg = capi.open(name, a, b, d, M, K, N, bt)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cuda/k36/bench.py", line 12, in open
+    return Short(int(name[4:]), *args, library="/root/runs/k36/trial.so"), ""
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/cuda/k28/bench.py", line 73, in __init__
+    self.check_signed(a, b, d, m, k, n, bt, width)
+  File "/root/cuda/k28/bench.py", line 83, in check_signed
+    if failed.any().item():
+       ^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unspecified launch failure
+Search for `cudaErrorLaunchFailure' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Returning 719 (CUDA_ERROR_LAUNCH_FAILED) from cuStreamSynchronize
+
+
+[mrun] exit 1 after 7.9 s

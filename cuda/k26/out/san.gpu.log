@@ -1,0 +1,103 @@
+NVIDIA (R) Compute Sanitizer
+Copyright (c) 2020-2026 NVIDIA Corporation
+== the plans with 4 early steps, without the tool, checked against the FP64 product
+check before 300x448x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.05e-06
+check before 300x448x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.05e-06
+check after 300x448x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.05e-06
+check after 300x448x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.05e-06
+check before 257x456x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+check before 257x456x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+check after 257x456x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+check after 257x456x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.08e-06
+ALL CHECKS PASSED
+exit 0 (bench run nn) at 2 s
+check before 300x448x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.01e-06
+check before 300x448x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.01e-06
+check after 300x448x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.01e-06
+check after 300x448x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.01e-06
+check before 257x456x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.12e-06
+check before 257x456x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.12e-06
+check after 257x456x520 k26:sg1:cl4: 1 launches, 0 with errors, 0 elements off, max rel error 1.12e-06
+check after 257x456x520 k26:sg1:tc256:cl2: 1 launches, 0 with errors, 0 elements off, max rel error 1.12e-06
+ALL CHECKS PASSED
+exit 0 (bench run nt) at 3 s
+== memcheck: bench loop nn 300x448x520 k26:sg1:cl4 2
+========= COMPUTE-SANITIZER
+plan 300x448x520 k26:sg1:cl4: tiles 3 x 5 of 128 x 128, 7 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 4 of 4 clusters, busiest 14.0 steps (mean 13.1), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 3 MB, stores 1 MB, most items 4, stagger 192 pause 449
+loop 300x448x520 k26:sg1:cl4: 2 launches done in 0.509 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 4 s
+== memcheck: bench loop nt 257x456x520 k26:sg1:tc256:cl2 2
+========= COMPUTE-SANITIZER
+plan 257x456x520 k26:sg1:tc256:cl2: tiles 3 x 3 of 128 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 2 of 2 clusters, busiest 40.0 steps (mean 30.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 3 MB, stores 1 MB, most items 5, stagger 220 pause 513
+loop 257x456x520 k26:sg1:tc256:cl2: 2 launches done in 0.812 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 5 s
+== memcheck: bench loop nn 257x456x520 k26:sg1:tc256:cl2 2
+========= COMPUTE-SANITIZER
+plan 257x456x520 k26:sg1:tc256:cl2: tiles 3 x 3 of 128 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 2 of 2 clusters, busiest 40.0 steps (mean 30.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 3 MB, stores 1 MB, most items 5, stagger 220 pause 513
+loop 257x456x520 k26:sg1:tc256:cl2: 2 launches done in 0.826 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 6 s
+== memcheck: bench loop nt 300x448x520 k26:sg1:cl4 2
+========= COMPUTE-SANITIZER
+plan 300x448x520 k26:sg1:cl4: tiles 3 x 5 of 128 x 128, 7 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 4 of 4 clusters, busiest 14.0 steps (mean 13.1), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 3 MB, stores 1 MB, most items 4, stagger 192 pause 449
+loop 300x448x520 k26:sg1:cl4: 2 launches done in 0.507 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 7 s
+== memcheck: bench loop nn 512x512x2304 k26:sg0:cl4:d5 2
+========= COMPUTE-SANITIZER
+plan 512x512x2304 k26:sg0:cl4:d5: tiles 2 x 9 of 256 x 256, 8 k steps, deal 5 quantum 0 band 1 wave 0 gap 4: 4 of 4 clusters, busiest 36.0 steps (mean 36.0), 2 cut tiles in 4 pieces, 89% of the steps shared, copies 7 MB, stores 5 MB, most items 5, stagger 146 pause 342
+loop 512x512x2304 k26:sg0:cl4:d5: 2 launches done in 1.122 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 8 s
+== memcheck: bench loop nn 256x512x256 k26 2
+========= COMPUTE-SANITIZER
+plan 256x512x256 k26: tiles 2 x 2 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 16 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 16 pieces, 0% of the steps shared, copies 1 MB, stores 1 MB, most items 1, stagger 220 pause 513
+loop 256x512x256 k26: 2 launches done in 0.286 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 9 s
+== memcheck: bench loop nn 300x200x520 k26 2
+========= COMPUTE-SANITIZER
+plan 300x200x520 k26: tiles 3 x 5 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 15 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1, stagger 110 pause 256
+loop 300x200x520 k26: 2 launches done in 0.260 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 10 s
+== memcheck: bench loop nt 257x72x264 k26:sg1:tc256 2
+========= COMPUTE-SANITIZER
+plan 257x72x264 k26:sg1:tc256: tiles 3 x 2 of 128 x 256, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 6 of 148 clusters, busiest 2.0 steps (mean 1.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 55 pause 128
+loop 257x72x264 k26:sg1:tc256: 2 launches done in 0.279 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 11 s
+== memcheck: bench loop nt 257x72x264 k26:sg0 2
+========= COMPUTE-SANITIZER
+plan 257x72x264 k26:sg0: tiles 2 x 2 of 256 x 256, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 4 of 74 clusters, busiest 2.0 steps (mean 1.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1, stagger 36 pause 85
+loop 257x72x264 k26:sg0: 2 launches done in 0.297 ms
+========= ERROR SUMMARY: 0 errors
+exit 0 at 12 s
+== racecheck: bench loop nn 300x448x520 k26:sg1:cl4 2
+========= COMPUTE-SANITIZER
+plan 300x448x520 k26:sg1:cl4: tiles 3 x 5 of 128 x 128, 7 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 4 of 4 clusters, busiest 14.0 steps (mean 13.1), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 3 MB, stores 1 MB, most items 4, stagger 192 pause 449
+loop 300x448x520 k26:sg1:cl4: 2 launches done in 143.075 ms
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+exit 0 at 14 s
+== racecheck: bench loop nt 257x456x520 k26:sg1:tc256:cl2 2
+========= COMPUTE-SANITIZER
+plan 257x456x520 k26:sg1:tc256:cl2: tiles 3 x 3 of 128 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 2 of 2 clusters, busiest 40.0 steps (mean 30.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 3 MB, stores 1 MB, most items 5, stagger 220 pause 513
+loop 257x456x520 k26:sg1:tc256:cl2: 2 launches done in 137.686 ms
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+exit 0 at 16 s
+== racecheck: bench loop nn 256x512x256 k26 2
+========= COMPUTE-SANITIZER
+plan 256x512x256 k26: tiles 2 x 2 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 16 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 16 pieces, 0% of the steps shared, copies 1 MB, stores 1 MB, most items 1, stagger 220 pause 513
+loop 256x512x256 k26: 2 launches done in 147.829 ms
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+exit 0 at 18 s
+== racecheck: bench loop nn 512x512x2304 k26:sg0:cl4:d5 2
+========= COMPUTE-SANITIZER
+plan 512x512x2304 k26:sg0:cl4:d5: tiles 2 x 9 of 256 x 256, 8 k steps, deal 5 quantum 0 band 1 wave 0 gap 4: 4 of 4 clusters, busiest 36.0 steps (mean 36.0), 2 cut tiles in 4 pieces, 89% of the steps shared, copies 7 MB, stores 5 MB, most items 5, stagger 146 pause 342
+loop 512x512x2304 k26:sg0:cl4:d5: 2 launches done in 563.692 ms
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+exit 0 at 22 s
+san finished at 22 s
+[mrun] exit 0 after 21.5 s

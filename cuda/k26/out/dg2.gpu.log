@@ -1,0 +1,2186 @@
+warm nn 1024x1024x4096: 3.0 s
+warm nn 512x1024x512: 2.8 s
+warm: 64 sizes in 12 processes, 31.9 s, exit codes [0]
+device: NVIDIA B200 | torch 2.15.0+cu132 for CUDA 13.2 | deep_gemm 2.9.4 | cuBLAS 131000 | SMs for DeepGEMM 148
+lt nt 128x7168x2112: plan 1 of 8
+plan nt 128x7168x2112 k26: tiles 1 x 17 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 136 of 148 clusters, busiest 7.0 steps (mean 7.0), 17 cut tiles in 136 pieces, 0% of the steps shared, copies 60 MB, stores 8 MB, most items 1
+check nt 128x7168x2112 lt: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.19 s
+check nt 128x7168x2112 blas: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.00 s
+check nt 128x7168x2112 k26: 0 elements off in 2 calls, max rel error 1.82e-06, first call 0.00 s
+check nt 128x7168x2112 dg: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.00 s
+dgcsv,nt,128,7168,2112,lt,row,9.640,9.636,9.625,3,0,1965
+dgcsv,nt,128,7168,2112,blas,row,9.572,9.572,9.570,3,0,1965
+dgcsv,nt,128,7168,2112,k26,row,9.017,9.017,9.013,3,0,1965
+dgcsv,nt,128,7168,2112,dg,row,14.092,14.092,14.088,3,0,1965
+done nt 128x7168x2112 in 0.7 s, 0.7 s since the start
+lt nt 128x7168x576: plan 6 of 8
+plan nt 128x7168x576 k26: tiles 1 x 5 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 140 of 148 clusters, busiest 2.0 steps (mean 2.0), 5 cut tiles in 140 pieces, 0% of the steps shared, copies 18 MB, stores 8 MB, most items 1
+check nt 128x7168x576 lt: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.04 s
+check nt 128x7168x576 blas: 0 elements off in 2 calls, max rel error 6.93e-06, first call 0.00 s
+check nt 128x7168x576 k26: 0 elements off in 2 calls, max rel error 6.3e-07, first call 0.00 s
+check nt 128x7168x576 dg: 0 elements off in 2 calls, max rel error 2.89e-05, first call 0.00 s
+dgcsv,nt,128,7168,576,lt,row,11.003,11.011,10.992,3,0,1965
+dgcsv,nt,128,7168,576,blas,row,13.030,13.025,12.992,3,0,1965
+dgcsv,nt,128,7168,576,k26,row,7.124,7.124,7.123,3,0,1965
+dgcsv,nt,128,7168,576,dg,row,13.721,13.720,13.717,3,0,1965
+done nt 128x7168x576 in 0.4 s, 1.1 s since the start
+lt nt 128x1536x24576: plan 0 of 8
+plan nt 128x1536x24576 k26: tiles 1 x 96 of 128 x 256, 24 k steps, deal 1 quantum 0 band 1 wave 0 gap 12: 96 of 148 clusters, busiest 24.0 steps (mean 24.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 108 MB, stores 12 MB, most items 1
+check nt 128x1536x24576 lt: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 blas: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 k26: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 dg: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+dgcsv,nt,128,1536,24576,lt,row,10.612,10.616,10.612,3,0,1965
+dgcsv,nt,128,1536,24576,blas,row,10.621,10.641,10.621,3,0,1965
+dgcsv,nt,128,1536,24576,k26,row,13.864,13.854,13.833,3,0,1965
+dgcsv,nt,128,1536,24576,dg,row,12.685,12.686,12.679,3,0,1965
+done nt 128x1536x24576 in 0.3 s, 1.4 s since the start
+lt nt 128x512x32768: plan 2 of 8
+plan nt 128x512x32768 k26: tiles 1 x 128 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1
+check nt 128x512x32768 lt: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 blas: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 k26: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 dg: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+dgcsv,nt,128,512,32768,lt,row,7.467,7.465,7.462,3,0,1965
+dgcsv,nt,128,512,32768,blas,row,8.444,8.501,8.439,3,0,1965
+dgcsv,nt,128,512,32768,k26,row,8.223,8.224,8.223,3,0,1965
+dgcsv,nt,128,512,32768,dg,row,11.106,10.992,10.734,3,0,1965
+done nt 128x512x32768 in 0.3 s, 1.8 s since the start
+lt nt 128x16384x7168: plan 0 of 8
+plan nt 128x16384x7168 k26: tiles 1 x 56 of 128 x 128, 256 k steps, deal 3 quantum 0 band 8 wave 0 gap 20: 112 of 148 clusters, busiest 64.0 steps (mean 64.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 448 MB, stores 7 MB, most items 1
+check nt 128x16384x7168 lt: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+check nt 128x16384x7168 blas: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+check nt 128x16384x7168 k26: 0 elements off in 2 calls, max rel error 3.15e-05, first call 0.00 s
+check nt 128x16384x7168 dg: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+dgcsv,nt,128,16384,7168,lt,row,45.993,46.474,44.886,3,0,1552
+dgcsv,nt,128,16384,7168,blas,row,46.602,46.592,46.076,3,0,1612
+dgcsv,nt,128,16384,7168,k26,row,59.101,59.664,58.434,3,0,1552
+dgcsv,nt,128,16384,7168,dg,row,50.013,50.743,49.179,3,0,1612
+done nt 128x16384x7168 in 0.5 s, 2.2 s since the start
+lt nt 128x7168x4096: plan 0 of 8
+plan nt 128x7168x4096 k26: tiles 1 x 32 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 14.0 steps (mean 14.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 112 MB, stores 8 MB, most items 1
+check nt 128x7168x4096 lt: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+check nt 128x7168x4096 blas: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+check nt 128x7168x4096 k26: 0 elements off in 2 calls, max rel error 4.4e-06, first call 0.00 s
+check nt 128x7168x4096 dg: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+dgcsv,nt,128,7168,4096,lt,row,10.050,10.203,9.950,3,0,1965
+dgcsv,nt,128,7168,4096,blas,row,9.963,9.963,9.957,3,0,1965
+dgcsv,nt,128,7168,4096,k26,row,12.753,12.768,12.749,3,0,1965
+dgcsv,nt,128,7168,4096,dg,row,15.819,15.817,15.809,3,0,1965
+done nt 128x7168x4096 in 0.4 s, 2.6 s since the start
+lt nt 128x2048x7168: plan 1 of 8
+plan nt 128x2048x7168 k26: tiles 1 x 56 of 128 x 128, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 112 of 148 clusters, busiest 8.0 steps (mean 8.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 56 MB, stores 7 MB, most items 1
+check nt 128x2048x7168 lt: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+check nt 128x2048x7168 blas: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+check nt 128x2048x7168 k26: 0 elements off in 2 calls, max rel error 2.26e-06, first call 0.00 s
+check nt 128x2048x7168 dg: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+dgcsv,nt,128,2048,7168,lt,row,7.181,7.171,7.104,3,0,1965
+dgcsv,nt,128,2048,7168,blas,row,8.357,8.338,8.257,3,0,1965
+dgcsv,nt,128,2048,7168,k26,row,9.150,9.150,9.149,3,0,1965
+dgcsv,nt,128,2048,7168,dg,row,11.045,11.059,10.957,3,0,1965
+done nt 128x2048x7168 in 0.3 s, 2.9 s since the start
+lt nt 128x7168x256: plan 1 of 8
+plan nt 128x7168x256 k26: tiles 1 x 2 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 56 of 148 clusters, busiest 2.0 steps (mean 2.0), 2 cut tiles in 56 pieces, 0% of the steps shared, copies 7 MB, stores 4 MB, most items 1
+check nt 128x7168x256 lt: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.00 s
+check nt 128x7168x256 blas: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.00 s
+check nt 128x7168x256 k26: 0 elements off in 2 calls, max rel error 6.23e-07, first call 0.00 s
+check nt 128x7168x256 dg: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+dgcsv,nt,128,7168,256,lt,row,11.129,11.119,10.985,3,0,1965
+dgcsv,nt,128,7168,256,blas,row,13.299,13.232,12.921,3,0,1965
+dgcsv,nt,128,7168,256,k26,row,6.554,6.554,6.554,3,0,1965
+dgcsv,nt,128,7168,256,dg,row,13.000,13.013,12.995,3,0,1965
+done nt 128x7168x256 in 0.5 s, 3.5 s since the start
+lt nt 4096x7168x2112: plan 4 of 8
+plan nt 4096x7168x2112 k26: tiles 16 x 9 of 256 x 256, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 787 MB, stores 33 MB, most items 2
+check nt 4096x7168x2112 lt: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x2112 blas: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x2112 k26: 0 elements off in 2 calls, max rel error 2.95e-05, first call 0.00 s
+check nt 4096x7168x2112 dg: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+dgcsv,nt,4096,7168,2112,lt,row,93.243,93.512,92.186,3,0,1545
+dgcsv,nt,4096,7168,2112,blas,row,88.305,87.730,81.331,3,0,1545
+dgcsv,nt,4096,7168,2112,k26,row,92.032,92.330,91.938,3,0,1537
+dgcsv,nt,4096,7168,2112,dg,row,91.944,91.557,88.367,3,0,1545
+done nt 4096x7168x2112 in 0.5 s, 4.0 s since the start
+lt nt 4096x7168x576: plan 0 of 8
+plan nt 4096x7168x576 k26: tiles 32 x 3 of 128 x 256, 112 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 96 of 148 clusters, busiest 112.0 steps (mean 93.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 448 MB, stores 9 MB, most items 1
+check nt 4096x7168x576 lt: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 blas: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 k26: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 dg: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+dgcsv,nt,4096,7168,576,lt,row,26.862,26.905,26.698,3,0,1657
+dgcsv,nt,4096,7168,576,blas,row,25.460,25.735,25.084,3,0,1657
+dgcsv,nt,4096,7168,576,k26,row,44.619,44.892,44.035,3,0,1657
+dgcsv,nt,4096,7168,576,dg,row,27.851,28.432,27.114,3,0,1657
+done nt 4096x7168x576 in 0.5 s, 4.4 s since the start
+lt nt 4096x1536x24576: plan 0 of 8
+plan nt 4096x1536x24576 k26: tiles 16 x 96 of 256 x 256, 24 k steps, deal 4 quantum 0 band 1 wave 0 gap 12: 74 of 74 clusters, busiest 504.0 steps (mean 498.2), 0 cut tiles in 0 pieces, 94% of the steps shared, copies 1761 MB, stores 384 MB, most items 21
+check nt 4096x1536x24576 lt: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.04 s
+check nt 4096x1536x24576 blas: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+check nt 4096x1536x24576 k26: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+check nt 4096x1536x24576 dg: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+dgcsv,nt,4096,1536,24576,lt,row,236.760,233.721,224.297,3,0,1237
+dgcsv,nt,4096,1536,24576,blas,row,223.480,232.583,208.953,3,0,1380
+dgcsv,nt,4096,1536,24576,k26,row,230.938,236.067,201.441,3,0,1380
+dgcsv,nt,4096,1536,24576,dg,row,234.205,229.993,204.283,3,0,1237
+done nt 4096x1536x24576 in 0.8 s, 5.2 s since the start
+lt nt 4096x512x32768: plan 2 of 8
+plan nt 4096x512x32768 k26: tiles 16 x 128 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 95% of the steps shared, copies 780 MB, stores 512 MB, most items 28
+check nt 4096x512x32768 lt: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+check nt 4096x512x32768 blas: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+check nt 4096x512x32768 k26: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nt 4096x512x32768 dg: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+dgcsv,nt,4096,512,32768,lt,row,181.389,181.652,175.856,3,0,1507
+dgcsv,nt,4096,512,32768,blas,row,152.121,153.521,136.862,3,0,1432
+dgcsv,nt,4096,512,32768,k26,row,157.076,158.177,148.550,3,0,1582
+dgcsv,nt,4096,512,32768,dg,row,143.880,145.327,141.984,3,0,1507
+done nt 4096x512x32768 in 0.7 s, 6.0 s since the start
+lt nt 4096x16384x7168: plan 6 of 8
+plan nt 4096x16384x7168 k26: tiles 16 x 28 of 256 x 256, 256 k steps, deal 2 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 1664.0 steps (mean 1549.8), 4 cut tiles in 8 pieces, 92% of the steps shared, copies 5523 MB, stores 113 MB, most items 7
+check nt 4096x16384x7168 lt: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+check nt 4096x16384x7168 blas: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+check nt 4096x16384x7168 k26: 0 elements off in 2 calls, max rel error 7.62e-05, first call 0.00 s
+check nt 4096x16384x7168 dg: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+dgcsv,nt,4096,16384,7168,lt,row,669.199,655.234,615.474,3,0,1327
+dgcsv,nt,4096,16384,7168,blas,row,824.607,831.457,819.187,3,0,1372
+dgcsv,nt,4096,16384,7168,k26,row,771.553,764.741,692.688,3,0,1410
+dgcsv,nt,4096,16384,7168,dg,row,635.165,633.143,627.200,3,0,1410
+done nt 4096x16384x7168 in 0.8 s, 6.8 s since the start
+lt nt 4096x7168x4096: plan 3 of 8
+plan nt 4096x7168x4096 k26: tiles 16 x 16 of 256 x 256, 112 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 392.0 steps (mean 387.5), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1414 MB, stores 72 MB, most items 4
+check nt 4096x7168x4096 lt: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x4096 blas: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x4096 k26: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x4096 dg: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+dgcsv,nt,4096,7168,4096,lt,row,176.102,169.142,153.041,3,0,1395
+dgcsv,nt,4096,7168,4096,blas,row,187.841,183.213,169.318,3,0,1395
+dgcsv,nt,4096,7168,4096,k26,row,166.515,169.228,165.496,3,0,1395
+dgcsv,nt,4096,7168,4096,dg,row,180.315,182.406,180.011,3,0,1237
+done nt 4096x7168x4096 in 0.7 s, 7.5 s since the start
+lt nt 4096x2048x7168: plan 1 of 8
+plan nt 4096x2048x7168 k26: tiles 16 x 28 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 193.7), 0 cut tiles in 0 pieces, 83% of the steps shared, copies 710 MB, stores 112 MB, most items 7
+check nt 4096x2048x7168 lt: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+check nt 4096x2048x7168 blas: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+check nt 4096x2048x7168 k26: 0 elements off in 2 calls, max rel error 5.72e-06, first call 0.00 s
+check nt 4096x2048x7168 dg: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+dgcsv,nt,4096,2048,7168,lt,row,93.224,93.636,92.859,3,0,1305
+dgcsv,nt,4096,2048,7168,blas,row,86.606,85.757,82.003,3,0,1387
+dgcsv,nt,4096,2048,7168,k26,row,101.694,97.506,85.486,3,0,1305
+dgcsv,nt,4096,2048,7168,dg,row,88.255,89.366,88.087,3,0,1387
+done nt 4096x2048x7168 in 0.7 s, 8.2 s since the start
+lt nt 4096x7168x256: plan 1 of 8
+plan nt 4096x7168x256 k26: tiles 32 x 2 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 28.0 steps (mean 28.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 224 MB, stores 8 MB, most items 1
+check nt 4096x7168x256 lt: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x256 blas: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x256 k26: 0 elements off in 2 calls, max rel error 1.14e-05, first call 0.00 s
+check nt 4096x7168x256 dg: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+dgcsv,nt,4096,7168,256,lt,row,13.688,13.603,13.371,3,0,1837
+dgcsv,nt,4096,7168,256,blas,row,15.995,15.970,15.579,3,0,1807
+dgcsv,nt,4096,7168,256,k26,row,19.622,19.801,19.575,3,0,1807
+dgcsv,nt,4096,7168,256,dg,row,18.945,18.922,18.781,3,0,1807
+done nt 4096x7168x256 in 0.4 s, 8.6 s since the start
+lt nn 1024x1024x1024: plan 3 of 8
+plan nn 1024x1024x1024 k26: tiles 8 x 8 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 4.0 steps (mean 4.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 32 MB, stores 8 MB, most items 1
+check nn 1024x1024x1024 lt: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 blas: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 k26: 0 elements off in 2 calls, max rel error 1.1e-06, first call 0.00 s
+check nn 1024x1024x1024 dg: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+dgcsv,nn,1024,1024,1024,lt,row,7.321,7.320,7.291,3,0,1965
+dgcsv,nn,1024,1024,1024,blas,row,8.555,8.620,8.547,3,0,1965
+dgcsv,nn,1024,1024,1024,k26,row,7.482,7.485,7.472,3,0,1965
+dgcsv,nn,1024,1024,1024,dg,row,12.001,12.014,11.963,3,0,1965
+done nn 1024x1024x1024 in 0.3 s, 9.0 s since the start
+lt nn 1536x1536x1536: plan 3 of 8
+plan nn 1536x1536x1536 k26: tiles 12 x 12 of 128 x 128, 24 k steps, deal 1 quantum 0 band 1 wave 0 gap 12: 144 of 148 clusters, busiest 12.0 steps (mean 12.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 108 MB, stores 9 MB, most items 1
+check nn 1536x1536x1536 lt: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 blas: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 k26: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 dg: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+dgcsv,nn,1536,1536,1536,lt,row,7.274,7.318,7.145,3,0,1965
+dgcsv,nn,1536,1536,1536,blas,row,8.689,8.568,8.320,3,0,1965
+dgcsv,nn,1536,1536,1536,k26,row,10.601,10.610,10.576,3,0,1965
+dgcsv,nn,1536,1536,1536,dg,row,11.851,11.889,11.813,3,0,1965
+done nn 1536x1536x1536 in 0.3 s, 9.3 s since the start
+lt nn 2048x2048x2048: plan 6 of 8
+plan nn 2048x2048x2048 k26: tiles 16 x 8 of 128 x 256, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 128 of 148 clusters, busiest 32.0 steps (mean 32.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 192 MB, stores 16 MB, most items 1
+check nn 2048x2048x2048 lt: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 blas: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 k26: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 dg: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+dgcsv,nn,2048,2048,2048,lt,row,15.840,15.873,15.839,3,0,1920
+dgcsv,nn,2048,2048,2048,blas,row,14.783,14.807,14.745,3,0,1882
+dgcsv,nn,2048,2048,2048,k26,row,15.597,15.634,15.429,3,0,1882
+dgcsv,nn,2048,2048,2048,dg,row,15.228,15.194,14.996,3,0,1920
+done nn 2048x2048x2048 in 0.4 s, 9.6 s since the start
+lt nn 2560x2560x2560: plan 7 of 8
+plan nn 2560x2560x2560 k26: tiles 10 x 10 of 256 x 256, 40 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 80.0 steps (mean 54.1), 0 cut tiles in 0 pieces, 26% of the steps shared, copies 234 MB, stores 25 MB, most items 2
+check nn 2560x2560x2560 lt: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 blas: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 k26: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 dg: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+dgcsv,nn,2560,2560,2560,lt,row,26.012,25.716,24.057,3,0,1740
+dgcsv,nn,2560,2560,2560,blas,row,24.530,24.610,24.192,3,0,1740
+dgcsv,nn,2560,2560,2560,k26,row,33.997,33.774,32.827,3,0,1740
+dgcsv,nn,2560,2560,2560,dg,row,25.422,25.739,25.017,3,0,1740
+done nn 2560x2560x2560 in 0.4 s, 10.1 s since the start
+lt nn 3072x3072x3072: plan 6 of 8
+plan nn 3072x3072x3072 k26: tiles 12 x 12 of 256 x 256, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2
+check nn 3072x3072x3072 lt: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 blas: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 k26: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 dg: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+dgcsv,nn,3072,3072,3072,lt,row,41.856,41.473,39.700,3,0,1620
+dgcsv,nn,3072,3072,3072,blas,row,42.041,42.068,41.567,3,0,1620
+dgcsv,nn,3072,3072,3072,k26,row,43.286,42.918,41.505,3,0,1620
+dgcsv,nn,3072,3072,3072,dg,row,43.043,42.903,42.287,3,0,1597
+done nn 3072x3072x3072 in 0.5 s, 10.6 s since the start
+lt nn 4096x4096x4096: plan 5 of 8
+plan nn 4096x4096x4096 k26: tiles 16 x 16 of 256 x 256, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 808 MB, stores 72 MB, most items 4
+check nn 4096x4096x4096 lt: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+check nn 4096x4096x4096 blas: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+check nn 4096x4096x4096 k26: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 4096x4096x4096 dg: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+dgcsv,nn,4096,4096,4096,lt,row,101.880,102.483,101.847,3,0,1477
+dgcsv,nn,4096,4096,4096,blas,row,110.618,109.429,106.821,3,0,1500
+dgcsv,nn,4096,4096,4096,k26,row,93.079,91.957,89.252,3,0,1500
+dgcsv,nn,4096,4096,4096,dg,row,101.051,104.751,98.799,3,0,1500
+done nn 4096x4096x4096 in 0.7 s, 11.2 s since the start
+lt nn 5120x5120x5120: plan 4 of 8
+plan nn 5120x5120x5120 k26: tiles 20 x 20 of 256 x 256, 80 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 440.0 steps (mean 432.4), 30 cut tiles in 60 pieces, 87% of the steps shared, copies 1564 MB, stores 108 MB, most items 6
+check nn 5120x5120x5120 lt: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+check nn 5120x5120x5120 blas: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+check nn 5120x5120x5120 k26: 0 elements off in 2 calls, max rel error 2.08e-05, first call 0.00 s
+check nn 5120x5120x5120 dg: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+dgcsv,nn,5120,5120,5120,lt,row,191.212,193.328,186.149,3,0,1432
+dgcsv,nn,5120,5120,5120,blas,row,200.270,201.609,198.817,3,0,1432
+dgcsv,nn,5120,5120,5120,k26,row,194.953,192.613,184.872,3,0,1260
+dgcsv,nn,5120,5120,5120,dg,row,186.045,189.942,184.344,3,0,1260
+done nn 5120x5120x5120 in 0.8 s, 12.1 s since the start
+lt nn 6144x6144x6144: plan 0 of 8
+plan nn 6144x6144x6144 k26: tiles 24 x 24 of 256 x 256, 96 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 2654 MB, stores 144 MB, most items 8
+check nn 6144x6144x6144 lt: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 blas: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 k26: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 dg: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+dgcsv,nn,6144,6144,6144,lt,row,317.514,321.394,317.271,3,0,1312
+dgcsv,nn,6144,6144,6144,blas,row,326.077,324.473,318.018,3,0,1387
+dgcsv,nn,6144,6144,6144,k26,row,315.383,304.539,276.227,3,0,1387
+dgcsv,nn,6144,6144,6144,dg,row,321.176,322.456,320.371,3,0,1387
+done nn 6144x6144x6144 in 0.9 s, 12.9 s since the start
+lt nn 7168x7168x7168: plan 1 of 8
+plan nn 7168x7168x7168 k26: tiles 28 x 28 of 256 x 256, 112 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1232.0 steps (mean 1186.6), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 4216 MB, stores 196 MB, most items 11
+check nn 7168x7168x7168 lt: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 blas: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 k26: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 dg: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+dgcsv,nn,7168,7168,7168,lt,row,512.829,503.020,472.926,3,0,1305
+dgcsv,nn,7168,7168,7168,blas,row,508.143,496.886,472.270,3,0,1342
+dgcsv,nn,7168,7168,7168,k26,row,524.841,505.992,458.558,3,0,1237
+dgcsv,nn,7168,7168,7168,dg,row,533.180,537.381,533.042,3,0,1305
+done nn 7168x7168x7168 in 0.9 s, 13.8 s since the start
+lt nn 8192x8192x8192: plan 0 of 8
+plan nn 8192x8192x8192 k26: tiles 32 x 32 of 256 x 256, 128 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 97% of the steps shared, copies 6209 MB, stores 256 MB, most items 14
+check nn 8192x8192x8192 lt: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+check nn 8192x8192x8192 blas: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+check nn 8192x8192x8192 k26: 0 elements off in 2 calls, max rel error 3.29e-05, first call 0.00 s
+check nn 8192x8192x8192 dg: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+dgcsv,nn,8192,8192,8192,lt,row,750.817,747.289,705.830,3,0,1335
+dgcsv,nn,8192,8192,8192,blas,row,754.534,782.357,752.682,3,0,1282
+dgcsv,nn,8192,8192,8192,k26,row,760.455,785.621,760.315,3,0,1305
+dgcsv,nn,8192,8192,8192,dg,row,769.278,737.268,661.768,3,0,1335
+done nn 8192x8192x8192 in 1.0 s, 14.8 s since the start
+lt nn 4096x64x4096: plan 4 of 8
+plan nn 4096x64x4096 k26: tiles 16 x 16 of 256 x 256, 1 k steps, deal 4 quantum 0 band 1 wave 0 gap 1: 74 of 74 clusters, busiest 4.0 steps (mean 3.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 16 MB, stores 64 MB, most items 4
+check nn 4096x64x4096 lt: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 blas: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 k26: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 dg: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+dgcsv,nn,4096,64,4096,lt,row,13.952,13.952,13.948,3,0,1965
+dgcsv,nn,4096,64,4096,blas,row,13.899,13.902,13.892,3,0,1965
+dgcsv,nn,4096,64,4096,k26,row,15.017,15.018,15.016,3,0,1965
+dgcsv,nn,4096,64,4096,dg,row,14.039,14.042,14.038,3,0,1965
+done nn 4096x64x4096 in 0.5 s, 15.4 s since the start
+lt nn 4096x128x4096: plan 1 of 8
+plan nn 4096x128x4096 k26: tiles 16 x 16 of 256 x 256, 2 k steps, deal 4 quantum 0 band 1 wave 0 gap 1: 74 of 74 clusters, busiest 8.0 steps (mean 6.9), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 26 MB, stores 64 MB, most items 4
+check nn 4096x128x4096 lt: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+check nn 4096x128x4096 blas: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+check nn 4096x128x4096 k26: 0 elements off in 2 calls, max rel error 3.97e-07, first call 0.00 s
+check nn 4096x128x4096 dg: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+dgcsv,nn,4096,128,4096,lt,row,14.501,14.504,14.484,3,0,1965
+dgcsv,nn,4096,128,4096,blas,row,14.727,14.727,14.718,3,0,1965
+dgcsv,nn,4096,128,4096,k26,row,16.183,16.178,16.160,3,0,1965
+dgcsv,nn,4096,128,4096,dg,row,14.481,14.481,14.477,3,0,1965
+done nn 4096x128x4096 in 0.6 s, 15.9 s since the start
+lt nn 4096x256x4096: plan 1 of 8
+plan nn 4096x256x4096 k26: tiles 16 x 16 of 256 x 256, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 74 of 74 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 53 MB, stores 64 MB, most items 4
+check nn 4096x256x4096 lt: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+check nn 4096x256x4096 blas: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+check nn 4096x256x4096 k26: 0 elements off in 2 calls, max rel error 6.66e-07, first call 0.00 s
+check nn 4096x256x4096 dg: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+dgcsv,nn,4096,256,4096,lt,row,16.337,16.352,16.334,3,0,1965
+dgcsv,nn,4096,256,4096,blas,row,16.705,16.698,16.679,3,0,1965
+dgcsv,nn,4096,256,4096,k26,row,18.227,18.228,18.224,3,0,1965
+dgcsv,nn,4096,256,4096,dg,row,16.425,16.428,16.425,3,0,1965
+done nn 4096x256x4096 in 0.6 s, 16.6 s since the start
+lt nn 4096x512x4096: plan 0 of 8
+plan nn 4096x512x4096 k26: tiles 16 x 16 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+check nn 4096x512x4096 lt: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+check nn 4096x512x4096 blas: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+check nn 4096x512x4096 k26: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 4096x512x4096 dg: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+dgcsv,nn,4096,512,4096,lt,row,20.880,20.861,20.535,3,0,1845
+dgcsv,nn,4096,512,4096,blas,row,21.083,21.075,20.943,3,0,1860
+dgcsv,nn,4096,512,4096,k26,row,22.343,22.306,22.063,3,0,1860
+dgcsv,nn,4096,512,4096,dg,row,20.620,20.592,20.200,3,0,1860
+done nn 4096x512x4096 in 0.7 s, 17.2 s since the start
+lt nn 4096x768x4096: plan 0 of 8
+plan nn 4096x768x4096 k26: tiles 16 x 16 of 256 x 256, 12 k steps, deal 4 quantum 0 band 1 wave 0 gap 6: 74 of 74 clusters, busiest 48.0 steps (mean 41.5), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 158 MB, stores 64 MB, most items 4
+check nn 4096x768x4096 lt: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+check nn 4096x768x4096 blas: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+check nn 4096x768x4096 k26: 0 elements off in 2 calls, max rel error 2.1e-06, first call 0.00 s
+check nn 4096x768x4096 dg: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+dgcsv,nn,4096,768,4096,lt,row,26.368,26.148,25.203,3,0,1770
+dgcsv,nn,4096,768,4096,blas,row,26.378,26.006,24.920,3,0,1785
+dgcsv,nn,4096,768,4096,k26,row,28.272,28.257,27.814,3,0,1785
+dgcsv,nn,4096,768,4096,dg,row,25.670,25.361,24.443,3,0,1770
+done nn 4096x768x4096 in 0.7 s, 18.0 s since the start
+lt nn 4096x1024x4096: plan 0 of 8
+plan nn 4096x1024x4096 k26: tiles 16 x 16 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 211 MB, stores 64 MB, most items 4
+check nn 4096x1024x4096 lt: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 blas: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 k26: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 dg: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+dgcsv,nn,4096,1024,4096,lt,row,31.118,30.180,28.163,3,0,1695
+dgcsv,nn,4096,1024,4096,blas,row,31.143,30.885,29.973,3,0,1695
+dgcsv,nn,4096,1024,4096,k26,row,32.500,32.495,32.404,3,0,1657
+dgcsv,nn,4096,1024,4096,dg,row,31.237,31.233,31.206,3,0,1695
+done nn 4096x1024x4096 in 0.7 s, 18.7 s since the start
+lt nn 4096x1536x4096: plan 0 of 8
+plan nn 4096x1536x4096 k26: tiles 16 x 16 of 256 x 256, 24 k steps, deal 4 quantum 0 band 1 wave 0 gap 12: 74 of 74 clusters, busiest 96.0 steps (mean 83.0), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 316 MB, stores 64 MB, most items 4
+check nn 4096x1536x4096 lt: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+check nn 4096x1536x4096 blas: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+check nn 4096x1536x4096 k26: 0 elements off in 2 calls, max rel error 4.52e-06, first call 0.00 s
+check nn 4096x1536x4096 dg: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+dgcsv,nn,4096,1536,4096,lt,row,41.814,41.943,41.605,3,0,1582
+dgcsv,nn,4096,1536,4096,blas,row,40.405,40.803,40.175,3,0,1582
+dgcsv,nn,4096,1536,4096,k26,row,43.226,43.572,43.032,3,0,1582
+dgcsv,nn,4096,1536,4096,dg,row,41.179,40.447,38.500,3,0,1582
+done nn 4096x1536x4096 in 0.7 s, 19.4 s since the start
+lt nn 4096x2048x4096: plan 3 of 8
+plan nn 4096x2048x4096 k26: tiles 16 x 16 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 422 MB, stores 64 MB, most items 4
+check nn 4096x2048x4096 lt: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 blas: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 k26: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 dg: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+dgcsv,nn,4096,2048,4096,lt,row,52.495,52.584,51.354,3,0,1530
+dgcsv,nn,4096,2048,4096,blas,row,53.509,54.612,53.457,3,0,1530
+dgcsv,nn,4096,2048,4096,k26,row,58.991,58.245,55.148,3,0,1530
+dgcsv,nn,4096,2048,4096,dg,row,53.143,53.786,51.608,3,0,1507
+done nn 4096x2048x4096 in 0.8 s, 20.2 s since the start
+lt nn 4096x2560x4096: plan 3 of 8
+plan nn 4096x2560x4096 k26: tiles 16 x 16 of 256 x 256, 40 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 160.0 steps (mean 138.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 527 MB, stores 64 MB, most items 4
+check nn 4096x2560x4096 lt: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+check nn 4096x2560x4096 blas: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+check nn 4096x2560x4096 k26: 0 elements off in 2 calls, max rel error 8.65e-06, first call 0.00 s
+check nn 4096x2560x4096 dg: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+dgcsv,nn,4096,2560,4096,lt,row,60.108,62.074,58.611,3,0,1642
+dgcsv,nn,4096,2560,4096,blas,row,70.950,69.138,62.304,3,0,1530
+dgcsv,nn,4096,2560,4096,k26,row,73.733,72.781,67.769,3,0,1530
+dgcsv,nn,4096,2560,4096,dg,row,64.522,64.259,63.576,3,0,1530
+done nn 4096x2560x4096 in 0.8 s, 21.0 s since the start
+lt nn 4096x3072x4096: plan 3 of 8
+plan nn 4096x3072x4096 k26: tiles 16 x 16 of 256 x 256, 48 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 168.0 steps (mean 166.1), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 606 MB, stores 72 MB, most items 4
+check nn 4096x3072x4096 lt: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+check nn 4096x3072x4096 blas: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+check nn 4096x3072x4096 k26: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 4096x3072x4096 dg: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+dgcsv,nn,4096,3072,4096,lt,row,76.740,76.129,74.377,3,0,1500
+dgcsv,nn,4096,3072,4096,blas,row,82.527,81.168,77.296,3,0,1440
+dgcsv,nn,4096,3072,4096,k26,row,75.135,74.297,71.759,3,0,1462
+dgcsv,nn,4096,3072,4096,dg,row,79.188,76.922,71.733,3,0,1500
+done nn 4096x3072x4096 in 0.8 s, 21.8 s since the start
+lt nn 4096x6144x4096: plan 0 of 8
+plan nn 4096x6144x4096 k26: tiles 16 x 16 of 256 x 256, 96 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 336.0 steps (mean 332.1), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1212 MB, stores 72 MB, most items 4
+check nn 4096x6144x4096 lt: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+check nn 4096x6144x4096 blas: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+check nn 4096x6144x4096 k26: 0 elements off in 2 calls, max rel error 2.58e-05, first call 0.00 s
+check nn 4096x6144x4096 dg: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+dgcsv,nn,4096,6144,4096,lt,row,157.833,159.048,157.355,3,0,1440
+dgcsv,nn,4096,6144,4096,blas,row,161.719,154.747,140.680,3,0,1477
+dgcsv,nn,4096,6144,4096,k26,row,140.291,140.518,140.274,3,0,1440
+dgcsv,nn,4096,6144,4096,dg,row,150.876,151.219,150.716,3,0,1477
+done nn 4096x6144x4096 in 0.8 s, 22.7 s since the start
+lt nn 4096x8192x4096: plan 3 of 8
+plan nn 4096x8192x4096 k26: tiles 16 x 16 of 256 x 256, 128 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1616 MB, stores 72 MB, most items 4
+check nn 4096x8192x4096 lt: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+check nn 4096x8192x4096 blas: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+check nn 4096x8192x4096 k26: 0 elements off in 2 calls, max rel error 3.3e-05, first call 0.00 s
+check nn 4096x8192x4096 dg: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+dgcsv,nn,4096,8192,4096,lt,row,196.348,196.365,190.059,3,0,1470
+dgcsv,nn,4096,8192,4096,blas,row,223.617,216.860,198.397,3,0,1470
+dgcsv,nn,4096,8192,4096,k26,row,184.123,190.046,182.869,3,0,1305
+dgcsv,nn,4096,8192,4096,dg,row,194.897,201.135,192.022,3,0,1470
+done nn 4096x8192x4096 in 0.9 s, 23.5 s since the start
+lt nn 256x4096x256: plan 1 of 8
+plan nn 256x4096x256 k26: tiles 2 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1
+check nn 256x4096x256 lt: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+check nn 256x4096x256 blas: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+check nn 256x4096x256 k26: 0 elements off in 2 calls, max rel error 4.87e-07, first call 0.00 s
+check nn 256x4096x256 dg: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+dgcsv,nn,256,4096,256,lt,row,7.120,7.168,7.056,3,0,1927
+dgcsv,nn,256,4096,256,blas,row,8.615,8.645,8.532,3,0,1927
+dgcsv,nn,256,4096,256,k26,row,6.879,7.135,6.873,3,0,1927
+dgcsv,nn,256,4096,256,dg,row,11.866,11.900,11.771,3,0,1927
+done nn 256x4096x256 in 0.3 s, 23.8 s since the start
+lt nn 512x8192x512: plan 1 of 8
+plan nn 512x8192x512 k26: tiles 4 x 4 of 128 x 128, 128 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 144 of 148 clusters, busiest 7.5 steps (mean 7.1), 16 cut tiles in 144 pieces, 0% of the steps shared, copies 64 MB, stores 9 MB, most items 1
+check nn 512x8192x512 lt: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+check nn 512x8192x512 blas: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+check nn 512x8192x512 k26: 0 elements off in 2 calls, max rel error 1.84e-06, first call 0.00 s
+check nn 512x8192x512 dg: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+dgcsv,nn,512,8192,512,lt,row,10.280,10.282,10.279,3,0,1965
+dgcsv,nn,512,8192,512,blas,row,10.236,10.237,10.236,3,0,1965
+dgcsv,nn,512,8192,512,k26,row,9.760,9.761,9.759,3,0,1965
+dgcsv,nn,512,8192,512,dg,row,14.747,14.749,14.743,3,0,1965
+done nn 512x8192x512 in 0.3 s, 24.2 s since the start
+lt nn 1024x256x1896: plan 2 of 8
+plan nn 1024x256x1896 k26: tiles 8 x 15 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 120 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 15 MB, stores 7 MB, most items 1
+check nn 1024x256x1896 lt: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 blas: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 k26: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 dg: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+dgcsv,nn,1024,256,1896,lt,row,7.350,7.327,7.240,3,0,1965
+dgcsv,nn,1024,256,1896,blas,row,8.678,8.669,8.605,3,0,1965
+dgcsv,nn,1024,256,1896,k26,row,5.553,5.553,5.548,3,0,1965
+dgcsv,nn,1024,256,1896,dg,row,11.548,11.499,11.400,3,0,1965
+done nn 1024x256x1896 in 0.3 s, 24.5 s since the start
+lt nn 1000x512x1896: plan 1 of 8
+plan nn 1000x512x1896 k26: tiles 8 x 15 of 128 x 128, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 120 of 148 clusters, busiest 4.0 steps (mean 4.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 30 MB, stores 7 MB, most items 1
+check nn 1000x512x1896 lt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 blas: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 k26: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 dg: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+dgcsv,nn,1000,512,1896,lt,row,7.289,7.275,7.241,3,0,1965
+dgcsv,nn,1000,512,1896,blas,row,8.599,8.564,8.491,3,0,1965
+dgcsv,nn,1000,512,1896,k26,row,6.807,6.809,6.806,3,0,1965
+dgcsv,nn,1000,512,1896,dg,row,11.531,11.552,11.513,3,0,1965
+done nn 1000x512x1896 in 0.5 s, 24.9 s since the start
+lt nn 1001x1008x1000: plan 1 of 8
+plan nn 1001x1008x1000 k26: tiles 8 x 8 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 4.0 steps (mean 4.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 32 MB, stores 8 MB, most items 1
+check nn 1001x1008x1000 lt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 blas: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 k26: 0 elements off in 2 calls, max rel error 1.04e-06, first call 0.00 s
+check nn 1001x1008x1000 dg: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+dgcsv,nn,1001,1008,1000,lt,row,7.284,7.317,7.283,3,0,1965
+dgcsv,nn,1001,1008,1000,blas,row,8.760,8.704,8.463,3,0,1965
+dgcsv,nn,1001,1008,1000,k26,row,8.444,8.443,8.438,3,0,1965
+dgcsv,nn,1001,1008,1000,dg,row,11.944,11.974,11.804,3,0,1965
+done nn 1001x1008x1000 in 0.5 s, 25.4 s since the start
+lt nn 2048x512x2048: plan 3 of 8
+plan nn 2048x512x2048 k26: tiles 16 x 8 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1
+check nn 2048x512x2048 lt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 blas: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 k26: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 dg: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+dgcsv,nn,2048,512,2048,lt,row,7.185,7.242,7.166,3,0,1965
+dgcsv,nn,2048,512,2048,blas,row,8.428,8.469,8.414,3,0,1965
+dgcsv,nn,2048,512,2048,k26,row,8.261,8.265,8.260,3,0,1965
+dgcsv,nn,2048,512,2048,dg,row,11.847,11.831,11.731,3,0,1965
+done nn 2048x512x2048 in 0.5 s, 25.9 s since the start
+lt nn 1024x4096x1024: plan 1 of 8
+plan nn 1024x4096x1024 k26: tiles 8 x 8 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 128 MB, stores 8 MB, most items 1
+check nn 1024x4096x1024 lt: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 blas: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 k26: 0 elements off in 2 calls, max rel error 5.14e-06, first call 0.00 s
+check nn 1024x4096x1024 dg: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+dgcsv,nn,1024,4096,1024,lt,row,8.560,8.559,8.555,3,0,1965
+dgcsv,nn,1024,4096,1024,blas,row,9.908,9.913,9.907,3,0,1965
+dgcsv,nn,1024,4096,1024,k26,row,13.394,13.393,13.391,3,0,1965
+dgcsv,nn,1024,4096,1024,dg,row,11.847,11.839,11.758,3,0,1965
+done nn 1024x4096x1024 in 0.5 s, 26.4 s since the start
+lt nn 2048x4096x2048: plan 0 of 8
+plan nn 2048x4096x2048 k26: tiles 16 x 8 of 128 x 256, 64 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 64.0 steps (mean 64.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 384 MB, stores 16 MB, most items 1
+check nn 2048x4096x2048 lt: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 blas: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 k26: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 dg: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+dgcsv,nn,2048,4096,2048,lt,row,26.484,26.119,24.946,3,0,1717
+dgcsv,nn,2048,4096,2048,blas,row,26.499,26.325,25.303,3,0,1762
+dgcsv,nn,2048,4096,2048,k26,row,26.849,26.908,26.702,3,0,1762
+dgcsv,nn,2048,4096,2048,dg,row,26.362,26.329,25.995,3,0,1762
+done nn 2048x4096x2048 in 0.7 s, 27.1 s since the start
+lt nn 1024x8192x1024: plan 1 of 8
+plan nn 1024x8192x1024 k26: tiles 8 x 8 of 128 x 128, 128 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 32.0 steps (mean 32.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 256 MB, stores 8 MB, most items 1
+check nn 1024x8192x1024 lt: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+check nn 1024x8192x1024 blas: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+check nn 1024x8192x1024 k26: 0 elements off in 2 calls, max rel error 1.27e-05, first call 0.00 s
+check nn 1024x8192x1024 dg: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+dgcsv,nn,1024,8192,1024,lt,row,14.190,14.144,13.792,3,0,1785
+dgcsv,nn,1024,8192,1024,blas,row,16.803,17.098,16.543,3,0,1785
+dgcsv,nn,1024,8192,1024,k26,row,22.133,21.967,21.174,3,0,1785
+dgcsv,nn,1024,8192,1024,dg,row,17.558,17.734,17.094,3,0,1785
+done nn 1024x8192x1024 in 0.5 s, 27.6 s since the start
+lt nn 4096x4096x136: plan 3 of 8
+plan nn 4096x4096x136 k26: tiles 32 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 128 MB, stores 4 MB, most items 1
+check nn 4096x4096x136 lt: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+check nn 4096x4096x136 blas: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+check nn 4096x4096x136 k26: 0 elements off in 2 calls, max rel error 5.12e-06, first call 0.00 s
+check nn 4096x4096x136 dg: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+dgcsv,nn,4096,4096,136,lt,row,11.173,11.171,11.163,3,0,1965
+dgcsv,nn,4096,4096,136,blas,row,11.220,11.220,11.218,3,0,1965
+dgcsv,nn,4096,4096,136,k26,row,13.979,13.979,13.976,3,0,1965
+dgcsv,nn,4096,4096,136,dg,row,20.192,20.197,20.184,3,0,1965
+done nn 4096x4096x136 in 0.4 s, 28.0 s since the start
+lt nn 2048x1024x8192: plan 0 of 8
+plan nn 2048x1024x8192 k26: tiles 8 x 32 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4
+check nn 2048x1024x8192 lt: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+check nn 2048x1024x8192 blas: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+check nn 2048x1024x8192 k26: 0 elements off in 2 calls, max rel error 2.54e-06, first call 0.00 s
+check nn 2048x1024x8192 dg: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+dgcsv,nn,2048,1024,8192,lt,row,30.320,30.793,29.693,3,0,1687
+dgcsv,nn,2048,1024,8192,blas,row,30.588,30.686,29.711,3,0,1582
+dgcsv,nn,2048,1024,8192,k26,row,36.300,35.483,33.626,3,0,1582
+dgcsv,nn,2048,1024,8192,dg,row,32.554,32.374,31.231,3,0,1687
+done nn 2048x1024x8192 in 0.7 s, 28.7 s since the start
+lt nn 5000x3000x6000: plan 3 of 8
+plan nn 5000x3000x6000 k26: tiles 20 x 24 of 256 x 256, 47 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 306.0 steps (mean 298.5), 36 cut tiles in 72 pieces, 90% of the steps shared, copies 1085 MB, stores 123 MB, most items 7
+check nn 5000x3000x6000 lt: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 5000x3000x6000 blas: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 5000x3000x6000 k26: 0 elements off in 2 calls, max rel error 1.04e-05, first call 0.00 s
+check nn 5000x3000x6000 dg: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+dgcsv,nn,5000,3000,6000,lt,row,145.204,145.069,142.535,3,0,1507
+dgcsv,nn,5000,3000,6000,blas,row,164.903,162.530,156.820,3,0,1507
+dgcsv,nn,5000,3000,6000,k26,row,138.505,135.502,124.780,3,0,1507
+dgcsv,nn,5000,3000,6000,dg,row,168.947,163.996,152.798,3,0,1507
+done nn 5000x3000x6000 in 0.6 s, 29.4 s since the start
+lt nn 8192x1024x2048: plan 2 of 8
+plan nn 8192x1024x2048 k26: tiles 32 x 8 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4
+check nn 8192x1024x2048 lt: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+check nn 8192x1024x2048 blas: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+check nn 8192x1024x2048 k26: 0 elements off in 2 calls, max rel error 2.59e-06, first call 0.00 s
+check nn 8192x1024x2048 dg: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+dgcsv,nn,8192,1024,2048,lt,row,32.116,31.439,29.894,3,0,1612
+dgcsv,nn,8192,1024,2048,blas,row,32.342,32.073,31.522,3,0,1530
+dgcsv,nn,8192,1024,2048,k26,row,32.869,33.464,30.836,3,0,1530
+dgcsv,nn,8192,1024,2048,dg,row,30.608,29.990,27.964,3,0,1612
+done nn 8192x1024x2048 in 0.7 s, 30.1 s since the start
+lt nn 8192x2048x4096: plan 0 of 8
+plan nn 8192x2048x4096 k26: tiles 32 x 16 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 806 MB, stores 128 MB, most items 7
+check nn 8192x2048x4096 lt: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 blas: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 k26: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 dg: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+dgcsv,nn,8192,2048,4096,lt,row,95.620,95.344,93.269,3,0,1425
+dgcsv,nn,8192,2048,4096,blas,row,96.279,96.510,96.121,3,0,1425
+dgcsv,nn,8192,2048,4096,k26,row,101.280,101.935,101.041,3,0,1425
+dgcsv,nn,8192,2048,4096,dg,row,102.077,99.325,92.172,3,0,1425
+done nn 8192x2048x4096 in 0.8 s, 30.9 s since the start
+lt nn 4096x2048x8192: plan 0 of 8
+plan nn 4096x2048x8192 k26: tiles 16 x 32 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 806 MB, stores 128 MB, most items 7
+check nn 4096x2048x8192 lt: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+check nn 4096x2048x8192 blas: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+check nn 4096x2048x8192 k26: 0 elements off in 2 calls, max rel error 5.66e-06, first call 0.00 s
+check nn 4096x2048x8192 dg: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+dgcsv,nn,4096,2048,8192,lt,row,102.562,100.831,97.186,3,0,1410
+dgcsv,nn,4096,2048,8192,blas,row,97.224,94.594,88.755,3,0,1305
+dgcsv,nn,4096,2048,8192,k26,row,100.896,99.399,93.395,3,0,1305
+dgcsv,nn,4096,2048,8192,dg,row,107.928,109.162,106.300,3,0,1305
+done nn 4096x2048x8192 in 0.8 s, 31.7 s since the start
+lt nn 4000x4096x4104: plan 2 of 8
+plan nn 4000x4096x4104 k26: tiles 16 x 17 of 256 x 256, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 860 MB, stores 63 MB, most items 4
+check nn 4000x4096x4104 lt: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 blas: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 k26: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 dg: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+dgcsv,nn,4000,4096,4104,lt,row,108.402,107.092,99.090,3,0,1432
+dgcsv,nn,4000,4096,4104,blas,row,113.561,112.675,109.300,3,0,1500
+dgcsv,nn,4000,4096,4104,k26,row,113.307,114.655,111.311,3,0,1432
+dgcsv,nn,4000,4096,4104,dg,row,118.041,114.763,103.233,3,0,1432
+done nn 4000x4096x4104 in 0.8 s, 32.5 s since the start
+lt nn 16384x512x1024: plan 2 of 8
+plan nn 16384x512x1024 k26: tiles 64 x 4 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+check nn 16384x512x1024 lt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 16384x512x1024 blas: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 16384x512x1024 k26: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 16384x512x1024 dg: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+dgcsv,nn,16384,512,1024,lt,row,21.586,21.548,20.278,3,0,1740
+dgcsv,nn,16384,512,1024,blas,row,22.623,22.431,21.768,3,0,1740
+dgcsv,nn,16384,512,1024,k26,row,23.227,22.897,21.510,3,0,1740
+dgcsv,nn,16384,512,1024,dg,row,21.773,21.884,21.690,3,0,1702
+done nn 16384x512x1024 in 0.7 s, 33.2 s since the start
+lt nn 1024x512x16384: plan 0 of 8
+plan nn 1024x512x16384 k26: tiles 4 x 64 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+check nn 1024x512x16384 lt: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nn 1024x512x16384 blas: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nn 1024x512x16384 k26: 0 elements off in 2 calls, max rel error 1.25e-06, first call 0.00 s
+check nn 1024x512x16384 dg: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+dgcsv,nn,1024,512,16384,lt,row,21.390,21.543,21.295,3,0,1860
+dgcsv,nn,1024,512,16384,blas,row,22.129,21.930,21.176,3,0,1860
+dgcsv,nn,1024,512,16384,k26,row,22.636,22.643,22.128,3,0,1860
+dgcsv,nn,1024,512,16384,dg,row,21.309,21.205,20.849,3,0,1860
+done nn 1024x512x16384 in 0.6 s, 33.8 s since the start
+lt nn 8x8x8: plan 0 of 1
+plan nn 8x8x8 k26: tiles 1 x 1 of 128 x 128, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 1 of 148 clusters, busiest 0.5 steps (mean 0.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1
+check nn 8x8x8 lt: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 blas: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 k26: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 dg: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+dgcsv,nn,8,8,8,lt,row,5.712,5.704,5.649,3,0,1965
+dgcsv,nn,8,8,8,blas,row,7.059,7.002,6.842,3,0,1965
+dgcsv,nn,8,8,8,k26,row,3.509,3.469,3.367,3,0,1965
+dgcsv,nn,8,8,8,dg,row,10.597,10.584,10.549,3,0,1965
+done nn 8x8x8 in 0.3 s, 34.1 s since the start
+lt nn 128x128x128: plan 6 of 8
+plan nn 128x128x128 k26: tiles 1 x 1 of 128 x 128, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 1 of 148 clusters, busiest 1.0 steps (mean 1.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1
+check nn 128x128x128 lt: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 blas: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 k26: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 dg: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+dgcsv,nn,128,128,128,lt,row,7.071,7.057,7.010,3,0,1965
+dgcsv,nn,128,128,128,blas,row,8.422,8.394,8.332,3,0,1965
+dgcsv,nn,128,128,128,k26,row,4.243,4.241,4.236,3,0,1965
+dgcsv,nn,128,128,128,dg,row,10.501,10.498,10.449,3,0,1965
+done nn 128x128x128 in 0.4 s, 34.5 s since the start
+lt nn 256x256x256: plan 2 of 8
+plan nn 256x256x256 k26: tiles 2 x 2 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 4 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1
+check nn 256x256x256 lt: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 blas: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 k26: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 dg: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+dgcsv,nn,256,256,256,lt,row,7.215,7.217,7.170,3,0,1965
+dgcsv,nn,256,256,256,blas,row,8.608,8.556,8.386,3,0,1965
+dgcsv,nn,256,256,256,k26,row,4.806,4.806,4.805,3,0,1965
+dgcsv,nn,256,256,256,dg,row,11.046,11.056,11.034,3,0,1965
+done nn 256x256x256 in 0.4 s, 34.8 s since the start
+lt nn 512x512x512: plan 1 of 8
+plan nn 512x512x512 k26: tiles 4 x 4 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 64 of 148 clusters, busiest 1.0 steps (mean 1.0), 16 cut tiles in 64 pieces, 0% of the steps shared, copies 4 MB, stores 4 MB, most items 1
+check nn 512x512x512 lt: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 blas: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 k26: 0 elements off in 2 calls, max rel error 3.37e-07, first call 0.00 s
+check nn 512x512x512 dg: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+dgcsv,nn,512,512,512,lt,row,7.235,7.227,7.114,3,0,1965
+dgcsv,nn,512,512,512,blas,row,8.378,8.384,8.295,3,0,1965
+dgcsv,nn,512,512,512,k26,row,6.209,6.209,6.209,3,0,1965
+dgcsv,nn,512,512,512,dg,row,10.981,11.000,10.963,3,0,1965
+done nn 512x512x512 in 0.4 s, 35.2 s since the start
+lt nn 512x1024x512: plan 5 of 8
+plan nn 512x1024x512 k26: tiles 4 x 4 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 16 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1
+check nn 512x1024x512 lt: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 blas: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 k26: 0 elements off in 2 calls, max rel error 3.47e-07, first call 0.00 s
+check nn 512x1024x512 dg: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+dgcsv,nn,512,1024,512,lt,row,7.366,7.405,7.320,3,0,1965
+dgcsv,nn,512,1024,512,blas,row,8.540,8.601,8.516,3,0,1965
+dgcsv,nn,512,1024,512,k26,row,6.566,6.571,6.561,3,0,1965
+dgcsv,nn,512,1024,512,dg,row,11.609,11.634,11.597,3,0,1965
+done nn 512x1024x512 in 0.5 s, 35.7 s since the start
+lt nn 512x512x2048: plan 1 of 8
+plan nn 512x512x2048 k26: tiles 4 x 16 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 2.0 steps (mean 2.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 16 MB, stores 8 MB, most items 1
+check nn 512x512x2048 lt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 blas: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 k26: 0 elements off in 2 calls, max rel error 5.8e-07, first call 0.00 s
+check nn 512x512x2048 dg: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+dgcsv,nn,512,512,2048,lt,row,7.204,7.147,6.911,3,0,1965
+dgcsv,nn,512,512,2048,blas,row,8.512,8.446,8.247,3,0,1965
+dgcsv,nn,512,512,2048,k26,row,6.633,6.629,6.620,3,0,1965
+dgcsv,nn,512,512,2048,dg,row,11.706,11.665,11.530,3,0,1965
+done nn 512x512x2048 in 0.4 s, 36.2 s since the start
+lt nn 300x200x520: plan 1 of 8
+plan nn 300x200x520 k26: tiles 3 x 5 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 15 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1
+check nn 300x200x520 lt: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 blas: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 k26: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 dg: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+dgcsv,nn,300,200,520,lt,row,7.011,7.030,6.986,3,0,1965
+dgcsv,nn,300,200,520,blas,row,8.245,8.317,8.194,3,0,1965
+dgcsv,nn,300,200,520,k26,row,5.495,5.495,5.494,3,0,1965
+dgcsv,nn,300,200,520,dg,row,10.178,10.292,10.174,3,0,1965
+done nn 300x200x520 in 0.5 s, 36.6 s since the start
+lt nn 1024x1024x4096: plan 2 of 8
+plan nn 1024x1024x4096 k26: tiles 8 x 16 of 128 x 256, 16 k steps, deal 1 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 96 MB, stores 16 MB, most items 1
+check nn 1024x1024x4096 lt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 blas: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 k26: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 dg: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+dgcsv,nn,1024,1024,4096,lt,row,8.894,8.894,8.878,3,0,1965
+dgcsv,nn,1024,1024,4096,blas,row,9.643,9.644,9.639,3,0,1965
+dgcsv,nn,1024,1024,4096,k26,row,10.609,10.613,10.604,3,0,1965
+dgcsv,nn,1024,1024,4096,dg,row,11.850,11.887,11.788,3,0,1965
+done nn 1024x1024x4096 in 0.5 s, 37.1 s since the start
+ALL CHECKS PASSED
+device: NVIDIA B200 | torch 2.15.0+cu132 for CUDA 13.2 | deep_gemm 2.9.4 | cuBLAS 131000 | SMs for DeepGEMM 148
+timer: marker kernels ['void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, false>(int, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>)']
+timer: flush kernels ['Memset (Device)', 'void at::native::reduce_kernel<512, 1, at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4, 4> >(at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_functor<long, long, long>::operator()(at::TensorIterator&)::{lambda(long, long)#1}>, unsigned int, long, 4, 4>)', 'void at::native::vectorized_elementwise_kernel<2, at::native::converting_copy_kernel_cuda<int, long>(at::TensorIteratorBase&)::{lambda(int)#1}, std::array<char*, 2ul>, false>(int, at::native::converting_copy_kernel_cuda<int, long>(at::TensorIteratorBase&)::{lambda(int)#1}, std::array<char*, 2ul>)']
+lt nt 128x7168x2112: plan 1 of 8
+plan nt 128x7168x2112 k26: tiles 1 x 17 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 136 of 148 clusters, busiest 7.0 steps (mean 7.0), 17 cut tiles in 136 pieces, 0% of the steps shared, copies 60 MB, stores 8 MB, most items 1
+check nt 128x7168x2112 lt: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.12 s
+check nt 128x7168x2112 blas: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.00 s
+check nt 128x7168x2112 k26: 0 elements off in 2 calls, max rel error 1.82e-06, first call 0.00 s
+check nt 128x7168x2112 dg: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.00 s
+check nt 128x7168x2112 dglt: 0 elements off in 2 calls, max rel error 2.93e-05, first call 0.00 s
+dgcsv,nt,128,7168,2112,lt,dev,10.234,10.271,10.011,90,1,1965
+kernels nt 128x7168x2112 lt: 1 per call: nvjet_sm100_tss_64x32_64x16_1x4_h_bz_TNT
+dgcsv,nt,128,7168,2112,blas,dev,10.283,10.280,10.107,90,1,1965
+kernels nt 128x7168x2112 blas: 1 per call: nvjet_sm100_tss_32x64_64x16_2x2_2cta_h_bz_TNN
+dgcsv,nt,128,7168,2112,k26,dev,8.927,8.964,8.416,90,1,1965
+kernels nt 128x7168x2112 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,7168,2112,dg,dev,14.125,14.143,13.933,90,1,1965
+kernels nt 128x7168x2112 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 2112u
+dgcsv,nt,128,7168,2112,dglt,dev,10.282,10.284,10.075,90,1,1965
+kernels nt 128x7168x2112 dglt: 1 per call: nvjet_sm100_tss_32x64_64x16_2x2_2cta_h_bz_TNN
+dgcsv,nt,128,7168,2112,lt,devf,11.472,11.506,11.200,90,1,1965
+dgcsv,nt,128,7168,2112,blas,devf,11.487,11.486,11.104,90,1,1965
+dgcsv,nt,128,7168,2112,k26,devf,11.776,11.844,10.912,90,1,1965
+dgcsv,nt,128,7168,2112,dg,devf,15.680,15.714,15.392,90,1,1965
+dgcsv,nt,128,7168,2112,dglt,devf,11.423,11.438,11.136,90,1,1965
+done nt 128x7168x2112 in 0.6 s, 0.6 s since the start
+lt nt 128x7168x576: plan 6 of 8
+plan nt 128x7168x576 k26: tiles 1 x 5 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 140 of 148 clusters, busiest 2.0 steps (mean 2.0), 5 cut tiles in 140 pieces, 0% of the steps shared, copies 18 MB, stores 8 MB, most items 1
+check nt 128x7168x576 lt: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.01 s
+check nt 128x7168x576 blas: 0 elements off in 2 calls, max rel error 6.93e-06, first call 0.00 s
+check nt 128x7168x576 k26: 0 elements off in 2 calls, max rel error 6.31e-07, first call 0.00 s
+check nt 128x7168x576 dg: 0 elements off in 2 calls, max rel error 2.89e-05, first call 0.00 s
+check nt 128x7168x576 dglt: 0 elements off in 2 calls, max rel error 6.93e-06, first call 0.00 s
+dgcsv,nt,128,7168,576,lt,dev,7.391,7.394,7.136,90,2,1965
+kernels nt 128x7168x576 lt: 2 per call: nvjet_sm100_tss_64x128_64x13_2x1_2cta_v_bz_splitK_TNT | void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, 
+dgcsv,nt,128,7168,576,blas,dev,7.648,7.690,7.423,90,2,1965
+kernels nt 128x7168x576 blas: 2 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_splitK_TNT | void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, 
+dgcsv,nt,128,7168,576,k26,dev,7.263,7.242,7.039,90,1,1965
+kernels nt 128x7168x576 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,7168,576,dg,dev,13.503,13.478,13.279,90,1,1965
+kernels nt 128x7168x576 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 576u,
+dgcsv,nt,128,7168,576,dglt,dev,7.663,7.718,7.392,90,2,1965
+kernels nt 128x7168x576 dglt: 2 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_splitK_TNT | void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, 
+dgcsv,nt,128,7168,576,lt,devf,10.006,10.004,9.619,90,2,1965
+dgcsv,nt,128,7168,576,blas,devf,10.229,10.240,10.005,90,2,1965
+dgcsv,nt,128,7168,576,k26,devf,7.952,7.981,7.760,90,1,1965
+dgcsv,nt,128,7168,576,dg,devf,14.718,14.729,14.430,90,1,1965
+dgcsv,nt,128,7168,576,dglt,devf,10.261,10.260,9.940,90,2,1965
+done nt 128x7168x576 in 0.5 s, 1.1 s since the start
+lt nt 128x1536x24576: plan 2 of 8
+plan nt 128x1536x24576 k26: tiles 1 x 96 of 128 x 256, 24 k steps, deal 1 quantum 0 band 1 wave 0 gap 12: 96 of 148 clusters, busiest 24.0 steps (mean 24.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 108 MB, stores 12 MB, most items 1
+check nt 128x1536x24576 lt: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 blas: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 k26: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 dg: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+check nt 128x1536x24576 dglt: 0 elements off in 2 calls, max rel error 4.45e-06, first call 0.00 s
+dgcsv,nt,128,1536,24576,lt,dev,11.296,11.356,11.072,90,1,1965
+kernels nt 128x1536x24576 lt: 1 per call: nvjet_sm100_tss_176x128_64x5_2x1_v_bz_TNN
+dgcsv,nt,128,1536,24576,blas,dev,11.072,11.064,10.751,90,1,1965
+kernels nt 128x1536x24576 blas: 1 per call: nvjet_sm100_tss_168x128_64x5_2x1_v_bz_TNN
+dgcsv,nt,128,1536,24576,k26,dev,14.145,14.242,13.760,90,1,1965
+kernels nt 128x1536x24576 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,1536,24576,dg,dev,13.376,13.175,12.352,90,1,1965
+kernels nt 128x1536x24576 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 24576
+dgcsv,nt,128,1536,24576,dglt,dev,11.105,11.145,10.816,90,1,1965
+kernels nt 128x1536x24576 dglt: 1 per call: nvjet_sm100_tss_168x128_64x5_2x1_v_bz_TNN
+dgcsv,nt,128,1536,24576,lt,devf,16.048,16.080,15.840,90,1,1965
+dgcsv,nt,128,1536,24576,blas,devf,15.968,16.022,15.776,90,1,1965
+dgcsv,nt,128,1536,24576,k26,devf,18.624,18.651,18.336,90,1,1965
+dgcsv,nt,128,1536,24576,dg,devf,17.088,17.097,16.704,90,1,1965
+dgcsv,nt,128,1536,24576,dglt,devf,16.000,16.063,15.744,90,1,1965
+done nt 128x1536x24576 in 0.4 s, 1.5 s since the start
+lt nt 128x512x32768: plan 2 of 8
+plan nt 128x512x32768 k26: tiles 1 x 128 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1
+check nt 128x512x32768 lt: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 blas: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 k26: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 dg: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+check nt 128x512x32768 dglt: 0 elements off in 2 calls, max rel error 1.21e-06, first call 0.00 s
+dgcsv,nt,128,512,32768,lt,dev,8.033,8.093,7.841,90,1,1965
+kernels nt 128x512x32768 lt: 1 per call: nvjet_sm100_tss_256x128_64x5_4x1_2cta_v_bz_TNT
+dgcsv,nt,128,512,32768,blas,dev,8.657,8.726,8.289,90,1,1965
+kernels nt 128x512x32768 blas: 1 per call: nvjet_sm100_tss_448x64_64x3_1x2_h_bz_TNT
+dgcsv,nt,128,512,32768,k26,dev,8.352,8.341,8.224,90,1,1965
+kernels nt 128x512x32768 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,512,32768,dg,dev,7.776,7.757,7.584,90,1,1965
+kernels nt 128x512x32768 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 32768
+dgcsv,nt,128,512,32768,dglt,dev,8.688,8.707,8.416,90,1,1965
+kernels nt 128x512x32768 dglt: 1 per call: nvjet_sm100_tss_448x64_64x3_1x2_h_bz_TNT
+dgcsv,nt,128,512,32768,lt,devf,11.012,11.037,10.836,90,1,1965
+dgcsv,nt,128,512,32768,blas,devf,11.028,11.056,10.804,90,1,1965
+dgcsv,nt,128,512,32768,k26,devf,11.187,11.221,10.932,90,1,1965
+dgcsv,nt,128,512,32768,dg,devf,10.645,10.673,10.516,90,1,1965
+dgcsv,nt,128,512,32768,dglt,devf,11.028,11.042,10.836,90,1,1965
+done nt 128x512x32768 in 0.5 s, 2.0 s since the start
+lt nt 128x16384x7168: plan 0 of 8
+plan nt 128x16384x7168 k26: tiles 1 x 56 of 128 x 128, 256 k steps, deal 3 quantum 0 band 8 wave 0 gap 20: 112 of 148 clusters, busiest 64.0 steps (mean 64.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 448 MB, stores 7 MB, most items 1
+check nt 128x16384x7168 lt: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+check nt 128x16384x7168 blas: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+check nt 128x16384x7168 k26: 0 elements off in 2 calls, max rel error 3.15e-05, first call 0.00 s
+check nt 128x16384x7168 dg: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+check nt 128x16384x7168 dglt: 0 elements off in 2 calls, max rel error 7.52e-05, first call 0.00 s
+dgcsv,nt,128,16384,7168,lt,dev,45.488,45.520,44.480,90,1,1965
+kernels nt 128x16384x7168 lt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,16384,7168,blas,dev,45.408,45.409,44.512,90,1,1965
+kernels nt 128x16384x7168 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,16384,7168,k26,dev,54.591,54.635,53.857,90,1,1965
+kernels nt 128x16384x7168 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,16384,7168,dg,dev,47.552,47.568,46.785,90,1,1965
+kernels nt 128x16384x7168 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 7168u
+dgcsv,nt,128,16384,7168,dglt,dev,45.520,45.525,44.512,90,1,1965
+kernels nt 128x16384x7168 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,16384,7168,lt,devf,44.640,44.619,43.776,90,1,1965
+dgcsv,nt,128,16384,7168,blas,devf,44.576,44.687,43.649,90,1,1965
+dgcsv,nt,128,16384,7168,k26,devf,55.008,55.052,54.433,90,1,1965
+dgcsv,nt,128,16384,7168,dg,devf,47.136,47.117,46.336,90,1,1965
+dgcsv,nt,128,16384,7168,dglt,devf,44.656,44.703,43.840,90,1,1965
+done nt 128x16384x7168 in 0.5 s, 2.5 s since the start
+lt nt 128x7168x4096: plan 0 of 8
+plan nt 128x7168x4096 k26: tiles 1 x 32 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 14.0 steps (mean 14.0), 32 cut tiles in 128 pieces, 0% of the steps shared, copies 112 MB, stores 8 MB, most items 1
+check nt 128x7168x4096 lt: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+check nt 128x7168x4096 blas: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+check nt 128x7168x4096 k26: 0 elements off in 2 calls, max rel error 4.4e-06, first call 0.00 s
+check nt 128x7168x4096 dg: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+check nt 128x7168x4096 dglt: 0 elements off in 2 calls, max rel error 2.91e-05, first call 0.00 s
+dgcsv,nt,128,7168,4096,lt,dev,10.783,10.769,10.589,90,1,1965
+kernels nt 128x7168x4096 lt: 1 per call: nvjet_sm100_tss_64x64_64x16_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,7168,4096,blas,dev,10.735,10.763,10.524,90,1,1965
+kernels nt 128x7168x4096 blas: 1 per call: nvjet_sm100_tss_64x64_64x16_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,7168,4096,k26,dev,13.180,13.251,12.791,90,1,1965
+kernels nt 128x7168x4096 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,7168,4096,dg,dev,15.803,15.812,15.479,90,1,1965
+kernels nt 128x7168x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 4096u
+dgcsv,nt,128,7168,4096,dglt,dev,10.816,10.864,10.653,90,1,1965
+kernels nt 128x7168x4096 dglt: 1 per call: nvjet_sm100_tss_64x64_64x16_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,7168,4096,lt,devf,14.133,14.137,13.716,90,1,1965
+dgcsv,nt,128,7168,4096,blas,devf,14.101,14.133,13.780,90,1,1965
+dgcsv,nt,128,7168,4096,k26,devf,17.041,17.068,16.414,90,1,1965
+dgcsv,nt,128,7168,4096,dg,devf,18.405,18.416,18.053,90,1,1965
+dgcsv,nt,128,7168,4096,dglt,devf,14.069,14.126,13.812,90,1,1965
+done nt 128x7168x4096 in 0.4 s, 2.8 s since the start
+lt nt 128x2048x7168: plan 1 of 8
+plan nt 128x2048x7168 k26: tiles 1 x 56 of 128 x 128, 32 k steps, deal 3 quantum 0 band 1 wave 0 gap 16: 112 of 148 clusters, busiest 8.0 steps (mean 8.0), 56 cut tiles in 112 pieces, 0% of the steps shared, copies 56 MB, stores 7 MB, most items 1
+check nt 128x2048x7168 lt: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+check nt 128x2048x7168 blas: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+check nt 128x2048x7168 k26: 0 elements off in 2 calls, max rel error 2.26e-06, first call 0.00 s
+check nt 128x2048x7168 dg: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+check nt 128x2048x7168 dglt: 0 elements off in 2 calls, max rel error 5.53e-06, first call 0.00 s
+dgcsv,nt,128,2048,7168,lt,dev,6.994,6.950,6.658,90,1,1965
+kernels nt 128x2048x7168 lt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_TNT
+dgcsv,nt,128,2048,7168,blas,dev,6.370,6.353,6.179,90,1,1965
+kernels nt 128x2048x7168 blas: 1 per call: nvjet_sm100_tss_112x64_64x14_2x2_2cta_h_bz_TNN
+dgcsv,nt,128,2048,7168,k26,dev,9.316,9.301,9.059,90,1,1965
+kernels nt 128x2048x7168 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,2048,7168,dg,dev,7.843,7.861,7.746,90,1,1965
+kernels nt 128x2048x7168 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 7168u
+dgcsv,nt,128,2048,7168,dglt,dev,6.371,6.356,6.179,90,1,1965
+kernels nt 128x2048x7168 dglt: 1 per call: nvjet_sm100_tss_112x64_64x14_2x2_2cta_h_bz_TNN
+dgcsv,nt,128,2048,7168,lt,devf,8.993,9.033,8.800,90,1,1965
+dgcsv,nt,128,2048,7168,blas,devf,8.128,8.156,7.935,90,1,1965
+dgcsv,nt,128,2048,7168,k26,devf,11.296,11.351,11.008,90,1,1965
+dgcsv,nt,128,2048,7168,dg,devf,9.792,9.829,9.600,90,1,1965
+dgcsv,nt,128,2048,7168,dglt,devf,8.096,8.136,7.968,90,1,1965
+done nt 128x2048x7168 in 0.5 s, 3.3 s since the start
+lt nt 128x7168x256: plan 0 of 8
+plan nt 128x7168x256 k26: tiles 1 x 2 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 56 of 148 clusters, busiest 2.0 steps (mean 2.0), 2 cut tiles in 56 pieces, 0% of the steps shared, copies 7 MB, stores 4 MB, most items 1
+check nt 128x7168x256 lt: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.00 s
+check nt 128x7168x256 blas: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.00 s
+check nt 128x7168x256 k26: 0 elements off in 2 calls, max rel error 6.19e-07, first call 0.00 s
+check nt 128x7168x256 dg: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 128x7168x256 dglt: 0 elements off in 2 calls, max rel error 4.34e-06, first call 0.00 s
+dgcsv,nt,128,7168,256,lt,dev,6.463,6.496,6.272,90,2,1965
+kernels nt 128x7168x256 lt: 2 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_splitK_TNT | void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, 
+dgcsv,nt,128,7168,256,blas,dev,6.464,6.524,6.272,90,2,1965
+kernels nt 128x7168x256 blas: 2 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_splitK_TNT | void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, 
+dgcsv,nt,128,7168,256,k26,dev,6.495,6.450,6.304,90,1,1965
+kernels nt 128x7168x256 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,128,7168,256,dg,dev,12.943,12.928,12.735,90,1,1965
+kernels nt 128x7168x256 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 256u,
+dgcsv,nt,128,7168,256,dglt,dev,6.431,6.459,6.175,90,2,1965
+kernels nt 128x7168x256 dglt: 2 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_splitK_TNT | void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, 
+dgcsv,nt,128,7168,256,lt,devf,8.479,8.468,8.095,90,2,1965
+dgcsv,nt,128,7168,256,blas,devf,8.448,8.444,8.032,90,2,1965
+dgcsv,nt,128,7168,256,k26,devf,6.976,6.986,6.816,90,1,1965
+dgcsv,nt,128,7168,256,dg,devf,13.856,13.862,13.504,90,1,1965
+dgcsv,nt,128,7168,256,dglt,devf,8.481,8.476,7.999,90,2,1965
+done nt 128x7168x256 in 0.7 s, 4.0 s since the start
+lt nt 4096x7168x2112: plan 0 of 8
+plan nt 4096x7168x2112 k26: tiles 16 x 9 of 256 x 256, 112 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 205.8), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 787 MB, stores 33 MB, most items 2
+check nt 4096x7168x2112 lt: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x2112 blas: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x2112 k26: 0 elements off in 2 calls, max rel error 2.95e-05, first call 0.00 s
+check nt 4096x7168x2112 dg: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x2112 dglt: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+dgcsv,nt,4096,7168,2112,lt,dev,74.951,74.978,74.218,90,1,1882
+kernels nt 4096x7168x2112 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,7168,2112,blas,dev,75.542,77.668,74.888,90,1,1882
+kernels nt 4096x7168x2112 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,7168,2112,k26,dev,75.318,76.222,74.664,90,1,1882
+kernels nt 4096x7168x2112 k26: 1 per call: void k26::gemm<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nt,4096,7168,2112,dg,dev,76.116,78.140,75.495,90,1,1882
+kernels nt 4096x7168x2112 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 2112u
+dgcsv,nt,4096,7168,2112,dglt,dev,75.446,75.952,74.632,90,1,1882
+kernels nt 4096x7168x2112 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,7168,2112,lt,devf,76.688,76.715,76.032,90,1,1965
+dgcsv,nt,4096,7168,2112,blas,devf,77.184,77.174,76.415,90,1,1965
+dgcsv,nt,4096,7168,2112,k26,devf,77.760,77.886,76.928,90,1,1965
+dgcsv,nt,4096,7168,2112,dg,devf,77.520,77.600,76.160,90,1,1965
+dgcsv,nt,4096,7168,2112,dglt,devf,76.768,76.976,75.808,90,1,1965
+done nt 4096x7168x2112 in 0.5 s, 4.5 s since the start
+lt nt 4096x7168x576: plan 0 of 8
+plan nt 4096x7168x576 k26: tiles 32 x 3 of 128 x 256, 112 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 96 of 148 clusters, busiest 112.0 steps (mean 93.3), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 448 MB, stores 9 MB, most items 1
+check nt 4096x7168x576 lt: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 blas: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 k26: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 dg: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+check nt 4096x7168x576 dglt: 0 elements off in 2 calls, max rel error 2.92e-05, first call 0.00 s
+dgcsv,nt,4096,7168,576,lt,dev,26.611,26.254,24.817,90,1,1800
+kernels nt 4096x7168x576 lt: 1 per call: nvjet_sm100_tss_144x128_64x8_2x2_2cta_h_bz_TNN
+dgcsv,nt,4096,7168,576,blas,dev,26.742,28.124,24.524,90,1,1800
+kernels nt 4096x7168x576 blas: 1 per call: nvjet_sm100_tss_144x128_64x8_2x2_2cta_h_bz_TNN
+dgcsv,nt,4096,7168,576,k26,dev,42.802,43.391,39.753,90,1,1800
+kernels nt 4096x7168x576 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,4096,7168,576,dg,dev,28.600,28.952,27.491,90,1,1800
+kernels nt 4096x7168x576 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 576u,
+dgcsv,nt,4096,7168,576,dglt,dev,26.970,27.437,24.524,90,1,1800
+kernels nt 4096x7168x576 dglt: 1 per call: nvjet_sm100_tss_144x128_64x8_2x2_2cta_h_bz_TNN
+dgcsv,nt,4096,7168,576,lt,devf,25.280,25.313,25.089,90,1,1965
+dgcsv,nt,4096,7168,576,blas,devf,25.249,25.304,24.962,90,1,1965
+dgcsv,nt,4096,7168,576,k26,devf,43.636,43.678,43.379,90,1,1965
+dgcsv,nt,4096,7168,576,dg,devf,27.834,27.844,27.579,90,1,1965
+dgcsv,nt,4096,7168,576,dglt,devf,25.312,25.337,25.057,90,1,1965
+done nt 4096x7168x576 in 0.4 s, 4.9 s since the start
+lt nt 4096x1536x24576: plan 0 of 8
+plan nt 4096x1536x24576 k26: tiles 16 x 96 of 256 x 256, 24 k steps, deal 4 quantum 0 band 1 wave 0 gap 12: 74 of 74 clusters, busiest 504.0 steps (mean 498.2), 0 cut tiles in 0 pieces, 94% of the steps shared, copies 1761 MB, stores 384 MB, most items 21
+check nt 4096x1536x24576 lt: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+check nt 4096x1536x24576 blas: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+check nt 4096x1536x24576 k26: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+check nt 4096x1536x24576 dg: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+check nt 4096x1536x24576 dglt: 0 elements off in 2 calls, max rel error 4.65e-06, first call 0.00 s
+dgcsv,nt,4096,1536,24576,lt,dev,187.121,193.244,178.337,90,1,1965
+kernels nt 4096x1536x24576 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,1536,24576,blas,dev,195.473,193.358,185.984,90,1,1965
+kernels nt 4096x1536x24576 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,1536,24576,k26,dev,210.385,212.105,208.065,90,1,1965
+kernels nt 4096x1536x24576 k26: 1 per call: void k26::gemm<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nt,4096,1536,24576,dg,dev,217.488,218.405,205.313,90,1,1965
+kernels nt 4096x1536x24576 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 24576
+dgcsv,nt,4096,1536,24576,dglt,dev,195.841,193.080,186.081,90,1,1965
+kernels nt 4096x1536x24576 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,1536,24576,lt,devf,175.232,179.492,173.344,90,1,1785
+dgcsv,nt,4096,1536,24576,blas,devf,175.136,183.096,171.297,90,1,1785
+dgcsv,nt,4096,1536,24576,k26,devf,188.480,194.810,183.873,90,1,1785
+dgcsv,nt,4096,1536,24576,dg,devf,206.704,200.577,185.792,90,1,1785
+dgcsv,nt,4096,1536,24576,dglt,devf,175.280,183.481,172.992,90,1,1785
+done nt 4096x1536x24576 in 0.9 s, 5.8 s since the start
+lt nt 4096x512x32768: plan 0 of 8
+plan nt 4096x512x32768 k26: tiles 16 x 128 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 95% of the steps shared, copies 780 MB, stores 512 MB, most items 28
+check nt 4096x512x32768 lt: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+check nt 4096x512x32768 blas: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+check nt 4096x512x32768 k26: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nt 4096x512x32768 dg: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+check nt 4096x512x32768 dglt: 0 elements off in 2 calls, max rel error 1.3e-06, first call 0.01 s
+dgcsv,nt,4096,512,32768,lt,dev,129.136,130.484,127.840,90,1,1845
+kernels nt 4096x512x32768 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,512,32768,blas,dev,132.319,135.016,127.808,90,1,1845
+kernels nt 4096x512x32768 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,512,32768,k26,dev,134.751,134.822,129.568,90,1,1845
+kernels nt 4096x512x32768 k26: 1 per call: void k26::gemm<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nt,4096,512,32768,dg,dev,124.192,124.310,122.304,90,1,1845
+kernels nt 4096x512x32768 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 32768
+dgcsv,nt,4096,512,32768,dglt,dev,129.727,130.615,128.480,90,1,1845
+kernels nt 4096x512x32768 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_TNT
+dgcsv,nt,4096,512,32768,lt,devf,129.792,132.127,126.496,90,1,1965
+dgcsv,nt,4096,512,32768,blas,devf,130.288,129.988,126.560,90,1,1965
+dgcsv,nt,4096,512,32768,k26,devf,130.705,130.014,125.216,90,1,1965
+dgcsv,nt,4096,512,32768,dg,devf,123.040,123.171,121.120,90,1,1965
+dgcsv,nt,4096,512,32768,dglt,devf,128.145,128.077,126.688,90,1,1965
+done nt 4096x512x32768 in 1.0 s, 6.8 s since the start
+lt nt 4096x16384x7168: plan 6 of 8
+plan nt 4096x16384x7168 k26: tiles 16 x 28 of 256 x 256, 256 k steps, deal 2 quantum 0 band 8 wave 2 gap 20: 74 of 74 clusters, busiest 1664.0 steps (mean 1549.8), 4 cut tiles in 8 pieces, 92% of the steps shared, copies 5523 MB, stores 113 MB, most items 7
+check nt 4096x16384x7168 lt: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+check nt 4096x16384x7168 blas: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+check nt 4096x16384x7168 k26: 0 elements off in 2 calls, max rel error 7.62e-05, first call 0.00 s
+check nt 4096x16384x7168 dg: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+check nt 4096x16384x7168 dglt: 0 elements off in 2 calls, max rel error 7.66e-05, first call 0.00 s
+dgcsv,nt,4096,16384,7168,lt,dev,594.289,603.327,556.546,90,1,1447
+kernels nt 4096x16384x7168 lt: 1 per call: nvjet_sm100_tss_176x128_64x8_1x2_2cta_h_bz_TNN
+dgcsv,nt,4096,16384,7168,blas,dev,799.858,890.238,748.194,90,1,1447
+kernels nt 4096x16384x7168 blas: 1 per call: nvjet_sm100_tss_320x192_64x4_2x2f_2cta_h_bz_TNT
+dgcsv,nt,4096,16384,7168,k26,dev,726.642,691.909,604.737,90,1,1447
+kernels nt 4096x16384x7168 k26: 1 per call: void k26::gemm<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nt,4096,16384,7168,dg,dev,621.010,644.944,593.250,90,1,1447
+kernels nt 4096x16384x7168 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 7168u
+dgcsv,nt,4096,16384,7168,dglt,dev,799.267,769.867,667.618,90,1,1447
+kernels nt 4096x16384x7168 dglt: 1 per call: nvjet_sm100_tss_320x192_64x4_2x2f_2cta_h_bz_TNT
+dgcsv,nt,4096,16384,7168,lt,devf,563.632,564.155,540.385,90,1,1965
+dgcsv,nt,4096,16384,7168,blas,devf,707.969,741.793,620.897,90,1,1965
+dgcsv,nt,4096,16384,7168,k26,devf,599.313,593.453,576.033,90,1,1965
+dgcsv,nt,4096,16384,7168,dg,devf,565.872,555.971,531.745,90,1,1965
+dgcsv,nt,4096,16384,7168,dglt,devf,708.625,708.071,669.857,90,1,1965
+done nt 4096x16384x7168 in 1.3 s, 8.1 s since the start
+lt nt 4096x7168x4096: plan 0 of 8
+plan nt 4096x7168x4096 k26: tiles 16 x 16 of 256 x 256, 112 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 392.0 steps (mean 387.5), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1414 MB, stores 72 MB, most items 4
+check nt 4096x7168x4096 lt: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x4096 blas: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x4096 k26: 0 elements off in 2 calls, max rel error 2.94e-05, first call 0.00 s
+check nt 4096x7168x4096 dg: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x4096 dglt: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+dgcsv,nt,4096,7168,4096,lt,dev,218.994,201.955,155.360,90,1,1590
+kernels nt 4096x7168x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_TNT
+dgcsv,nt,4096,7168,4096,blas,dev,162.761,181.969,156.132,90,1,1590
+kernels nt 4096x7168x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_TNT
+dgcsv,nt,4096,7168,4096,k26,dev,143.561,153.820,138.955,90,1,1590
+kernels nt 4096x7168x4096 k26: 1 per call: void k26::gemm<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nt,4096,7168,4096,dg,dev,153.354,167.833,152.214,90,1,1590
+kernels nt 4096x7168x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 4096u
+dgcsv,nt,4096,7168,4096,dglt,dev,163.836,189.401,159.630,90,1,1590
+kernels nt 4096x7168x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_TNT
+dgcsv,nt,4096,7168,4096,lt,devf,155.463,154.003,148.509,90,1,1785
+dgcsv,nt,4096,7168,4096,blas,devf,155.463,154.119,148.477,90,1,1785
+dgcsv,nt,4096,7168,4096,k26,devf,139.100,138.202,130.424,90,1,1785
+dgcsv,nt,4096,7168,4096,dg,devf,149.530,146.246,137.919,90,1,1785
+dgcsv,nt,4096,7168,4096,dglt,devf,156.339,154.838,148.445,90,1,1785
+done nt 4096x7168x4096 in 0.7 s, 8.8 s since the start
+lt nt 4096x2048x7168: plan 0 of 8
+plan nt 4096x2048x7168 k26: tiles 16 x 28 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 193.7), 0 cut tiles in 0 pieces, 83% of the steps shared, copies 710 MB, stores 112 MB, most items 7
+check nt 4096x2048x7168 lt: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+check nt 4096x2048x7168 blas: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+check nt 4096x2048x7168 k26: 0 elements off in 2 calls, max rel error 5.72e-06, first call 0.00 s
+check nt 4096x2048x7168 dg: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+check nt 4096x2048x7168 dglt: 0 elements off in 2 calls, max rel error 5.62e-06, first call 0.00 s
+dgcsv,nt,4096,2048,7168,lt,dev,83.024,81.016,75.521,90,1,1965
+kernels nt 4096x2048x7168 lt: 1 per call: nvjet_sm100_tss_176x128_64x8_1x2_2cta_h_bz_TNN
+dgcsv,nt,4096,2048,7168,blas,dev,84.064,83.429,77.952,90,1,1965
+kernels nt 4096x2048x7168 blas: 1 per call: nvjet_sm100_tss_176x128_64x8_1x2_2cta_h_bz_TNN
+dgcsv,nt,4096,2048,7168,k26,dev,99.233,99.251,97.632,90,1,1965
+kernels nt 4096x2048x7168 k26: 1 per call: void k26::gemm<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nt,4096,2048,7168,dg,dev,86.417,86.408,84.960,90,1,1965
+kernels nt 4096x2048x7168 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 7168u
+dgcsv,nt,4096,2048,7168,dglt,dev,84.321,85.529,83.488,90,1,1965
+kernels nt 4096x2048x7168 dglt: 1 per call: nvjet_sm100_tss_176x128_64x8_1x2_2cta_h_bz_TNN
+dgcsv,nt,4096,2048,7168,lt,devf,69.698,69.719,69.250,90,1,1965
+dgcsv,nt,4096,2048,7168,blas,devf,69.698,69.761,69.314,90,1,1965
+dgcsv,nt,4096,2048,7168,k26,devf,80.994,80.985,80.003,90,1,1965
+dgcsv,nt,4096,2048,7168,dg,devf,70.530,70.550,70.082,90,1,1965
+dgcsv,nt,4096,2048,7168,dglt,devf,69.635,69.784,69.250,90,1,1965
+done nt 4096x2048x7168 in 0.8 s, 9.5 s since the start
+lt nt 4096x7168x256: plan 1 of 8
+plan nt 4096x7168x256 k26: tiles 32 x 2 of 128 x 128, 112 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 28.0 steps (mean 28.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 224 MB, stores 8 MB, most items 1
+check nt 4096x7168x256 lt: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x256 blas: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x256 k26: 0 elements off in 2 calls, max rel error 1.14e-05, first call 0.00 s
+check nt 4096x7168x256 dg: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+check nt 4096x7168x256 dglt: 0 elements off in 2 calls, max rel error 2.96e-05, first call 0.00 s
+dgcsv,nt,4096,7168,256,lt,dev,13.760,13.771,13.505,90,1,1965
+kernels nt 4096x7168x256 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_TNT
+dgcsv,nt,4096,7168,256,blas,dev,15.855,15.851,15.520,90,1,1965
+kernels nt 4096x7168x256 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_TNT
+dgcsv,nt,4096,7168,256,k26,dev,19.904,19.861,19.137,90,1,1965
+kernels nt 4096x7168x256 k26: 1 per call: void k26::gemm1<1>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nt,4096,7168,256,dg,dev,17.760,17.806,17.472,90,1,1965
+kernels nt 4096x7168x256 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)0, 0u, 256u,
+dgcsv,nt,4096,7168,256,dglt,dev,15.936,15.948,15.680,90,1,1965
+kernels nt 4096x7168x256 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_TNT
+dgcsv,nt,4096,7168,256,lt,devf,16.415,16.453,16.096,90,1,1965
+dgcsv,nt,4096,7168,256,blas,devf,18.560,18.623,18.272,90,1,1965
+dgcsv,nt,4096,7168,256,k26,devf,22.977,23.002,22.464,90,1,1965
+dgcsv,nt,4096,7168,256,dg,devf,20.000,20.072,19.616,90,1,1965
+dgcsv,nt,4096,7168,256,dglt,devf,18.576,18.624,18.368,90,1,1965
+done nt 4096x7168x256 in 0.5 s, 10.0 s since the start
+lt nn 1024x1024x1024: plan 2 of 8
+plan nn 1024x1024x1024 k26: tiles 8 x 8 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 4.0 steps (mean 4.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 32 MB, stores 8 MB, most items 1
+check nn 1024x1024x1024 lt: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 blas: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 k26: 0 elements off in 2 calls, max rel error 1.1e-06, first call 0.00 s
+check nn 1024x1024x1024 dg: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+check nn 1024x1024x1024 dglt: 0 elements off in 2 calls, max rel error 2.51e-06, first call 0.00 s
+dgcsv,nn,1024,1024,1024,lt,dev,5.296,5.319,5.120,90,1,1965
+kernels nn 1024x1024x1024 lt: 1 per call: nvjet_sm100_tss_128x80_64x10_4x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,1024,blas,dev,5.120,5.133,4.672,90,1,1965
+kernels nn 1024x1024x1024 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,1024,k26,dev,7.424,7.433,7.008,90,1,1965
+kernels nn 1024x1024x1024 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1024,1024,1024,dg,dev,5.743,5.725,5.568,90,1,1965
+kernels nn 1024x1024x1024 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1024u
+dgcsv,nn,1024,1024,1024,dglt,dev,5.008,5.126,4.864,90,1,1965
+kernels nn 1024x1024x1024 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,1024,lt,devf,5.720,5.721,5.560,90,1,1965
+dgcsv,nn,1024,1024,1024,blas,devf,5.608,5.552,5.145,90,1,1965
+dgcsv,nn,1024,1024,1024,k26,devf,7.861,7.882,7.413,90,1,1965
+dgcsv,nn,1024,1024,1024,dg,devf,6.199,6.217,6.039,90,1,1965
+dgcsv,nn,1024,1024,1024,dglt,devf,5.624,5.576,5.208,90,1,1965
+done nn 1024x1024x1024 in 0.4 s, 10.4 s since the start
+lt nn 1536x1536x1536: plan 3 of 8
+plan nn 1536x1536x1536 k26: tiles 12 x 12 of 128 x 128, 24 k steps, deal 1 quantum 0 band 1 wave 0 gap 12: 144 of 148 clusters, busiest 12.0 steps (mean 12.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 108 MB, stores 9 MB, most items 1
+check nn 1536x1536x1536 lt: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 blas: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 k26: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 dg: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+check nn 1536x1536x1536 dglt: 0 elements off in 2 calls, max rel error 4.44e-06, first call 0.00 s
+dgcsv,nn,1536,1536,1536,lt,dev,7.775,7.792,7.584,90,1,1965
+kernels nn 1536x1536x1536 lt: 1 per call: nvjet_sm100_tss_64x256_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,1536,1536,1536,blas,dev,7.936,7.955,7.616,90,1,1965
+kernels nn 1536x1536x1536 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,1536,1536,1536,k26,dev,11.040,11.054,10.783,90,1,1965
+kernels nn 1536x1536x1536 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1536,1536,1536,dg,dev,8.704,8.719,8.576,90,1,1965
+kernels nn 1536x1536x1536 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1536u
+dgcsv,nn,1536,1536,1536,dglt,dev,7.840,7.876,7.712,90,1,1965
+kernels nn 1536x1536x1536 dglt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,1536,1536,1536,lt,devf,8.513,8.528,8.160,90,1,1965
+dgcsv,nn,1536,1536,1536,blas,devf,8.608,8.601,8.255,90,1,1965
+dgcsv,nn,1536,1536,1536,k26,devf,12.000,12.025,11.712,90,1,1965
+dgcsv,nn,1536,1536,1536,dg,devf,9.312,9.302,9.056,90,1,1965
+dgcsv,nn,1536,1536,1536,dglt,devf,8.672,8.717,8.224,90,1,1965
+done nn 1536x1536x1536 in 0.3 s, 10.6 s since the start
+lt nn 2048x2048x2048: plan 6 of 8
+plan nn 2048x2048x2048 k26: tiles 16 x 8 of 128 x 256, 32 k steps, deal 1 quantum 0 band 1 wave 0 gap 16: 128 of 148 clusters, busiest 32.0 steps (mean 32.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 192 MB, stores 16 MB, most items 1
+check nn 2048x2048x2048 lt: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 blas: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 k26: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 dg: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+check nn 2048x2048x2048 dglt: 0 elements off in 2 calls, max rel error 5.5e-06, first call 0.00 s
+dgcsv,nn,2048,2048,2048,lt,dev,16.221,16.358,16.062,90,1,1965
+kernels nn 2048x2048x2048 lt: 1 per call: nvjet_sm100_tss_128x160_64x8_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,2048,2048,blas,dev,15.124,15.132,14.980,90,1,1965
+kernels nn 2048x2048x2048 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,2048,2048,k26,dev,15.648,15.642,15.425,90,1,1965
+kernels nn 2048x2048x2048 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,2048,2048,2048,dg,dev,15.235,15.260,15.077,90,1,1965
+kernels nn 2048x2048x2048 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2048u
+dgcsv,nn,2048,2048,2048,dglt,dev,15.139,15.110,14.917,90,1,1965
+kernels nn 2048x2048x2048 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,2048,2048,lt,devf,17.412,17.445,17.092,90,1,1965
+dgcsv,nn,2048,2048,2048,blas,devf,16.227,16.248,16.100,90,1,1965
+dgcsv,nn,2048,2048,2048,k26,devf,17.220,17.227,16.932,90,1,1965
+dgcsv,nn,2048,2048,2048,dg,devf,16.164,16.171,15.972,90,1,1965
+dgcsv,nn,2048,2048,2048,dglt,devf,16.227,16.231,16.004,90,1,1965
+done nn 2048x2048x2048 in 0.5 s, 11.2 s since the start
+lt nn 2560x2560x2560: plan 7 of 8
+plan nn 2560x2560x2560 k26: tiles 10 x 10 of 256 x 256, 40 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 80.0 steps (mean 54.1), 0 cut tiles in 0 pieces, 26% of the steps shared, copies 234 MB, stores 25 MB, most items 2
+check nn 2560x2560x2560 lt: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 blas: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 k26: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 dg: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+check nn 2560x2560x2560 dglt: 0 elements off in 2 calls, max rel error 8.52e-06, first call 0.00 s
+dgcsv,nn,2560,2560,2560,lt,dev,27.504,27.799,27.072,90,1,1755
+kernels nn 2560x2560x2560 lt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,2560,2560,2560,blas,dev,26.112,26.123,25.695,90,1,1755
+kernels nn 2560x2560x2560 blas: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,2560,2560,2560,k26,dev,33.760,33.774,33.471,90,1,1755
+kernels nn 2560x2560x2560 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,2560,2560,2560,dg,dev,27.488,27.518,26.975,90,1,1755
+kernels nn 2560x2560x2560 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2560u
+dgcsv,nn,2560,2560,2560,dglt,dev,26.143,26.142,25.919,90,1,1755
+kernels nn 2560x2560x2560 dglt: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,2560,2560,2560,lt,devf,26.160,26.361,25.760,90,1,1965
+dgcsv,nn,2560,2560,2560,blas,devf,24.672,24.686,24.384,90,1,1965
+dgcsv,nn,2560,2560,2560,k26,devf,31.856,32.070,31.488,90,1,1965
+dgcsv,nn,2560,2560,2560,dg,devf,25.761,25.944,25.376,90,1,1965
+dgcsv,nn,2560,2560,2560,dglt,devf,24.672,24.691,24.352,90,1,1965
+done nn 2560x2560x2560 in 0.5 s, 11.7 s since the start
+lt nn 3072x3072x3072: plan 0 of 8
+plan nn 3072x3072x3072 k26: tiles 12 x 12 of 256 x 256, 48 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 96.0 steps (mean 93.4), 0 cut tiles in 0 pieces, 57% of the steps shared, copies 371 MB, stores 36 MB, most items 2
+check nn 3072x3072x3072 lt: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 blas: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 k26: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 dg: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+check nn 3072x3072x3072 dglt: 0 elements off in 2 calls, max rel error 1.06e-05, first call 0.00 s
+dgcsv,nn,3072,3072,3072,lt,dev,44.112,44.154,43.264,90,1,1687
+kernels nn 3072x3072x3072 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,3072,3072,3072,blas,dev,44.144,44.148,43.199,90,1,1687
+kernels nn 3072x3072x3072 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,3072,3072,3072,k26,dev,45.152,45.283,44.447,90,1,1687
+kernels nn 3072x3072x3072 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,3072,3072,3072,dg,dev,45.823,45.843,45.407,90,1,1687
+kernels nn 3072x3072x3072 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 3072u
+dgcsv,nn,3072,3072,3072,dglt,dev,44.592,45.576,43.807,90,1,1687
+kernels nn 3072x3072x3072 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,3072,3072,3072,lt,devf,36.864,36.871,36.480,90,1,1965
+dgcsv,nn,3072,3072,3072,blas,devf,36.864,36.873,36.576,90,1,1965
+dgcsv,nn,3072,3072,3072,k26,devf,38.529,38.553,38.145,90,1,1965
+dgcsv,nn,3072,3072,3072,dg,devf,38.016,38.843,37.696,90,1,1965
+dgcsv,nn,3072,3072,3072,dglt,devf,37.056,39.169,36.449,90,1,1965
+done nn 3072x3072x3072 in 0.6 s, 12.2 s since the start
+lt nn 4096x4096x4096: plan 3 of 8
+plan nn 4096x4096x4096 k26: tiles 16 x 16 of 256 x 256, 64 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 808 MB, stores 72 MB, most items 4
+check nn 4096x4096x4096 lt: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+check nn 4096x4096x4096 blas: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+check nn 4096x4096x4096 k26: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 4096x4096x4096 dg: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+check nn 4096x4096x4096 dglt: 0 elements off in 2 calls, max rel error 1.35e-05, first call 0.00 s
+dgcsv,nn,4096,4096,4096,lt,dev,97.408,93.689,86.752,90,1,1365
+kernels nn 4096x4096x4096 lt: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,4096,4096,blas,dev,104.576,101.529,92.352,90,1,1365
+kernels nn 4096x4096x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,4096,4096,k26,dev,93.040,91.164,83.168,90,1,1365
+kernels nn 4096x4096x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,4096,4096,dg,dev,99.984,97.126,88.960,90,1,1365
+kernels nn 4096x4096x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,4096,4096,dglt,dev,105.104,103.367,92.064,90,1,1365
+kernels nn 4096x4096x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,4096,4096,lt,devf,82.724,82.951,81.794,90,1,1965
+dgcsv,nn,4096,4096,4096,blas,devf,87.790,87.925,86.347,90,1,1965
+dgcsv,nn,4096,4096,4096,k26,devf,80.672,80.472,78.075,90,1,1965
+dgcsv,nn,4096,4096,4096,dg,devf,83.718,83.903,82.660,90,1,1965
+dgcsv,nn,4096,4096,4096,dglt,devf,87.245,89.015,85.546,90,1,1965
+done nn 4096x4096x4096 in 0.5 s, 12.8 s since the start
+lt nn 5120x5120x5120: plan 0 of 8
+plan nn 5120x5120x5120 k26: tiles 20 x 20 of 256 x 256, 80 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 440.0 steps (mean 432.4), 30 cut tiles in 60 pieces, 87% of the steps shared, copies 1564 MB, stores 108 MB, most items 6
+check nn 5120x5120x5120 lt: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+check nn 5120x5120x5120 blas: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+check nn 5120x5120x5120 k26: 0 elements off in 2 calls, max rel error 2.08e-05, first call 0.00 s
+check nn 5120x5120x5120 dg: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+check nn 5120x5120x5120 dglt: 0 elements off in 2 calls, max rel error 2.1e-05, first call 0.00 s
+dgcsv,nn,5120,5120,5120,lt,dev,186.688,193.414,185.471,90,1,1560
+kernels nn 5120x5120x5120 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,5120,5120,5120,blas,dev,186.080,179.178,159.135,90,1,1560
+kernels nn 5120x5120x5120 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,5120,5120,5120,k26,dev,178.016,178.196,177.088,90,1,1560
+kernels nn 5120x5120x5120 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,5120,5120,5120,dg,dev,179.760,183.855,178.976,90,1,1560
+kernels nn 5120x5120x5120 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 5120u
+dgcsv,nn,5120,5120,5120,dglt,dev,186.992,187.753,159.937,90,1,1560
+kernels nn 5120x5120x5120 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,5120,5120,5120,lt,devf,176.416,186.183,155.360,90,1,1965
+dgcsv,nn,5120,5120,5120,blas,devf,176.433,174.187,168.608,90,1,1965
+dgcsv,nn,5120,5120,5120,k26,devf,161.760,160.243,148.129,90,1,1965
+dgcsv,nn,5120,5120,5120,dg,devf,162.176,158.960,149.921,90,1,1965
+dgcsv,nn,5120,5120,5120,dglt,devf,174.897,168.368,154.625,90,1,1965
+done nn 5120x5120x5120 in 0.9 s, 13.7 s since the start
+lt nn 6144x6144x6144: plan 0 of 8
+plan nn 6144x6144x6144 k26: tiles 24 x 24 of 256 x 256, 96 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 768.0 steps (mean 747.2), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 2654 MB, stores 144 MB, most items 8
+check nn 6144x6144x6144 lt: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 blas: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 k26: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 dg: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+check nn 6144x6144x6144 dglt: 0 elements off in 2 calls, max rel error 2.59e-05, first call 0.00 s
+dgcsv,nn,6144,6144,6144,lt,dev,283.968,286.474,270.336,90,1,1425
+kernels nn 6144x6144x6144 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,6144,6144,6144,blas,dev,284.176,282.010,270.752,90,1,1425
+kernels nn 6144x6144x6144 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,6144,6144,6144,k26,dev,313.232,307.571,286.688,90,1,1425
+kernels nn 6144x6144x6144 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,6144,6144,6144,dg,dev,319.776,308.984,278.273,90,1,1425
+kernels nn 6144x6144x6144 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 6144u
+dgcsv,nn,6144,6144,6144,dglt,dev,295.729,291.239,271.072,90,1,1425
+kernels nn 6144x6144x6144 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,6144,6144,6144,lt,devf,282.864,281.732,273.408,90,1,1965
+dgcsv,nn,6144,6144,6144,blas,devf,278.688,276.432,258.880,90,1,1965
+dgcsv,nn,6144,6144,6144,k26,devf,286.001,301.999,262.176,90,1,1965
+dgcsv,nn,6144,6144,6144,dg,devf,289.185,282.195,266.401,90,1,1965
+dgcsv,nn,6144,6144,6144,dglt,devf,283.153,276.013,258.688,90,1,1965
+done nn 6144x6144x6144 in 1.0 s, 14.7 s since the start
+lt nn 7168x7168x7168: plan 0 of 8
+plan nn 7168x7168x7168 k26: tiles 28 x 28 of 256 x 256, 112 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1232.0 steps (mean 1186.6), 0 cut tiles in 0 pieces, 93% of the steps shared, copies 4216 MB, stores 196 MB, most items 11
+check nn 7168x7168x7168 lt: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 blas: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 k26: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 dg: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+check nn 7168x7168x7168 dglt: 0 elements off in 2 calls, max rel error 2.98e-05, first call 0.00 s
+dgcsv,nn,7168,7168,7168,lt,dev,502.624,494.654,460.960,90,1,1380
+kernels nn 7168x7168x7168 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,7168,7168,7168,blas,dev,502.256,489.711,460.895,90,1,1380
+kernels nn 7168x7168x7168 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,7168,7168,7168,k26,dev,467.103,483.182,464.288,90,1,1380
+kernels nn 7168x7168x7168 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,7168,7168,7168,dg,dev,476.112,488.617,473.920,90,1,1380
+kernels nn 7168x7168x7168 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 7168u
+dgcsv,nn,7168,7168,7168,dglt,dev,502.816,489.684,461.952,90,1,1380
+kernels nn 7168x7168x7168 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,7168,7168,7168,lt,devf,462.001,464.985,455.329,90,1,1965
+dgcsv,nn,7168,7168,7168,blas,devf,452.321,453.179,448.162,90,1,1965
+dgcsv,nn,7168,7168,7168,k26,devf,468.929,472.769,451.777,90,1,1965
+dgcsv,nn,7168,7168,7168,dg,devf,467.809,475.946,462.785,90,1,1965
+dgcsv,nn,7168,7168,7168,dglt,devf,462.337,463.192,425.057,90,1,1965
+done nn 7168x7168x7168 in 1.3 s, 16.0 s since the start
+lt nn 8192x8192x8192: plan 0 of 8
+plan nn 8192x8192x8192 k26: tiles 32 x 32 of 256 x 256, 128 k steps, deal 4 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 1792.0 steps (mean 1771.2), 0 cut tiles in 0 pieces, 97% of the steps shared, copies 6209 MB, stores 256 MB, most items 14
+check nn 8192x8192x8192 lt: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+check nn 8192x8192x8192 blas: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+check nn 8192x8192x8192 k26: 0 elements off in 2 calls, max rel error 3.29e-05, first call 0.00 s
+check nn 8192x8192x8192 dg: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+check nn 8192x8192x8192 dglt: 0 elements off in 2 calls, max rel error 3.28e-05, first call 0.00 s
+dgcsv,nn,8192,8192,8192,lt,dev,756.833,740.359,707.691,90,1,1372
+kernels nn 8192x8192x8192 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,8192,8192,8192,blas,dev,729.615,732.645,707.946,90,1,1372
+kernels nn 8192x8192x8192 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,8192,8192,8192,k26,dev,732.365,739.977,719.716,90,1,1372
+kernels nn 8192x8192x8192 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,8192,8192,8192,dg,dev,744.599,735.339,626.421,90,1,1372
+kernels nn 8192x8192x8192 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 8192u
+dgcsv,nn,8192,8192,8192,dglt,dev,730.319,704.135,610.334,90,1,1372
+kernels nn 8192x8192x8192 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,8192,8192,8192,lt,devf,699.597,698.891,691.437,90,1,1545
+dgcsv,nn,8192,8192,8192,blas,devf,692.829,679.930,641.671,90,1,1545
+dgcsv,nn,8192,8192,8192,k26,devf,702.286,703.891,694.412,90,1,1545
+dgcsv,nn,8192,8192,8192,dg,devf,701.549,691.200,612.675,90,1,1545
+dgcsv,nn,8192,8192,8192,dglt,devf,699.389,715.334,690.636,90,1,1545
+done nn 8192x8192x8192 in 1.4 s, 17.4 s since the start
+lt nn 4096x64x4096: plan 2 of 8
+plan nn 4096x64x4096 k26: tiles 16 x 16 of 256 x 256, 1 k steps, deal 4 quantum 0 band 1 wave 0 gap 1: 74 of 74 clusters, busiest 4.0 steps (mean 3.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 16 MB, stores 64 MB, most items 4
+check nn 4096x64x4096 lt: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 blas: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 k26: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 dg: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+check nn 4096x64x4096 dglt: 0 elements off in 2 calls, max rel error 2.59e-07, first call 0.00 s
+dgcsv,nn,4096,64,4096,lt,dev,13.920,13.930,13.760,90,1,1965
+kernels nn 4096x64x4096 lt: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,64,4096,blas,dev,14.047,14.009,13.760,90,1,1965
+kernels nn 4096x64x4096 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,64,4096,k26,dev,15.040,15.075,14.496,90,1,1965
+kernels nn 4096x64x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,64,4096,dg,dev,13.920,13.946,13.728,90,1,1965
+kernels nn 4096x64x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,64,4096,dglt,dev,13.936,13.967,13.728,90,1,1965
+kernels nn 4096x64x4096 dglt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,64,4096,lt,devf,14.112,14.116,13.953,90,1,1965
+dgcsv,nn,4096,64,4096,blas,devf,14.112,14.120,13.984,90,1,1965
+dgcsv,nn,4096,64,4096,k26,devf,15.712,15.690,15.169,90,1,1965
+dgcsv,nn,4096,64,4096,dg,devf,14.128,14.132,13.920,90,1,1965
+dgcsv,nn,4096,64,4096,dglt,devf,14.112,14.105,13.952,90,1,1965
+done nn 4096x64x4096 in 0.6 s, 18.0 s since the start
+lt nn 4096x128x4096: plan 1 of 8
+plan nn 4096x128x4096 k26: tiles 16 x 16 of 256 x 256, 2 k steps, deal 4 quantum 0 band 1 wave 0 gap 1: 74 of 74 clusters, busiest 8.0 steps (mean 6.9), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 26 MB, stores 64 MB, most items 4
+check nn 4096x128x4096 lt: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+check nn 4096x128x4096 blas: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+check nn 4096x128x4096 k26: 0 elements off in 2 calls, max rel error 3.97e-07, first call 0.00 s
+check nn 4096x128x4096 dg: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+check nn 4096x128x4096 dglt: 0 elements off in 2 calls, max rel error 3.95e-07, first call 0.00 s
+dgcsv,nn,4096,128,4096,lt,dev,14.591,14.573,14.368,90,1,1965
+kernels nn 4096x128x4096 lt: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,128,4096,blas,dev,14.785,14.803,14.528,90,1,1965
+kernels nn 4096x128x4096 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,128,4096,k26,dev,16.240,16.273,15.872,90,1,1965
+kernels nn 4096x128x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,128,4096,dg,dev,14.528,14.526,14.367,90,1,1965
+kernels nn 4096x128x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,128,4096,dglt,dev,14.783,14.778,14.496,90,1,1965
+kernels nn 4096x128x4096 dglt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,128,4096,lt,devf,14.829,14.839,14.668,90,1,1965
+dgcsv,nn,4096,128,4096,blas,devf,14.926,14.950,14.765,90,1,1965
+dgcsv,nn,4096,128,4096,k26,devf,17.011,17.004,16.595,90,1,1965
+dgcsv,nn,4096,128,4096,dg,devf,14.797,14.814,14.604,90,1,1965
+dgcsv,nn,4096,128,4096,dglt,devf,14.957,14.945,14.765,90,1,1965
+done nn 4096x128x4096 in 0.6 s, 18.7 s since the start
+lt nn 4096x256x4096: plan 1 of 8
+plan nn 4096x256x4096 k26: tiles 16 x 16 of 256 x 256, 4 k steps, deal 4 quantum 0 band 1 wave 0 gap 2: 74 of 74 clusters, busiest 16.0 steps (mean 13.8), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 53 MB, stores 64 MB, most items 4
+check nn 4096x256x4096 lt: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+check nn 4096x256x4096 blas: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+check nn 4096x256x4096 k26: 0 elements off in 2 calls, max rel error 6.66e-07, first call 0.00 s
+check nn 4096x256x4096 dg: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+check nn 4096x256x4096 dglt: 0 elements off in 2 calls, max rel error 6.73e-07, first call 0.00 s
+dgcsv,nn,4096,256,4096,lt,dev,16.357,16.366,16.228,90,1,1965
+kernels nn 4096x256x4096 lt: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,256,4096,blas,dev,16.773,16.785,16.420,90,1,1965
+kernels nn 4096x256x4096 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,256,4096,k26,dev,18.309,18.369,17.989,90,1,1965
+kernels nn 4096x256x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,256,4096,dg,dev,16.612,16.602,16.325,90,1,1965
+kernels nn 4096x256x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,256,4096,dglt,dev,16.805,16.799,16.421,90,1,1965
+kernels nn 4096x256x4096 dglt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,256,4096,lt,devf,16.791,16.796,16.663,90,1,1965
+dgcsv,nn,4096,256,4096,blas,devf,17.176,17.183,16.919,90,1,1965
+dgcsv,nn,4096,256,4096,k26,devf,19.290,19.305,18.842,90,1,1965
+dgcsv,nn,4096,256,4096,dg,devf,17.143,17.115,16.823,90,1,1965
+dgcsv,nn,4096,256,4096,dglt,devf,17.176,17.189,16.984,90,1,1965
+done nn 4096x256x4096 in 0.5 s, 19.2 s since the start
+lt nn 4096x512x4096: plan 0 of 8
+plan nn 4096x512x4096 k26: tiles 16 x 16 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+check nn 4096x512x4096 lt: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+check nn 4096x512x4096 blas: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+check nn 4096x512x4096 k26: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 4096x512x4096 dg: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+check nn 4096x512x4096 dglt: 0 elements off in 2 calls, max rel error 1.26e-06, first call 0.00 s
+dgcsv,nn,4096,512,4096,lt,dev,20.544,20.493,20.064,90,1,1965
+kernels nn 4096x512x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,512,4096,blas,dev,20.432,20.465,20.160,90,1,1965
+kernels nn 4096x512x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,512,4096,k26,dev,21.792,21.821,21.408,90,1,1965
+kernels nn 4096x512x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,512,4096,dg,dev,20.560,20.647,20.192,90,1,1965
+kernels nn 4096x512x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,512,4096,dglt,dev,20.433,20.468,20.095,90,1,1965
+kernels nn 4096x512x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,512,4096,lt,devf,20.990,20.994,20.750,90,1,1965
+dgcsv,nn,4096,512,4096,blas,devf,20.974,20.986,20.622,90,1,1965
+dgcsv,nn,4096,512,4096,k26,devf,22.973,22.960,22.445,90,1,1965
+dgcsv,nn,4096,512,4096,dg,devf,20.686,20.708,20.367,90,1,1965
+dgcsv,nn,4096,512,4096,dglt,devf,20.974,21.000,20.846,90,1,1965
+done nn 4096x512x4096 in 0.8 s, 20.0 s since the start
+lt nn 4096x768x4096: plan 0 of 8
+plan nn 4096x768x4096 k26: tiles 16 x 16 of 256 x 256, 12 k steps, deal 4 quantum 0 band 1 wave 0 gap 6: 74 of 74 clusters, busiest 48.0 steps (mean 41.5), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 158 MB, stores 64 MB, most items 4
+check nn 4096x768x4096 lt: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+check nn 4096x768x4096 blas: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+check nn 4096x768x4096 k26: 0 elements off in 2 calls, max rel error 2.1e-06, first call 0.00 s
+check nn 4096x768x4096 dg: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+check nn 4096x768x4096 dglt: 0 elements off in 2 calls, max rel error 2.08e-06, first call 0.00 s
+dgcsv,nn,4096,768,4096,lt,dev,24.463,24.460,24.021,90,1,1965
+kernels nn 4096x768x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,768,4096,blas,dev,24.369,24.382,23.959,90,1,1965
+kernels nn 4096x768x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,768,4096,k26,dev,25.474,25.544,24.842,90,1,1965
+kernels nn 4096x768x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,768,4096,dg,dev,24.432,24.434,24.116,90,1,1965
+kernels nn 4096x768x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,768,4096,dglt,dev,24.574,24.636,23.926,90,1,1965
+kernels nn 4096x768x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,768,4096,lt,devf,24.769,24.777,24.544,90,1,1965
+dgcsv,nn,4096,768,4096,blas,devf,24.800,24.795,24.544,90,1,1965
+dgcsv,nn,4096,768,4096,k26,devf,26.689,26.738,26.177,90,1,1965
+dgcsv,nn,4096,768,4096,dg,devf,24.352,24.348,24.032,90,1,1965
+dgcsv,nn,4096,768,4096,dglt,devf,24.737,24.760,24.417,90,1,1965
+done nn 4096x768x4096 in 0.7 s, 20.7 s since the start
+lt nn 4096x1024x4096: plan 0 of 8
+plan nn 4096x1024x4096 k26: tiles 16 x 16 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 211 MB, stores 64 MB, most items 4
+check nn 4096x1024x4096 lt: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 blas: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 k26: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 dg: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+check nn 4096x1024x4096 dglt: 0 elements off in 2 calls, max rel error 2.53e-06, first call 0.00 s
+dgcsv,nn,4096,1024,4096,lt,dev,28.527,28.650,27.935,90,1,1687
+kernels nn 4096x1024x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,1024,4096,blas,dev,28.463,28.444,27.648,90,1,1687
+kernels nn 4096x1024x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,1024,4096,k26,dev,30.064,29.995,28.767,90,1,1687
+kernels nn 4096x1024x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,1024,4096,dg,dev,28.911,28.902,28.064,90,1,1687
+kernels nn 4096x1024x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,1024,4096,dglt,dev,28.447,28.447,27.935,90,1,1687
+kernels nn 4096x1024x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,1024,4096,lt,devf,28.448,28.482,28.161,90,1,1965
+dgcsv,nn,4096,1024,4096,blas,devf,28.384,28.382,28.192,90,1,1965
+dgcsv,nn,4096,1024,4096,k26,devf,30.592,30.555,29.665,90,1,1965
+dgcsv,nn,4096,1024,4096,dg,devf,28.224,28.212,27.936,90,1,1965
+dgcsv,nn,4096,1024,4096,dglt,devf,28.352,28.378,28.192,90,1,1965
+done nn 4096x1024x4096 in 0.7 s, 21.5 s since the start
+lt nn 4096x1536x4096: plan 0 of 8
+plan nn 4096x1536x4096 k26: tiles 16 x 16 of 256 x 256, 24 k steps, deal 4 quantum 0 band 1 wave 0 gap 12: 74 of 74 clusters, busiest 96.0 steps (mean 83.0), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 316 MB, stores 64 MB, most items 4
+check nn 4096x1536x4096 lt: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+check nn 4096x1536x4096 blas: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+check nn 4096x1536x4096 k26: 0 elements off in 2 calls, max rel error 4.52e-06, first call 0.00 s
+check nn 4096x1536x4096 dg: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+check nn 4096x1536x4096 dglt: 0 elements off in 2 calls, max rel error 4.53e-06, first call 0.00 s
+dgcsv,nn,4096,1536,4096,lt,dev,39.696,39.453,38.208,90,1,1867
+kernels nn 4096x1536x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,1536,4096,blas,dev,38.913,39.210,38.433,90,1,1867
+kernels nn 4096x1536x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,1536,4096,k26,dev,41.777,41.420,39.393,90,1,1867
+kernels nn 4096x1536x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,1536,4096,dg,dev,38.832,39.572,37.345,90,1,1867
+kernels nn 4096x1536x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,1536,4096,dglt,dev,38.992,39.140,38.273,90,1,1867
+kernels nn 4096x1536x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,1536,4096,lt,devf,36.672,36.690,36.320,90,1,1965
+dgcsv,nn,4096,1536,4096,blas,devf,36.672,36.695,36.416,90,1,1965
+dgcsv,nn,4096,1536,4096,k26,devf,38.720,38.723,38.240,90,1,1965
+dgcsv,nn,4096,1536,4096,dg,devf,35.520,35.517,35.200,90,1,1965
+dgcsv,nn,4096,1536,4096,dglt,devf,36.704,36.698,36.448,90,1,1965
+done nn 4096x1536x4096 in 0.6 s, 22.1 s since the start
+lt nn 4096x2048x4096: plan 0 of 8
+plan nn 4096x2048x4096 k26: tiles 16 x 16 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 128.0 steps (mean 110.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 422 MB, stores 64 MB, most items 4
+check nn 4096x2048x4096 lt: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 blas: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 k26: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 dg: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 4096x2048x4096 dglt: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+dgcsv,nn,4096,2048,4096,lt,dev,56.672,57.609,55.905,90,1,1965
+kernels nn 4096x2048x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,2048,4096,blas,dev,61.168,60.416,57.025,90,1,1965
+kernels nn 4096x2048x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,2048,4096,k26,dev,62.576,61.386,57.248,90,1,1965
+kernels nn 4096x2048x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,2048,4096,dg,dev,59.584,58.294,55.040,90,1,1965
+kernels nn 4096x2048x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,2048,4096,dglt,dev,57.952,59.289,56.160,90,1,1965
+kernels nn 4096x2048x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,2048,4096,lt,devf,46.768,46.770,46.272,90,1,1965
+dgcsv,nn,4096,2048,4096,blas,devf,46.784,46.796,46.176,90,1,1965
+dgcsv,nn,4096,2048,4096,k26,devf,47.711,47.729,47.424,90,1,1965
+dgcsv,nn,4096,2048,4096,dg,devf,44.959,44.995,44.799,90,1,1965
+dgcsv,nn,4096,2048,4096,dglt,devf,46.752,46.761,46.208,90,1,1965
+done nn 4096x2048x4096 in 0.9 s, 23.0 s since the start
+lt nn 4096x2560x4096: plan 0 of 8
+plan nn 4096x2560x4096 k26: tiles 16 x 16 of 256 x 256, 40 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 160.0 steps (mean 138.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 527 MB, stores 64 MB, most items 4
+check nn 4096x2560x4096 lt: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+check nn 4096x2560x4096 blas: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+check nn 4096x2560x4096 k26: 0 elements off in 2 calls, max rel error 8.65e-06, first call 0.00 s
+check nn 4096x2560x4096 dg: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+check nn 4096x2560x4096 dglt: 0 elements off in 2 calls, max rel error 8.61e-06, first call 0.00 s
+dgcsv,nn,4096,2560,4096,lt,dev,64.464,63.531,57.376,90,1,1965
+kernels nn 4096x2560x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,2560,4096,blas,dev,61.968,62.112,57.601,90,1,1965
+kernels nn 4096x2560x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,2560,4096,k26,dev,66.512,64.841,58.464,90,1,1965
+kernels nn 4096x2560x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,2560,4096,dg,dev,59.920,59.675,55.872,90,1,1965
+kernels nn 4096x2560x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,2560,4096,dglt,dev,62.048,61.692,57.440,90,1,1965
+kernels nn 4096x2560x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,2560,4096,lt,devf,56.816,56.834,56.512,90,1,1965
+dgcsv,nn,4096,2560,4096,blas,devf,56.800,56.839,56.448,90,1,1965
+dgcsv,nn,4096,2560,4096,k26,devf,57.696,57.752,57.345,90,1,1965
+dgcsv,nn,4096,2560,4096,dg,devf,54.528,54.538,54.304,90,1,1965
+dgcsv,nn,4096,2560,4096,dglt,devf,56.864,56.860,56.608,90,1,1965
+done nn 4096x2560x4096 in 0.8 s, 23.8 s since the start
+lt nn 4096x3072x4096: plan 0 of 8
+plan nn 4096x3072x4096 k26: tiles 16 x 16 of 256 x 256, 48 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 168.0 steps (mean 166.1), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 606 MB, stores 72 MB, most items 4
+check nn 4096x3072x4096 lt: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+check nn 4096x3072x4096 blas: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+check nn 4096x3072x4096 k26: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 4096x3072x4096 dg: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+check nn 4096x3072x4096 dglt: 0 elements off in 2 calls, max rel error 1.07e-05, first call 0.00 s
+dgcsv,nn,4096,3072,4096,lt,dev,78.805,75.648,67.748,90,1,1965
+kernels nn 4096x3072x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,3072,4096,blas,dev,79.621,78.522,75.524,90,1,1965
+kernels nn 4096x3072x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,3072,4096,k26,dev,69.492,68.146,60.964,90,1,1965
+kernels nn 4096x3072x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,3072,4096,dg,dev,76.565,75.533,72.357,90,1,1965
+kernels nn 4096x3072x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,3072,4096,dglt,dev,76.133,75.829,67.044,90,1,1965
+kernels nn 4096x3072x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,3072,4096,lt,devf,66.976,67.028,66.464,90,1,1965
+dgcsv,nn,4096,3072,4096,blas,devf,66.960,66.991,66.337,90,1,1965
+dgcsv,nn,4096,3072,4096,k26,devf,61.249,61.284,60.736,90,1,1965
+dgcsv,nn,4096,3072,4096,dg,devf,64.016,64.111,63.680,90,1,1965
+dgcsv,nn,4096,3072,4096,dglt,devf,66.848,66.944,66.112,90,1,1965
+done nn 4096x3072x4096 in 0.9 s, 24.7 s since the start
+lt nn 4096x6144x4096: plan 0 of 8
+plan nn 4096x6144x4096 k26: tiles 16 x 16 of 256 x 256, 96 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 336.0 steps (mean 332.1), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1212 MB, stores 72 MB, most items 4
+check nn 4096x6144x4096 lt: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+check nn 4096x6144x4096 blas: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+check nn 4096x6144x4096 k26: 0 elements off in 2 calls, max rel error 2.58e-05, first call 0.00 s
+check nn 4096x6144x4096 dg: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+check nn 4096x6144x4096 dglt: 0 elements off in 2 calls, max rel error 2.63e-05, first call 0.00 s
+dgcsv,nn,4096,6144,4096,lt,dev,187.376,169.125,132.065,90,1,1687
+kernels nn 4096x6144x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,6144,4096,blas,dev,163.440,162.470,133.312,90,1,1687
+kernels nn 4096x6144x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,6144,4096,k26,dev,132.912,137.183,123.424,90,1,1687
+kernels nn 4096x6144x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,6144,4096,dg,dev,154.673,155.893,130.400,90,1,1687
+kernels nn 4096x6144x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,6144,4096,dglt,dev,164.816,163.635,132.832,90,1,1687
+kernels nn 4096x6144x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,6144,4096,lt,devf,128.928,129.921,126.207,90,1,1965
+dgcsv,nn,4096,6144,4096,blas,devf,132.064,130.701,126.080,90,1,1965
+dgcsv,nn,4096,6144,4096,k26,devf,120.560,118.449,113.088,90,1,1965
+dgcsv,nn,4096,6144,4096,dg,devf,125.232,124.530,119.584,90,1,1965
+dgcsv,nn,4096,6144,4096,dglt,devf,132.559,133.078,126.592,90,1,1965
+done nn 4096x6144x4096 in 0.9 s, 25.5 s since the start
+lt nn 4096x8192x4096: plan 3 of 8
+plan nn 4096x8192x4096 k26: tiles 16 x 16 of 256 x 256, 128 k steps, deal 5 quantum 0 band 8 wave 0 gap 20: 74 of 74 clusters, busiest 448.0 steps (mean 442.8), 34 cut tiles in 68 pieces, 84% of the steps shared, copies 1616 MB, stores 72 MB, most items 4
+check nn 4096x8192x4096 lt: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+check nn 4096x8192x4096 blas: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+check nn 4096x8192x4096 k26: 0 elements off in 2 calls, max rel error 3.3e-05, first call 0.00 s
+check nn 4096x8192x4096 dg: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+check nn 4096x8192x4096 dglt: 0 elements off in 2 calls, max rel error 3.27e-05, first call 0.00 s
+dgcsv,nn,4096,8192,4096,lt,dev,164.177,179.966,162.977,90,1,1365
+kernels nn 4096x8192x4096 lt: 1 per call: nvjet_sm100_tss_128x192_64x7_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,8192,4096,blas,dev,212.161,200.010,171.201,90,1,1365
+kernels nn 4096x8192x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,8192,4096,k26,dev,184.321,175.364,153.345,90,1,1365
+kernels nn 4096x8192x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,8192,4096,dg,dev,165.600,180.991,163.265,90,1,1365
+kernels nn 4096x8192x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,4096,8192,4096,dglt,dev,211.857,199.722,171.745,90,1,1365
+kernels nn 4096x8192x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,4096,8192,4096,lt,devf,170.096,168.593,156.385,90,1,1770
+dgcsv,nn,4096,8192,4096,blas,devf,180.000,181.684,172.961,90,1,1770
+dgcsv,nn,4096,8192,4096,k26,devf,159.136,157.376,152.256,90,1,1770
+dgcsv,nn,4096,8192,4096,dg,devf,176.080,171.507,158.048,90,1,1770
+dgcsv,nn,4096,8192,4096,dglt,devf,177.632,176.792,170.912,90,1,1770
+done nn 4096x8192x4096 in 0.8 s, 26.3 s since the start
+lt nn 256x4096x256: plan 0 of 8
+plan nn 256x4096x256 k26: tiles 2 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 4 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1
+check nn 256x4096x256 lt: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+check nn 256x4096x256 blas: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+check nn 256x4096x256 k26: 0 elements off in 2 calls, max rel error 4.99e-07, first call 0.00 s
+check nn 256x4096x256 dg: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+check nn 256x4096x256 dglt: 0 elements off in 2 calls, max rel error 1.3e-05, first call 0.00 s
+dgcsv,nn,256,4096,256,lt,dev,6.400,6.352,6.112,90,1,1965
+kernels nn 256x4096x256 lt: 1 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_NNT
+dgcsv,nn,256,4096,256,blas,dev,6.209,6.375,6.112,90,1,1965
+kernels nn 256x4096x256 blas: 1 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_NNT
+dgcsv,nn,256,4096,256,k26,dev,6.592,6.593,6.271,90,1,1965
+kernels nn 256x4096x256 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,256,4096,256,dg,dev,9.024,8.948,8.768,90,1,1965
+kernels nn 256x4096x256 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 256u,
+dgcsv,nn,256,4096,256,dglt,dev,6.225,6.378,6.144,90,1,1965
+kernels nn 256x4096x256 dglt: 1 per call: nvjet_sm100_tss_64x32_64x16_2x4_2cta_h_bz_NNT
+dgcsv,nn,256,4096,256,lt,devf,6.912,6.952,6.688,90,1,1965
+dgcsv,nn,256,4096,256,blas,devf,6.896,6.941,6.688,90,1,1965
+dgcsv,nn,256,4096,256,k26,devf,7.440,7.455,6.976,90,1,1965
+dgcsv,nn,256,4096,256,dg,devf,9.727,9.738,9.376,90,1,1965
+dgcsv,nn,256,4096,256,dglt,devf,6.880,6.903,6.687,90,1,1965
+done nn 256x4096x256 in 0.4 s, 26.8 s since the start
+lt nn 512x8192x512: plan 1 of 8
+plan nn 512x8192x512 k26: tiles 4 x 4 of 128 x 128, 128 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 144 of 148 clusters, busiest 7.5 steps (mean 7.1), 16 cut tiles in 144 pieces, 0% of the steps shared, copies 64 MB, stores 9 MB, most items 1
+check nn 512x8192x512 lt: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+check nn 512x8192x512 blas: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+check nn 512x8192x512 k26: 0 elements off in 2 calls, max rel error 1.81e-06, first call 0.00 s
+check nn 512x8192x512 dg: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+check nn 512x8192x512 dglt: 0 elements off in 2 calls, max rel error 3.2e-05, first call 0.00 s
+dgcsv,nn,512,8192,512,lt,dev,11.019,11.027,10.826,90,1,1965
+kernels nn 512x8192x512 lt: 1 per call: nvjet_sm100_tss_32x64_64x16_2x2_2cta_h_bz_NNN
+dgcsv,nn,512,8192,512,blas,dev,10.955,10.958,10.762,90,1,1965
+kernels nn 512x8192x512 blas: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,8192,512,k26,dev,9.956,9.981,9.537,90,1,1965
+kernels nn 512x8192x512 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,512,8192,512,dg,dev,15.111,15.117,14.918,90,1,1965
+kernels nn 512x8192x512 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 512u,
+dgcsv,nn,512,8192,512,dglt,dev,10.956,10.964,10.762,90,1,1965
+kernels nn 512x8192x512 dglt: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,8192,512,lt,devf,11.600,11.636,11.440,90,1,1965
+dgcsv,nn,512,8192,512,blas,devf,11.601,11.612,11.377,90,1,1965
+dgcsv,nn,512,8192,512,k26,devf,10.610,10.681,9.970,90,1,1965
+dgcsv,nn,512,8192,512,dg,devf,15.755,15.760,15.531,90,1,1965
+dgcsv,nn,512,8192,512,dglt,devf,11.585,11.622,11.409,90,1,1965
+done nn 512x8192x512 in 0.5 s, 27.3 s since the start
+lt nn 1024x256x1896: plan 2 of 8
+plan nn 1024x256x1896 k26: tiles 8 x 15 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 120 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 15 MB, stores 7 MB, most items 1
+check nn 1024x256x1896 lt: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 blas: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 k26: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 dg: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+check nn 1024x256x1896 dglt: 0 elements off in 2 calls, max rel error 6.95e-07, first call 0.00 s
+dgcsv,nn,1024,256,1896,lt,dev,5.264,5.266,5.088,90,1,1965
+kernels nn 1024x256x1896 lt: 1 per call: nvjet_sm100_tss_256x64_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,256,1896,blas,dev,4.736,4.728,4.576,90,1,1965
+kernels nn 1024x256x1896 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,256,1896,k26,dev,5.600,5.608,5.504,90,1,1965
+kernels nn 1024x256x1896 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1024,256,1896,dg,dev,5.185,5.208,5.120,90,1,1965
+kernels nn 1024x256x1896 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1896u
+dgcsv,nn,1024,256,1896,dglt,dev,4.705,4.707,4.321,90,1,1965
+kernels nn 1024x256x1896 dglt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,256,1896,lt,devf,5.568,5.583,5.440,90,1,1965
+dgcsv,nn,1024,256,1896,blas,devf,5.024,5.031,4.865,90,1,1965
+dgcsv,nn,1024,256,1896,k26,devf,6.112,6.124,5.920,90,1,1965
+dgcsv,nn,1024,256,1896,dg,devf,5.696,5.721,5.568,90,1,1965
+dgcsv,nn,1024,256,1896,dglt,devf,5.023,5.034,4.928,90,1,1965
+done nn 1024x256x1896 in 0.3 s, 27.6 s since the start
+lt nn 1000x512x1896: plan 4 of 8
+plan nn 1000x512x1896 k26: tiles 8 x 15 of 128 x 128, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 120 of 148 clusters, busiest 4.0 steps (mean 4.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 30 MB, stores 7 MB, most items 1
+check nn 1000x512x1896 lt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 blas: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 k26: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 dg: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 1000x512x1896 dglt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+dgcsv,nn,1000,512,1896,lt,dev,5.984,5.997,5.760,90,1,1965
+kernels nn 1000x512x1896 lt: 1 per call: nvjet_sm100_tss_128x64_64x9_1x4_h_bz_NNT
+dgcsv,nn,1000,512,1896,blas,dev,5.712,5.663,5.345,90,1,1965
+kernels nn 1000x512x1896 blas: 1 per call: nvjet_sm100_tss_128x128_64x9_2x2_2cta_h_bz_NNT
+dgcsv,nn,1000,512,1896,k26,dev,6.816,6.827,6.688,90,1,1965
+kernels nn 1000x512x1896 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1000,512,1896,dg,dev,6.144,6.092,5.889,90,1,1965
+kernels nn 1000x512x1896 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1896u
+dgcsv,nn,1000,512,1896,dglt,dev,5.616,5.681,5.344,90,1,1965
+kernels nn 1000x512x1896 dglt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x2_2cta_h_bz_NNT
+dgcsv,nn,1000,512,1896,lt,devf,6.209,6.242,6.080,90,1,1965
+dgcsv,nn,1000,512,1896,blas,devf,6.207,6.142,5.695,90,1,1965
+dgcsv,nn,1000,512,1896,k26,devf,7.328,7.323,7.071,90,1,1965
+dgcsv,nn,1000,512,1896,dg,devf,6.336,6.369,6.176,90,1,1965
+dgcsv,nn,1000,512,1896,dglt,devf,6.224,6.179,5.697,90,1,1965
+done nn 1000x512x1896 in 0.6 s, 28.2 s since the start
+lt nn 1001x1008x1000: plan 6 of 8
+plan nn 1001x1008x1000 k26: tiles 8 x 8 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 4.0 steps (mean 4.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 32 MB, stores 8 MB, most items 1
+check nn 1001x1008x1000 lt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 blas: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 k26: 0 elements off in 2 calls, max rel error 1.04e-06, first call 0.00 s
+check nn 1001x1008x1000 dg: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1001x1008x1000 dglt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+dgcsv,nn,1001,1008,1000,lt,dev,7.702,7.763,7.419,90,1,1965
+kernels nn 1001x1008x1000 lt: 1 per call: nvjet_sm100_tss_32x256_64x6_4x1_v_bz_NNN
+dgcsv,nn,1001,1008,1000,blas,dev,5.955,6.068,5.755,90,1,1965
+kernels nn 1001x1008x1000 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1001,1008,1000,k26,dev,8.633,8.673,8.383,90,1,1965
+kernels nn 1001x1008x1000 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1001,1008,1000,dg,dev,8.600,8.596,8.417,90,1,1965
+kernels nn 1001x1008x1000 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1000u
+dgcsv,nn,1001,1008,1000,dglt,dev,5.922,6.015,5.788,90,1,1965
+kernels nn 1001x1008x1000 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1001,1008,1000,lt,devf,7.824,7.778,7.328,90,1,1965
+dgcsv,nn,1001,1008,1000,blas,devf,6.111,6.112,5.920,90,1,1965
+dgcsv,nn,1001,1008,1000,k26,devf,8.704,8.715,8.384,90,1,1965
+dgcsv,nn,1001,1008,1000,dg,devf,8.352,8.346,8.193,90,1,1965
+dgcsv,nn,1001,1008,1000,dglt,devf,6.080,6.109,5.856,90,1,1965
+done nn 1001x1008x1000 in 0.5 s, 28.7 s since the start
+lt nn 2048x512x2048: plan 1 of 8
+plan nn 2048x512x2048 k26: tiles 16 x 8 of 128 x 256, 8 k steps, deal 1 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 8.0 steps (mean 8.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 48 MB, stores 16 MB, most items 1
+check nn 2048x512x2048 lt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 blas: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 k26: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 dg: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 2048x512x2048 dglt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+dgcsv,nn,2048,512,2048,lt,dev,7.922,8.021,7.683,90,1,1965
+kernels nn 2048x512x2048 lt: 1 per call: nvjet_sm100_tss_256x128_64x5_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,512,2048,blas,dev,7.714,7.735,7.554,90,1,1965
+kernels nn 2048x512x2048 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,512,2048,k26,dev,8.291,8.304,8.162,90,1,1965
+kernels nn 2048x512x2048 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,2048,512,2048,dg,dev,8.274,8.279,7.939,90,1,1965
+kernels nn 2048x512x2048 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2048u
+dgcsv,nn,2048,512,2048,dglt,dev,7.826,7.757,7.554,90,1,1965
+kernels nn 2048x512x2048 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,512,2048,lt,devf,8.575,8.564,8.384,90,1,1965
+dgcsv,nn,2048,512,2048,blas,devf,8.448,8.460,8.160,90,1,1965
+dgcsv,nn,2048,512,2048,k26,devf,8.992,9.007,8.799,90,1,1965
+dgcsv,nn,2048,512,2048,dg,devf,8.848,8.815,8.512,90,1,1965
+dgcsv,nn,2048,512,2048,dglt,devf,8.449,8.445,8.160,90,1,1965
+done nn 2048x512x2048 in 0.7 s, 29.4 s since the start
+lt nn 1024x4096x1024: plan 1 of 8
+plan nn 1024x4096x1024 k26: tiles 8 x 8 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 128 MB, stores 8 MB, most items 1
+check nn 1024x4096x1024 lt: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 blas: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 k26: 0 elements off in 2 calls, max rel error 5.14e-06, first call 0.00 s
+check nn 1024x4096x1024 dg: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+check nn 1024x4096x1024 dglt: 0 elements off in 2 calls, max rel error 1.31e-05, first call 0.00 s
+dgcsv,nn,1024,4096,1024,lt,dev,9.024,9.052,8.769,90,1,1965
+kernels nn 1024x4096x1024 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,4096,1024,blas,dev,10.240,10.240,10.016,90,1,1965
+kernels nn 1024x4096x1024 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,4096,1024,k26,dev,13.760,13.781,13.344,90,1,1965
+kernels nn 1024x4096x1024 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1024,4096,1024,dg,dev,10.800,10.799,10.592,90,1,1965
+kernels nn 1024x4096x1024 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1024u
+dgcsv,nn,1024,4096,1024,dglt,dev,10.272,10.273,10.080,90,1,1965
+kernels nn 1024x4096x1024 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,4096,1024,lt,devf,9.568,9.618,9.408,90,1,1965
+dgcsv,nn,1024,4096,1024,blas,devf,11.072,11.077,10.847,90,1,1965
+dgcsv,nn,1024,4096,1024,k26,devf,14.720,14.777,14.368,90,1,1965
+dgcsv,nn,1024,4096,1024,dg,devf,11.648,11.683,11.455,90,1,1965
+dgcsv,nn,1024,4096,1024,dglt,devf,11.072,11.082,10.816,90,1,1965
+done nn 1024x4096x1024 in 0.4 s, 29.8 s since the start
+lt nn 2048x4096x2048: plan 0 of 8
+plan nn 2048x4096x2048 k26: tiles 16 x 8 of 128 x 256, 64 k steps, deal 1 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 64.0 steps (mean 64.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 384 MB, stores 16 MB, most items 1
+check nn 2048x4096x2048 lt: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 blas: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 k26: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 dg: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+check nn 2048x4096x2048 dglt: 0 elements off in 2 calls, max rel error 1.33e-05, first call 0.00 s
+dgcsv,nn,2048,4096,2048,lt,dev,26.432,26.456,26.144,90,1,1845
+kernels nn 2048x4096x2048 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,4096,2048,blas,dev,26.528,26.527,26.176,90,1,1845
+kernels nn 2048x4096x2048 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,4096,2048,k26,dev,26.880,26.877,26.591,90,1,1845
+kernels nn 2048x4096x2048 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,2048,4096,2048,dg,dev,26.176,26.156,25.824,90,1,1845
+kernels nn 2048x4096x2048 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2048u
+dgcsv,nn,2048,4096,2048,dglt,dev,26.687,26.828,26.112,90,1,1845
+kernels nn 2048x4096x2048 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,2048,4096,2048,lt,devf,26.432,26.444,26.271,90,1,1965
+dgcsv,nn,2048,4096,2048,blas,devf,26.432,26.445,26.271,90,1,1965
+dgcsv,nn,2048,4096,2048,k26,devf,28.112,28.140,27.712,90,1,1965
+dgcsv,nn,2048,4096,2048,dg,devf,25.697,25.721,25.504,90,1,1965
+dgcsv,nn,2048,4096,2048,dglt,devf,26.432,26.449,26.112,90,1,1965
+done nn 2048x4096x2048 in 0.7 s, 30.5 s since the start
+lt nn 1024x8192x1024: plan 1 of 8
+plan nn 1024x8192x1024 k26: tiles 8 x 8 of 128 x 128, 128 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 32.0 steps (mean 32.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 256 MB, stores 8 MB, most items 1
+check nn 1024x8192x1024 lt: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+check nn 1024x8192x1024 blas: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+check nn 1024x8192x1024 k26: 0 elements off in 2 calls, max rel error 1.27e-05, first call 0.00 s
+check nn 1024x8192x1024 dg: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+check nn 1024x8192x1024 dglt: 0 elements off in 2 calls, max rel error 3.26e-05, first call 0.00 s
+dgcsv,nn,1024,8192,1024,lt,dev,14.640,14.657,14.304,90,1,1897
+kernels nn 1024x8192x1024 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,8192,1024,blas,dev,16.960,16.950,16.673,90,1,1897
+kernels nn 1024x8192x1024 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,8192,1024,k26,dev,22.017,21.995,21.216,90,1,1897
+kernels nn 1024x8192x1024 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1024,8192,1024,dg,dev,17.504,17.579,17.185,90,1,1897
+kernels nn 1024x8192x1024 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1024u
+dgcsv,nn,1024,8192,1024,dglt,dev,16.768,16.769,16.385,90,1,1897
+kernels nn 1024x8192x1024 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,8192,1024,lt,devf,15.335,15.383,15.143,90,1,1965
+dgcsv,nn,1024,8192,1024,blas,devf,18.402,18.438,18.147,90,1,1965
+dgcsv,nn,1024,8192,1024,k26,devf,24.137,24.156,23.705,90,1,1965
+dgcsv,nn,1024,8192,1024,dg,devf,18.801,18.822,18.562,90,1,1965
+dgcsv,nn,1024,8192,1024,dglt,devf,18.449,18.485,18.178,90,1,1965
+done nn 1024x8192x1024 in 0.6 s, 31.1 s since the start
+lt nn 4096x4096x136: plan 3 of 8
+plan nn 4096x4096x136 k26: tiles 32 x 2 of 128 x 128, 64 k steps, deal 3 quantum 0 band 1 wave 0 gap 20: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 128 MB, stores 4 MB, most items 1
+check nn 4096x4096x136 lt: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+check nn 4096x4096x136 blas: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+check nn 4096x4096x136 k26: 0 elements off in 2 calls, max rel error 5.12e-06, first call 0.00 s
+check nn 4096x4096x136 dg: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+check nn 4096x4096x136 dglt: 0 elements off in 2 calls, max rel error 1.32e-05, first call 0.00 s
+dgcsv,nn,4096,4096,136,lt,dev,11.648,11.619,11.136,90,1,1965
+kernels nn 4096x4096x136 lt: 1 per call: nvjet_sm100_tss_64x128_64x13_2x2_2cta_h_bz_NNT
+dgcsv,nn,4096,4096,136,blas,dev,11.744,11.742,11.487,90,1,1965
+kernels nn 4096x4096x136 blas: 1 per call: nvjet_sm100_tss_96x64_64x13_2x2_2cta_h_bz_NNN
+dgcsv,nn,4096,4096,136,k26,dev,14.336,14.373,14.080,90,1,1965
+kernels nn 4096x4096x136 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,4096,4096,136,dg,dev,20.864,20.893,20.512,90,1,1965
+kernels nn 4096x4096x136 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 136u,
+dgcsv,nn,4096,4096,136,dglt,dev,11.744,11.743,11.551,90,1,1965
+kernels nn 4096x4096x136 dglt: 1 per call: nvjet_sm100_tss_96x64_64x13_2x2_2cta_h_bz_NNN
+dgcsv,nn,4096,4096,136,lt,devf,12.192,12.202,11.744,90,1,1965
+dgcsv,nn,4096,4096,136,blas,devf,12.800,12.809,12.480,90,1,1965
+dgcsv,nn,4096,4096,136,k26,devf,16.064,16.100,15.809,90,1,1965
+dgcsv,nn,4096,4096,136,dg,devf,22.976,22.994,22.592,90,1,1965
+dgcsv,nn,4096,4096,136,dglt,devf,12.801,12.815,12.416,90,1,1965
+done nn 4096x4096x136 in 0.4 s, 31.5 s since the start
+lt nn 2048x1024x8192: plan 0 of 8
+plan nn 2048x1024x8192 k26: tiles 8 x 32 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4
+check nn 2048x1024x8192 lt: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+check nn 2048x1024x8192 blas: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+check nn 2048x1024x8192 k26: 0 elements off in 2 calls, max rel error 2.54e-06, first call 0.00 s
+check nn 2048x1024x8192 dg: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+check nn 2048x1024x8192 dglt: 0 elements off in 2 calls, max rel error 2.47e-06, first call 0.00 s
+dgcsv,nn,2048,1024,8192,lt,dev,30.911,31.080,30.399,90,1,1965
+kernels nn 2048x1024x8192 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,2048,1024,8192,blas,dev,30.815,30.813,30.271,90,1,1965
+kernels nn 2048x1024x8192 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,2048,1024,8192,k26,dev,31.792,31.912,31.199,90,1,1965
+kernels nn 2048x1024x8192 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,2048,1024,8192,dg,dev,31.488,31.541,30.975,90,1,1965
+kernels nn 2048x1024x8192 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 8192u
+dgcsv,nn,2048,1024,8192,dglt,dev,30.943,30.923,30.591,90,1,1965
+kernels nn 2048x1024x8192 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,2048,1024,8192,lt,devf,28.400,28.402,28.000,90,1,1965
+dgcsv,nn,2048,1024,8192,blas,devf,28.416,28.433,28.160,90,1,1965
+dgcsv,nn,2048,1024,8192,k26,devf,30.512,30.547,29.600,90,1,1965
+dgcsv,nn,2048,1024,8192,dg,devf,28.352,28.369,28.128,90,1,1965
+dgcsv,nn,2048,1024,8192,dglt,devf,28.416,28.423,28.160,90,1,1965
+done nn 2048x1024x8192 in 0.7 s, 32.2 s since the start
+lt nn 5000x3000x6000: plan 0 of 8
+plan nn 5000x3000x6000 k26: tiles 20 x 24 of 256 x 256, 47 k steps, deal 5 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 306.0 steps (mean 298.5), 36 cut tiles in 72 pieces, 90% of the steps shared, copies 1085 MB, stores 123 MB, most items 7
+check nn 5000x3000x6000 lt: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 5000x3000x6000 blas: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 5000x3000x6000 k26: 0 elements off in 2 calls, max rel error 1.04e-05, first call 0.00 s
+check nn 5000x3000x6000 dg: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+check nn 5000x3000x6000 dglt: 0 elements off in 2 calls, max rel error 1.05e-05, first call 0.00 s
+dgcsv,nn,5000,3000,6000,lt,dev,130.462,130.424,129.278,90,1,1695
+kernels nn 5000x3000x6000 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,5000,3000,6000,blas,dev,129.934,129.952,128.798,90,1,1695
+kernels nn 5000x3000x6000 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,5000,3000,6000,k26,dev,115.087,115.108,113.663,90,1,1695
+kernels nn 5000x3000x6000 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,5000,3000,6000,dg,dev,133.310,133.685,131.838,90,1,1695
+kernels nn 5000x3000x6000 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 6000u
+dgcsv,nn,5000,3000,6000,dglt,dev,130.878,134.876,129.086,90,1,1695
+kernels nn 5000x3000x6000 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,5000,3000,6000,lt,devf,135.375,135.441,133.247,90,1,1965
+dgcsv,nn,5000,3000,6000,blas,devf,136.239,136.735,134.719,90,1,1965
+dgcsv,nn,5000,3000,6000,k26,devf,119.567,120.190,118.432,90,1,1965
+dgcsv,nn,5000,3000,6000,dg,devf,136.031,135.977,133.023,90,1,1965
+dgcsv,nn,5000,3000,6000,dglt,devf,135.551,136.371,133.886,90,1,1965
+done nn 5000x3000x6000 in 0.7 s, 32.9 s since the start
+lt nn 8192x1024x2048: plan 0 of 8
+plan nn 8192x1024x2048 k26: tiles 32 x 8 of 256 x 256, 16 k steps, deal 4 quantum 0 band 1 wave 0 gap 8: 74 of 74 clusters, busiest 64.0 steps (mean 55.4), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 210 MB, stores 64 MB, most items 4
+check nn 8192x1024x2048 lt: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+check nn 8192x1024x2048 blas: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+check nn 8192x1024x2048 k26: 0 elements off in 2 calls, max rel error 2.59e-06, first call 0.00 s
+check nn 8192x1024x2048 dg: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+check nn 8192x1024x2048 dglt: 0 elements off in 2 calls, max rel error 2.52e-06, first call 0.00 s
+dgcsv,nn,8192,1024,2048,lt,dev,29.664,29.632,27.999,90,1,1657
+kernels nn 8192x1024x2048 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,8192,1024,2048,blas,dev,29.599,29.577,28.736,90,1,1657
+kernels nn 8192x1024x2048 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,8192,1024,2048,k26,dev,30.432,30.492,29.439,90,1,1657
+kernels nn 8192x1024x2048 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,8192,1024,2048,dg,dev,28.096,28.208,27.584,90,1,1657
+kernels nn 8192x1024x2048 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2048u
+dgcsv,nn,8192,1024,2048,dglt,dev,29.664,29.635,29.089,90,1,1657
+kernels nn 8192x1024x2048 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,8192,1024,2048,lt,devf,28.581,29.261,28.197,90,1,1965
+dgcsv,nn,8192,1024,2048,blas,devf,28.469,28.498,28.164,90,1,1965
+dgcsv,nn,8192,1024,2048,k26,devf,31.157,31.143,30.149,90,1,1965
+dgcsv,nn,8192,1024,2048,dg,devf,26.436,27.170,25.925,90,1,1965
+dgcsv,nn,8192,1024,2048,dglt,devf,28.500,28.514,28.229,90,1,1965
+done nn 8192x1024x2048 in 0.7 s, 33.6 s since the start
+lt nn 8192x2048x4096: plan 0 of 8
+plan nn 8192x2048x4096 k26: tiles 32 x 16 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 806 MB, stores 128 MB, most items 7
+check nn 8192x2048x4096 lt: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 blas: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 k26: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 dg: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+check nn 8192x2048x4096 dglt: 0 elements off in 2 calls, max rel error 5.57e-06, first call 0.00 s
+dgcsv,nn,8192,2048,4096,lt,dev,78.944,82.717,78.303,90,1,1657
+kernels nn 8192x2048x4096 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,8192,2048,4096,blas,dev,79.008,82.831,78.431,90,1,1657
+kernels nn 8192x2048x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,8192,2048,4096,k26,dev,82.944,85.221,81.888,90,1,1657
+kernels nn 8192x2048x4096 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,8192,2048,4096,dg,dev,92.208,91.226,84.256,90,1,1657
+kernels nn 8192x2048x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,8192,2048,4096,dglt,dev,86.016,86.744,78.912,90,1,1657
+kernels nn 8192x2048x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,8192,2048,4096,lt,devf,77.178,77.312,76.762,90,1,1965
+dgcsv,nn,8192,2048,4096,blas,devf,77.082,77.142,76.826,90,1,1965
+dgcsv,nn,8192,2048,4096,k26,devf,79.957,80.051,79.350,90,1,1965
+dgcsv,nn,8192,2048,4096,dg,devf,81.602,81.985,81.011,90,1,1965
+dgcsv,nn,8192,2048,4096,dglt,devf,77.401,77.443,76.699,90,1,1965
+done nn 8192x2048x4096 in 0.7 s, 34.2 s since the start
+lt nn 4096x2048x8192: plan 0 of 8
+plan nn 4096x2048x8192 k26: tiles 16 x 32 of 256 x 256, 32 k steps, deal 4 quantum 0 band 1 wave 0 gap 16: 74 of 74 clusters, busiest 224.0 steps (mean 221.4), 0 cut tiles in 0 pieces, 85% of the steps shared, copies 806 MB, stores 128 MB, most items 7
+check nn 4096x2048x8192 lt: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+check nn 4096x2048x8192 blas: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+check nn 4096x2048x8192 k26: 0 elements off in 2 calls, max rel error 5.66e-06, first call 0.00 s
+check nn 4096x2048x8192 dg: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+check nn 4096x2048x8192 dglt: 0 elements off in 2 calls, max rel error 5.83e-06, first call 0.00 s
+dgcsv,nn,4096,2048,8192,lt,dev,94.021,93.520,91.493,90,1,1965
+kernels nn 4096x2048x8192 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,2048,8192,blas,dev,94.597,94.515,92.869,90,1,1965
+kernels nn 4096x2048x8192 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,2048,8192,k26,dev,96.820,96.854,96.068,90,1,1965
+kernels nn 4096x2048x8192 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4096,2048,8192,dg,dev,99.876,100.423,96.292,90,1,1965
+kernels nn 4096x2048x8192 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 8192u
+dgcsv,nn,4096,2048,8192,dglt,dev,94.629,93.317,89.446,90,1,1965
+kernels nn 4096x2048x8192 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,4096,2048,8192,lt,devf,77.552,77.573,77.072,90,1,1965
+dgcsv,nn,4096,2048,8192,blas,devf,77.521,77.572,77.104,90,1,1965
+dgcsv,nn,4096,2048,8192,k26,devf,79.535,79.537,78.928,90,1,1965
+dgcsv,nn,4096,2048,8192,dg,devf,82.543,82.570,81.647,90,1,1965
+dgcsv,nn,4096,2048,8192,dglt,devf,77.553,77.558,77.009,90,1,1965
+done nn 4096x2048x8192 in 0.9 s, 35.1 s since the start
+lt nn 4000x4096x4104: plan 0 of 8
+plan nn 4000x4096x4104 k26: tiles 16 x 17 of 256 x 256, 64 k steps, deal 4 quantum 0 band 1 wave 0 gap 20: 74 of 74 clusters, busiest 256.0 steps (mean 228.3), 0 cut tiles in 0 pieces, 80% of the steps shared, copies 860 MB, stores 63 MB, most items 4
+check nn 4000x4096x4104 lt: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 blas: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 k26: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 dg: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+check nn 4000x4096x4104 dglt: 0 elements off in 2 calls, max rel error 1.34e-05, first call 0.00 s
+dgcsv,nn,4000,4096,4104,lt,dev,98.128,97.765,92.288,90,1,1665
+kernels nn 4000x4096x4104 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,4000,4096,4104,blas,dev,93.104,94.864,92.416,90,1,1665
+kernels nn 4000x4096x4104 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,4000,4096,4104,k26,dev,93.041,93.886,92.416,90,1,1665
+kernels nn 4000x4096x4104 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,4000,4096,4104,dg,dev,101.089,100.238,94.752,90,1,1665
+kernels nn 4000x4096x4104 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4104u
+dgcsv,nn,4000,4096,4104,dglt,dev,93.088,95.161,92.481,90,1,1665
+kernels nn 4000x4096x4104 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x1_2cta_v_bz_NNT
+dgcsv,nn,4000,4096,4104,lt,devf,92.592,92.082,89.152,90,1,1965
+dgcsv,nn,4000,4096,4104,blas,devf,92.895,92.729,90.783,90,1,1965
+dgcsv,nn,4000,4096,4104,k26,devf,92.032,92.258,91.168,90,1,1965
+dgcsv,nn,4000,4096,4104,dg,devf,92.799,93.604,92.095,90,1,1965
+dgcsv,nn,4000,4096,4104,dglt,devf,91.583,91.704,89.823,90,1,1965
+done nn 4000x4096x4104 in 0.8 s, 35.9 s since the start
+lt nn 16384x512x1024: plan 0 of 8
+plan nn 16384x512x1024 k26: tiles 64 x 4 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+check nn 16384x512x1024 lt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 16384x512x1024 blas: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 16384x512x1024 k26: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 16384x512x1024 dg: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+check nn 16384x512x1024 dglt: 0 elements off in 2 calls, max rel error 1.22e-06, first call 0.00 s
+dgcsv,nn,16384,512,1024,lt,dev,21.888,21.564,20.256,90,1,1957
+kernels nn 16384x512x1024 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,16384,512,1024,blas,dev,20.896,21.337,20.161,90,1,1957
+kernels nn 16384x512x1024 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,16384,512,1024,k26,dev,21.953,22.306,21.280,90,1,1957
+kernels nn 16384x512x1024 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,16384,512,1024,dg,dev,19.777,20.204,19.392,90,1,1957
+kernels nn 16384x512x1024 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 1024u
+dgcsv,nn,16384,512,1024,dglt,dev,20.800,21.195,20.128,90,1,1957
+kernels nn 16384x512x1024 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,16384,512,1024,lt,devf,20.960,20.987,20.480,90,1,1965
+dgcsv,nn,16384,512,1024,blas,devf,20.960,20.990,20.800,90,1,1965
+dgcsv,nn,16384,512,1024,k26,devf,23.632,23.639,23.200,90,1,1965
+dgcsv,nn,16384,512,1024,dg,devf,19.648,19.681,19.424,90,1,1965
+dgcsv,nn,16384,512,1024,dglt,devf,20.960,20.976,20.767,90,1,1965
+done nn 16384x512x1024 in 0.7 s, 36.6 s since the start
+lt nn 1024x512x16384: plan 0 of 8
+plan nn 1024x512x16384 k26: tiles 4 x 64 of 256 x 256, 8 k steps, deal 4 quantum 0 band 1 wave 0 gap 4: 74 of 74 clusters, busiest 32.0 steps (mean 27.7), 0 cut tiles in 0 pieces, 71% of the steps shared, copies 105 MB, stores 64 MB, most items 4
+check nn 1024x512x16384 lt: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nn 1024x512x16384 blas: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nn 1024x512x16384 k26: 0 elements off in 2 calls, max rel error 1.25e-06, first call 0.00 s
+check nn 1024x512x16384 dg: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+check nn 1024x512x16384 dglt: 0 elements off in 2 calls, max rel error 1.27e-06, first call 0.00 s
+dgcsv,nn,1024,512,16384,lt,dev,21.222,21.404,20.898,90,1,1837
+kernels nn 1024x512x16384 lt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,1024,512,16384,blas,dev,21.157,21.165,20.898,90,1,1837
+kernels nn 1024x512x16384 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,1024,512,16384,k26,dev,22.421,22.512,21.805,90,1,1837
+kernels nn 1024x512x16384 k26: 1 per call: void k26::gemm<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, k26::Hea
+dgcsv,nn,1024,512,16384,dg,dev,20.736,20.734,20.282,90,1,1837
+kernels nn 1024x512x16384 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 16384
+dgcsv,nn,1024,512,16384,dglt,dev,21.156,21.161,20.962,90,1,1837
+kernels nn 1024x512x16384 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2f_2cta_h_bz_NNT
+dgcsv,nn,1024,512,16384,lt,devf,20.959,20.953,20.703,90,1,1965
+dgcsv,nn,1024,512,16384,blas,devf,20.928,20.956,20.672,90,1,1965
+dgcsv,nn,1024,512,16384,k26,devf,23.179,23.244,22.780,90,1,1965
+dgcsv,nn,1024,512,16384,dg,devf,20.400,20.381,20.001,90,1,1965
+dgcsv,nn,1024,512,16384,dglt,devf,20.959,20.979,20.703,90,1,1965
+done nn 1024x512x16384 in 0.5 s, 37.1 s since the start
+lt nn 8x8x8: plan 0 of 1
+plan nn 8x8x8 k26: tiles 1 x 1 of 128 x 128, 1 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 1 of 148 clusters, busiest 0.5 steps (mean 0.5), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1
+check nn 8x8x8 lt: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 blas: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 k26: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 dg: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+check nn 8x8x8 dglt: 0 elements off in 2 calls, max rel error 7.14e-08, first call 0.00 s
+dgcsv,nn,8,8,8,lt,dev,2.070,1.946,1.688,90,1,1965
+kernels nn 8x8x8 lt: 1 per call: void cutlass::Kernel2<cutlass_75_wmma_tensorop_s161616gemm_bf16_32x32_32x1_nn_align1>(cutl
+dgcsv,nn,8,8,8,blas,dev,1.942,1.935,1.687,90,1,1965
+kernels nn 8x8x8 blas: 1 per call: void cutlass::Kernel2<cutlass_75_wmma_tensorop_s161616gemm_bf16_32x32_32x1_nn_align1>(cutl
+dgcsv,nn,8,8,8,k26,dev,2.834,2.951,2.738,90,1,1965
+kernels nn 8x8x8 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,8,8,8,dg,dev,2.676,2.819,2.579,90,1,1965
+kernels nn 8x8x8 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 8u, 8
+dgcsv,nn,8,8,8,dglt,dev,1.831,1.885,1.528,90,1,1965
+kernels nn 8x8x8 dglt: 1 per call: nvjet_sm100_tss_64x8_64x16_1x1_h_bz_NNT
+dgcsv,nn,8,8,8,lt,devf,2.560,2.486,2.207,90,1,1965
+dgcsv,nn,8,8,8,blas,devf,2.528,2.497,2.208,90,1,1965
+dgcsv,nn,8,8,8,k26,devf,3.648,3.554,3.263,90,1,1965
+dgcsv,nn,8,8,8,dg,devf,3.376,3.356,3.040,90,1,1965
+dgcsv,nn,8,8,8,dglt,devf,2.352,2.360,2.015,90,1,1965
+done nn 8x8x8 in 0.4 s, 37.5 s since the start
+lt nn 128x128x128: plan 3 of 8
+plan nn 128x128x128 k26: tiles 1 x 1 of 128 x 128, 2 k steps, deal 1 quantum 0 band 1 wave 0 gap 1: 1 of 148 clusters, busiest 1.0 steps (mean 1.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1
+check nn 128x128x128 lt: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 blas: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 k26: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 dg: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+check nn 128x128x128 dglt: 0 elements off in 2 calls, max rel error 3.82e-07, first call 0.00 s
+dgcsv,nn,128,128,128,lt,dev,2.176,2.260,1.952,90,1,1965
+kernels nn 128x128x128 lt: 1 per call: nvjet_sm100_tss_32x64_64x16_4x2_2cta_h_bz_NNN
+dgcsv,nn,128,128,128,blas,dev,2.400,2.463,2.336,90,1,1965
+kernels nn 128x128x128 blas: 1 per call: nvjet_sm100_tss_64x8_64x16_2x4_h_bz_NNT
+dgcsv,nn,128,128,128,k26,dev,4.560,4.456,4.160,90,1,1965
+kernels nn 128x128x128 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,128,128,128,dg,dev,2.689,2.861,2.655,90,1,1965
+kernels nn 128x128x128 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 128u,
+dgcsv,nn,128,128,128,dglt,dev,2.400,2.440,2.240,90,1,1965
+kernels nn 128x128x128 dglt: 1 per call: nvjet_sm100_tss_64x8_64x16_2x4_h_bz_NNT
+dgcsv,nn,128,128,128,lt,devf,3.136,3.114,2.624,90,1,1965
+dgcsv,nn,128,128,128,blas,devf,2.944,2.904,2.592,90,1,1965
+dgcsv,nn,128,128,128,k26,devf,5.280,5.248,4.865,90,1,1965
+dgcsv,nn,128,128,128,dg,devf,3.615,3.533,3.264,90,1,1965
+dgcsv,nn,128,128,128,dglt,devf,2.976,2.970,2.560,90,1,1965
+done nn 128x128x128 in 0.4 s, 37.9 s since the start
+lt nn 256x256x256: plan 3 of 8
+plan nn 256x256x256 k26: tiles 2 x 2 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 4 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 0 MB, stores 0 MB, most items 1
+check nn 256x256x256 lt: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 blas: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 k26: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 dg: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+check nn 256x256x256 dglt: 0 elements off in 2 calls, max rel error 6.17e-07, first call 0.00 s
+dgcsv,nn,256,256,256,lt,dev,2.815,2.785,2.624,90,1,1965
+kernels nn 256x256x256 lt: 1 per call: nvjet_sm100_tss_64x40_64x16_2x4_h_bz_NNT
+dgcsv,nn,256,256,256,blas,dev,2.464,2.551,2.336,90,1,1965
+kernels nn 256x256x256 blas: 1 per call: nvjet_sm100_tss_64x8_64x16_1x4_h_bz_NNT
+dgcsv,nn,256,256,256,k26,dev,4.768,4.920,4.640,90,1,1965
+kernels nn 256x256x256 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,256,256,256,dg,dev,3.808,3.766,3.648,90,1,1965
+kernels nn 256x256x256 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 256u,
+dgcsv,nn,256,256,256,dglt,dev,2.496,2.552,2.368,90,1,1965
+kernels nn 256x256x256 dglt: 1 per call: nvjet_sm100_tss_64x8_64x16_1x4_h_bz_NNT
+dgcsv,nn,256,256,256,lt,devf,3.200,3.233,2.913,90,1,1965
+dgcsv,nn,256,256,256,blas,devf,2.816,2.829,2.624,90,1,1965
+dgcsv,nn,256,256,256,k26,devf,5.472,5.429,5.120,90,1,1965
+dgcsv,nn,256,256,256,dg,devf,4.384,4.342,4.031,90,1,1965
+dgcsv,nn,256,256,256,dglt,devf,2.816,2.827,2.624,90,1,1965
+done nn 256x256x256 in 0.5 s, 38.4 s since the start
+lt nn 512x512x512: plan 1 of 8
+plan nn 512x512x512 k26: tiles 4 x 4 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 64 of 148 clusters, busiest 1.0 steps (mean 1.0), 16 cut tiles in 64 pieces, 0% of the steps shared, copies 4 MB, stores 4 MB, most items 1
+check nn 512x512x512 lt: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 blas: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 k26: 0 elements off in 2 calls, max rel error 3.37e-07, first call 0.00 s
+check nn 512x512x512 dg: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+check nn 512x512x512 dglt: 0 elements off in 2 calls, max rel error 1.17e-06, first call 0.00 s
+dgcsv,nn,512,512,512,lt,dev,3.088,3.089,2.943,90,1,1965
+kernels nn 512x512x512 lt: 1 per call: nvjet_sm100_tss_32x64_64x16_2x2_2cta_h_bz_NNN
+dgcsv,nn,512,512,512,blas,dev,2.976,3.043,2.911,90,1,1965
+kernels nn 512x512x512 blas: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,512,k26,dev,6.064,6.108,5.664,90,1,1965
+kernels nn 512x512x512 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,512,512,512,dg,dev,4.320,4.314,4.224,90,1,1965
+kernels nn 512x512x512 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 512u,
+dgcsv,nn,512,512,512,dglt,dev,2.977,3.018,2.624,90,1,1965
+kernels nn 512x512x512 dglt: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,512,lt,devf,3.563,3.569,3.370,90,1,1965
+dgcsv,nn,512,512,512,blas,devf,3.435,3.448,3.242,90,1,1965
+dgcsv,nn,512,512,512,k26,devf,6.549,6.561,6.067,90,1,1965
+dgcsv,nn,512,512,512,dg,devf,4.847,4.838,4.622,90,1,1965
+dgcsv,nn,512,512,512,dglt,devf,3.435,3.432,3.242,90,1,1965
+done nn 512x512x512 in 0.4 s, 38.8 s since the start
+lt nn 512x1024x512: plan 7 of 8
+plan nn 512x1024x512 k26: tiles 4 x 4 of 128 x 128, 16 k steps, deal 3 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 1.0 steps (mean 1.0), 16 cut tiles in 128 pieces, 0% of the steps shared, copies 8 MB, stores 8 MB, most items 1
+check nn 512x1024x512 lt: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 blas: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 k26: 0 elements off in 2 calls, max rel error 3.43e-07, first call 0.00 s
+check nn 512x1024x512 dg: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+check nn 512x1024x512 dglt: 0 elements off in 2 calls, max rel error 2.39e-06, first call 0.00 s
+dgcsv,nn,512,1024,512,lt,dev,4.784,4.937,4.627,90,1,1965
+kernels nn 512x1024x512 lt: 1 per call: nvjet_sm100_tss_192x16_64x8_1x4_h_bz_NNT
+dgcsv,nn,512,1024,512,blas,dev,3.440,3.481,3.314,90,1,1965
+kernels nn 512x1024x512 blas: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,1024,512,k26,dev,6.628,6.621,6.034,90,1,1965
+kernels nn 512x1024x512 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,512,1024,512,dg,dev,5.003,5.009,4.970,90,1,1965
+kernels nn 512x1024x512 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 512u,
+dgcsv,nn,512,1024,512,dglt,dev,3.470,3.489,3.345,90,1,1965
+kernels nn 512x1024x512 dglt: 1 per call: nvjet_sm100_tss_64x32_64x16_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,1024,512,lt,devf,5.600,5.548,5.215,90,1,1965
+dgcsv,nn,512,1024,512,blas,devf,4.288,4.277,3.968,90,1,1965
+dgcsv,nn,512,1024,512,k26,devf,7.456,7.364,6.433,90,1,1965
+dgcsv,nn,512,1024,512,dg,devf,5.567,5.580,5.344,90,1,1965
+dgcsv,nn,512,1024,512,dglt,devf,4.256,4.227,3.935,90,1,1965
+done nn 512x1024x512 in 0.6 s, 39.4 s since the start
+lt nn 512x512x2048: plan 3 of 8
+plan nn 512x512x2048 k26: tiles 4 x 16 of 128 x 128, 8 k steps, deal 3 quantum 0 band 1 wave 0 gap 4: 128 of 148 clusters, busiest 2.0 steps (mean 2.0), 64 cut tiles in 128 pieces, 0% of the steps shared, copies 16 MB, stores 8 MB, most items 1
+check nn 512x512x2048 lt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 blas: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 k26: 0 elements off in 2 calls, max rel error 5.8e-07, first call 0.00 s
+check nn 512x512x2048 dg: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+check nn 512x512x2048 dglt: 0 elements off in 2 calls, max rel error 1.23e-06, first call 0.00 s
+dgcsv,nn,512,512,2048,lt,dev,4.224,4.213,4.031,90,1,1965
+kernels nn 512x512x2048 lt: 1 per call: nvjet_sm100_tss_160x64_64x9_2x2_2cta_h_bz_NNN
+dgcsv,nn,512,512,2048,blas,dev,4.096,4.057,3.872,90,1,1965
+kernels nn 512x512x2048 blas: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,2048,k26,dev,6.432,6.425,6.145,90,1,1965
+kernels nn 512x512x2048 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,512,512,2048,dg,dev,5.025,5.031,4.768,90,1,1965
+kernels nn 512x512x2048 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 2048u
+dgcsv,nn,512,512,2048,dglt,dev,4.033,4.050,3.904,90,1,1965
+kernels nn 512x512x2048 dglt: 1 per call: nvjet_sm100_tss_128x64_64x10_2x2_2cta_h_bz_NNT
+dgcsv,nn,512,512,2048,lt,devf,4.608,4.622,4.383,90,1,1965
+dgcsv,nn,512,512,2048,blas,devf,4.608,4.602,4.288,90,1,1965
+dgcsv,nn,512,512,2048,k26,devf,7.088,7.141,6.784,90,1,1965
+dgcsv,nn,512,512,2048,dg,devf,5.519,5.517,5.311,90,1,1965
+dgcsv,nn,512,512,2048,dglt,devf,4.608,4.601,4.384,90,1,1965
+done nn 512x512x2048 in 0.6 s, 40.0 s since the start
+lt nn 300x200x520: plan 2 of 8
+plan nn 300x200x520 k26: tiles 3 x 5 of 128 x 128, 4 k steps, deal 1 quantum 0 band 1 wave 0 gap 2: 15 of 148 clusters, busiest 2.0 steps (mean 2.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 2 MB, stores 1 MB, most items 1
+check nn 300x200x520 lt: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 blas: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 k26: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 dg: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+check nn 300x200x520 dglt: 0 elements off in 2 calls, max rel error 5.59e-07, first call 0.00 s
+dgcsv,nn,300,200,520,lt,dev,2.810,2.900,2.744,90,1,1965
+kernels nn 300x200x520 lt: 1 per call: nvjet_sm100_tss_32x64_64x16_4x2_2cta_h_bz_NNN
+dgcsv,nn,300,200,520,blas,dev,2.746,2.801,2.680,90,1,1965
+kernels nn 300x200x520 blas: 1 per call: nvjet_sm100_tss_64x24_64x16_1x2_h_bz_NNT
+dgcsv,nn,300,200,520,k26,dev,5.797,5.667,5.393,90,1,1965
+kernels nn 300x200x520 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,300,200,520,dg,dev,3.907,3.876,3.778,90,1,1965
+kernels nn 300x200x520 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 520u,
+dgcsv,nn,300,200,520,dglt,dev,2.777,2.810,2.648,90,1,1965
+kernels nn 300x200x520 dglt: 1 per call: nvjet_sm100_tss_64x24_64x16_1x2_h_bz_NNT
+dgcsv,nn,300,200,520,lt,devf,3.168,3.184,3.008,90,1,1965
+dgcsv,nn,300,200,520,blas,devf,3.136,3.149,2.880,90,1,1965
+dgcsv,nn,300,200,520,k26,devf,5.984,5.956,5.760,90,1,1965
+dgcsv,nn,300,200,520,dg,devf,4.544,4.524,4.256,90,1,1965
+dgcsv,nn,300,200,520,dglt,devf,3.167,3.156,2.911,90,1,1965
+done nn 300x200x520 in 0.6 s, 40.6 s since the start
+lt nn 1024x1024x4096: plan 2 of 8
+plan nn 1024x1024x4096 k26: tiles 8 x 16 of 128 x 256, 16 k steps, deal 1 quantum 0 band 1 wave 0 gap 8: 128 of 148 clusters, busiest 16.0 steps (mean 16.0), 0 cut tiles in 0 pieces, 0% of the steps shared, copies 96 MB, stores 16 MB, most items 1
+check nn 1024x1024x4096 lt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 blas: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 k26: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 dg: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+check nn 1024x1024x4096 dglt: 0 elements off in 2 calls, max rel error 2.48e-06, first call 0.00 s
+dgcsv,nn,1024,1024,4096,lt,dev,9.241,9.253,9.051,90,1,1965
+kernels nn 1024x1024x4096 lt: 1 per call: nvjet_sm100_tss_128x128_64x9_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,4096,blas,dev,10.159,10.141,9.938,90,1,1965
+kernels nn 1024x1024x4096 blas: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,4096,k26,dev,10.823,10.803,10.634,90,1,1965
+kernels nn 1024x1024x4096 k26: 1 per call: void k26::gemm1<0>(CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtensorMap_st, CUtenso
+dgcsv,nn,1024,1024,4096,dg,dev,10.760,10.748,10.570,90,1,1965
+kernels nn 1024x1024x4096 dg: 1 per call: void deep_gemm::sm100_bf16_gemm_impl<(cute::UMMA::Major)0, (cute::UMMA::Major)1, 0u, 4096u
+dgcsv,nn,1024,1024,4096,dglt,dev,10.190,10.180,9.905,90,1,1965
+kernels nn 1024x1024x4096 dglt: 1 per call: nvjet_sm100_tss_128x256_64x6_2x2_2cta_h_bz_NNT
+dgcsv,nn,1024,1024,4096,lt,devf,10.022,10.061,9.830,90,1,1965
+dgcsv,nn,1024,1024,4096,blas,devf,11.047,11.102,10.854,90,1,1965
+dgcsv,nn,1024,1024,4096,k26,devf,11.975,11.979,11.719,90,1,1965
+dgcsv,nn,1024,1024,4096,dg,devf,11.495,11.487,11.207,90,1,1965
+dgcsv,nn,1024,1024,4096,dglt,devf,11.111,11.151,10.886,90,1,1965
+done nn 1024x1024x4096 in 0.6 s, 41.2 s since the start
+ALL CHECKS PASSED
+[mrun] exit 0 after 118.8 s
